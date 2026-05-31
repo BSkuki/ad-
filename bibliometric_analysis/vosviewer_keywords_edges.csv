@@ -1,0 +1,1165 @@
+source,target,weight
+alzheimer disease,animals,814
+alzheimer disease,cognition,127
+alzheimer disease,"disease models, animal",350
+alzheimer disease,dysbiosis,179
+alzheimer disease,gastrointestinal microbiome,702
+alzheimer disease,humans,887
+alzheimer disease,inflammation,129
+alzheimer disease,mice,422
+alzheimer disease,neuroinflammatory diseases,101
+alzheimer disease,"plaque, amyloid",38
+alzheimer disease,"rna, ribosomal, 16s",57
+animals,cognition,96
+animals,"disease models, animal",360
+animals,dysbiosis,161
+animals,gastrointestinal microbiome,640
+animals,humans,583
+animals,inflammation,110
+animals,mice,463
+animals,neuroinflammatory diseases,103
+animals,"plaque, amyloid",26
+animals,"rna, ribosomal, 16s",35
+cognition,"disease models, animal",55
+cognition,dysbiosis,16
+cognition,gastrointestinal microbiome,105
+cognition,humans,101
+cognition,inflammation,14
+cognition,mice,60
+cognition,neuroinflammatory diseases,7
+cognition,"plaque, amyloid",3
+cognition,"rna, ribosomal, 16s",15
+"disease models, animal",dysbiosis,31
+"disease models, animal",gastrointestinal microbiome,230
+"disease models, animal",humans,114
+"disease models, animal",inflammation,37
+"disease models, animal",mice,273
+"disease models, animal",neuroinflammatory diseases,38
+"disease models, animal","plaque, amyloid",20
+"disease models, animal","rna, ribosomal, 16s",13
+dysbiosis,gastrointestinal microbiome,200
+dysbiosis,humans,211
+dysbiosis,inflammation,31
+dysbiosis,mice,46
+dysbiosis,neuroinflammatory diseases,37
+dysbiosis,"plaque, amyloid",3
+dysbiosis,"rna, ribosomal, 16s",9
+gastrointestinal microbiome,humans,653
+gastrointestinal microbiome,inflammation,98
+gastrointestinal microbiome,mice,288
+gastrointestinal microbiome,neuroinflammatory diseases,75
+gastrointestinal microbiome,"plaque, amyloid",21
+gastrointestinal microbiome,"rna, ribosomal, 16s",37
+humans,inflammation,122
+humans,mice,148
+humans,neuroinflammatory diseases,92
+humans,"plaque, amyloid",22
+humans,"rna, ribosomal, 16s",36
+inflammation,mice,47
+inflammation,neuroinflammatory diseases,30
+inflammation,"plaque, amyloid",8
+inflammation,"rna, ribosomal, 16s",7
+mice,neuroinflammatory diseases,55
+mice,"plaque, amyloid",22
+mice,"rna, ribosomal, 16s",32
+neuroinflammatory diseases,"plaque, amyloid",4
+neuroinflammatory diseases,"rna, ribosomal, 16s",5
+"plaque, amyloid","rna, ribosomal, 16s",5
+alzheimer disease,amyloid beta-peptides,326
+alzheimer disease,female,178
+alzheimer disease,male,360
+alzheimer disease,"mice, inbred c57bl",127
+alzheimer disease,"mice, transgenic",235
+amyloid beta-peptides,animals,252
+amyloid beta-peptides,"disease models, animal",160
+amyloid beta-peptides,female,38
+amyloid beta-peptides,gastrointestinal microbiome,147
+amyloid beta-peptides,humans,188
+amyloid beta-peptides,male,113
+amyloid beta-peptides,mice,161
+amyloid beta-peptides,"mice, inbred c57bl",42
+amyloid beta-peptides,"mice, transgenic",113
+animals,female,94
+animals,male,297
+animals,"mice, inbred c57bl",144
+animals,"mice, transgenic",242
+"disease models, animal",female,57
+"disease models, animal",male,205
+"disease models, animal","mice, inbred c57bl",96
+"disease models, animal","mice, transgenic",188
+female,gastrointestinal microbiome,121
+female,humans,148
+female,male,158
+female,mice,71
+female,"mice, inbred c57bl",30
+female,"mice, transgenic",47
+gastrointestinal microbiome,male,267
+gastrointestinal microbiome,"mice, inbred c57bl",95
+gastrointestinal microbiome,"mice, transgenic",155
+humans,male,177
+humans,"mice, inbred c57bl",38
+humans,"mice, transgenic",69
+male,mice,234
+male,"mice, inbred c57bl",112
+male,"mice, transgenic",135
+mice,"mice, inbred c57bl",136
+mice,"mice, transgenic",222
+"mice, inbred c57bl","mice, transgenic",80
+alzheimer disease,anti-bacterial agents,27
+alzheimer disease,brain,434
+alzheimer disease,probiotics,128
+animals,anti-bacterial agents,27
+animals,brain,398
+animals,probiotics,127
+anti-bacterial agents,brain,14
+anti-bacterial agents,gastrointestinal microbiome,26
+anti-bacterial agents,humans,16
+brain,gastrointestinal microbiome,414
+brain,humans,450
+brain,probiotics,76
+gastrointestinal microbiome,probiotics,136
+humans,probiotics,120
+alzheimer disease,prebiotics,23
+dysbiosis,prebiotics,13
+dysbiosis,probiotics,58
+gastrointestinal microbiome,prebiotics,26
+humans,prebiotics,28
+prebiotics,probiotics,25
+alzheimer disease,oxidative stress,65
+animals,oxidative stress,64
+brain,dysbiosis,133
+brain,oxidative stress,32
+dysbiosis,oxidative stress,12
+gastrointestinal microbiome,oxidative stress,42
+humans,oxidative stress,55
+alzheimer disease,microbiota,100
+amyloid beta-peptides,microbiota,20
+gastrointestinal microbiome,microbiota,58
+humans,microbiota,112
+anti-bacterial agents,dysbiosis,10
+alzheimer disease,cytokines,31
+alzheimer disease,microglia,65
+alzheimer disease,neurodegenerative diseases,99
+amyloid beta-peptides,cytokines,16
+amyloid beta-peptides,microglia,32
+amyloid beta-peptides,neurodegenerative diseases,21
+amyloid beta-peptides,neuroinflammatory diseases,31
+cytokines,humans,12
+cytokines,microglia,4
+cytokines,neurodegenerative diseases,4
+cytokines,neuroinflammatory diseases,7
+humans,microglia,50
+humans,neurodegenerative diseases,182
+microglia,neurodegenerative diseases,9
+microglia,neuroinflammatory diseases,19
+neurodegenerative diseases,neuroinflammatory diseases,21
+alzheimer disease,parkinson disease,77
+animals,neurodegenerative diseases,122
+animals,parkinson disease,39
+brain,cognition,52
+brain,neurodegenerative diseases,96
+brain,parkinson disease,38
+cognition,neurodegenerative diseases,8
+cognition,parkinson disease,3
+dysbiosis,neurodegenerative diseases,45
+dysbiosis,parkinson disease,21
+gastrointestinal microbiome,neurodegenerative diseases,128
+gastrointestinal microbiome,parkinson disease,52
+humans,parkinson disease,90
+neurodegenerative diseases,parkinson disease,39
+aging,alzheimer disease,53
+aging,animals,55
+aging,brain,42
+aging,gastrointestinal microbiome,59
+aging,inflammation,13
+aging,neuroinflammatory diseases,6
+aging,rats,5
+alzheimer disease,rats,77
+animals,rats,81
+brain,inflammation,62
+brain,neuroinflammatory diseases,49
+brain,rats,18
+gastrointestinal microbiome,rats,50
+inflammation,rats,7
+neuroinflammatory diseases,rats,7
+alzheimer disease,hippocampus,92
+animals,hippocampus,98
+cognition,hippocampus,13
+cognition,rats,6
+gastrointestinal microbiome,hippocampus,69
+hippocampus,humans,29
+hippocampus,rats,30
+humans,rats,20
+alzheimer disease,brain-gut axis,145
+animals,brain-gut axis,150
+animals,microglia,62
+brain,brain-gut axis,138
+brain,microglia,31
+brain-gut axis,dysbiosis,55
+brain-gut axis,gastrointestinal microbiome,168
+brain-gut axis,humans,166
+brain-gut axis,microglia,7
+brain-gut axis,neuroinflammatory diseases,25
+dysbiosis,microglia,4
+gastrointestinal microbiome,microglia,42
+alzheimer disease,lipopolysaccharides,30
+amyloid beta-peptides,inflammation,23
+amyloid beta-peptides,lipopolysaccharides,10
+animals,lipopolysaccharides,27
+humans,lipopolysaccharides,17
+inflammation,lipopolysaccharides,14
+inflammation,microglia,14
+lipopolysaccharides,mice,20
+lipopolysaccharides,microglia,4
+mice,microglia,36
+alzheimer disease,diet,37
+alzheimer disease,tau proteins,86
+amyloid beta-peptides,brain,102
+amyloid beta-peptides,diet,6
+amyloid beta-peptides,tau proteins,61
+brain,diet,26
+brain,tau proteins,22
+diet,gastrointestinal microbiome,40
+diet,humans,47
+diet,tau proteins,3
+gastrointestinal microbiome,tau proteins,40
+humans,tau proteins,59
+animals,microbiota,52
+brain-gut axis,mice,49
+brain-gut axis,"mice, transgenic",25
+brain-gut axis,microbiota,10
+mice,microbiota,20
+"mice, transgenic",microbiota,11
+alzheimer disease,disease progression,43
+animals,disease progression,21
+brain,disease progression,18
+brain-gut axis,disease progression,5
+disease progression,gastrointestinal microbiome,25
+disease progression,humans,34
+brain,mice,148
+brain,microbiota,57
+alzheimer disease,antioxidants,30
+alzheimer disease,cognitive dysfunction,244
+antioxidants,brain,8
+antioxidants,cognition,3
+antioxidants,cognitive dysfunction,5
+antioxidants,gastrointestinal microbiome,15
+antioxidants,humans,23
+antioxidants,inflammation,3
+brain,cognitive dysfunction,73
+cognition,cognitive dysfunction,59
+cognition,diet,10
+cognitive dysfunction,diet,9
+cognitive dysfunction,gastrointestinal microbiome,183
+cognitive dysfunction,humans,193
+cognitive dysfunction,inflammation,25
+diet,inflammation,11
+alzheimer disease,amyloid beta-protein precursor,79
+amyloid beta-protein precursor,animals,76
+amyloid beta-protein precursor,"disease models, animal",65
+amyloid beta-protein precursor,gastrointestinal microbiome,43
+amyloid beta-protein precursor,mice,68
+amyloid beta-protein precursor,"mice, transgenic",66
+amyloid beta-protein precursor,neuroinflammatory diseases,10
+amyloid beta-protein precursor,"rna, ribosomal, 16s",5
+"mice, transgenic",neuroinflammatory diseases,31
+"mice, transgenic","rna, ribosomal, 16s",12
+alzheimer disease,bacteria,52
+bacteria,brain,28
+bacteria,dysbiosis,18
+bacteria,gastrointestinal microbiome,54
+bacteria,humans,59
+bacteria,inflammation,7
+bacteria,microbiota,12
+bacteria,neuroinflammatory diseases,4
+dysbiosis,microbiota,37
+inflammation,microbiota,14
+microbiota,neuroinflammatory diseases,9
+alzheimer disease,blood-brain barrier,63
+alzheimer disease,fecal microbiota transplantation,40
+animals,blood-brain barrier,65
+animals,fecal microbiota transplantation,45
+blood-brain barrier,dysbiosis,14
+blood-brain barrier,gastrointestinal microbiome,41
+blood-brain barrier,humans,62
+blood-brain barrier,neuroinflammatory diseases,13
+blood-brain barrier,probiotics,5
+dysbiosis,fecal microbiota transplantation,19
+fecal microbiota transplantation,gastrointestinal microbiome,51
+fecal microbiota transplantation,humans,41
+fecal microbiota transplantation,neuroinflammatory diseases,4
+fecal microbiota transplantation,probiotics,18
+neuroinflammatory diseases,probiotics,10
+amyloid beta-peptides,cognition,32
+amyloid beta-peptides,cognitive dysfunction,61
+amyloid beta-peptides,hippocampus,42
+animals,cognitive dysfunction,163
+cognition,female,31
+cognition,male,57
+cognition,"mice, transgenic",35
+cognitive dysfunction,"disease models, animal",86
+cognitive dysfunction,female,73
+cognitive dysfunction,hippocampus,27
+cognitive dysfunction,male,133
+cognitive dysfunction,mice,117
+cognitive dysfunction,"mice, transgenic",52
+"disease models, animal",hippocampus,71
+female,hippocampus,18
+hippocampus,male,79
+hippocampus,mice,62
+hippocampus,"mice, transgenic",30
+aged,alzheimer disease,156
+aged,cognition,33
+aged,cognitive dysfunction,79
+aged,dietary supplements,7
+aged,humans,175
+aged,probiotics,12
+alzheimer disease,dietary supplements,35
+cognition,dietary supplements,10
+cognition,probiotics,25
+cognitive dysfunction,dietary supplements,11
+cognitive dysfunction,probiotics,32
+dietary supplements,humans,24
+dietary supplements,probiotics,12
+brain,fecal microbiota transplantation,13
+brain-gut axis,fecal microbiota transplantation,9
+brain-gut axis,probiotics,37
+alzheimer disease,maze learning,28
+animals,bacteria,33
+animals,maze learning,29
+anti-bacterial agents,cognitive dysfunction,4
+anti-bacterial agents,"disease models, animal",16
+anti-bacterial agents,mice,20
+anti-bacterial agents,"mice, inbred c57bl",5
+anti-bacterial agents,"mice, transgenic",12
+anti-bacterial agents,microglia,4
+bacteria,cognitive dysfunction,18
+bacteria,"disease models, animal",13
+bacteria,mice,17
+bacteria,"mice, inbred c57bl",6
+bacteria,"mice, transgenic",10
+cognitive dysfunction,disease progression,14
+cognitive dysfunction,maze learning,12
+cognitive dysfunction,"mice, inbred c57bl",37
+cognitive dysfunction,microglia,12
+"disease models, animal",disease progression,14
+"disease models, animal",maze learning,24
+"disease models, animal",microglia,27
+disease progression,mice,12
+disease progression,"mice, inbred c57bl",6
+disease progression,"mice, transgenic",8
+disease progression,microglia,3
+gastrointestinal microbiome,maze learning,21
+humans,maze learning,8
+maze learning,mice,19
+maze learning,"mice, inbred c57bl",10
+maze learning,"mice, transgenic",16
+"mice, inbred c57bl",microglia,9
+"mice, transgenic",microglia,24
+brain-gut axis,diet,5
+brain-gut axis,parkinson disease,15
+diet,neuroinflammatory diseases,3
+diet,parkinson disease,3
+aging,amyloid beta-protein precursor,4
+aging,blood-brain barrier,5
+aging,humans,64
+aging,lipopolysaccharides,4
+aging,mice,19
+aging,"mice, transgenic",7
+aging,probiotics,11
+alzheimer disease,amyloid,25
+amyloid,amyloid beta-protein precursor,3
+amyloid,animals,18
+amyloid,brain,13
+amyloid,gastrointestinal microbiome,14
+amyloid,humans,23
+amyloid,mice,7
+amyloid,"mice, transgenic",6
+amyloid,probiotics,4
+amyloid beta-protein precursor,brain,26
+amyloid beta-protein precursor,humans,22
+amyloid beta-protein precursor,lipopolysaccharides,7
+amyloid beta-protein precursor,probiotics,12
+amyloid beta-protein precursor,rats,3
+blood-brain barrier,brain,35
+blood-brain barrier,lipopolysaccharides,4
+blood-brain barrier,mice,22
+blood-brain barrier,"mice, transgenic",9
+blood-brain barrier,rats,3
+brain,lipopolysaccharides,8
+brain,"mice, transgenic",80
+gastrointestinal microbiome,lipopolysaccharides,16
+lipopolysaccharides,"mice, transgenic",10
+lipopolysaccharides,probiotics,6
+lipopolysaccharides,rats,7
+mice,probiotics,35
+mice,rats,17
+"mice, transgenic",probiotics,21
+probiotics,rats,16
+mice,neurodegenerative diseases,23
+"mice, transgenic",neurodegenerative diseases,10
+aged,amyloid beta-peptides,24
+aged,brain,42
+aged,dementia,15
+aged,female,103
+aged,gastrointestinal microbiome,88
+aged,male,99
+alzheimer disease,dementia,23
+amyloid beta-peptides,dementia,3
+brain,dementia,11
+brain,female,52
+brain,male,128
+cognition,dementia,5
+cognitive dysfunction,dementia,13
+dementia,female,11
+dementia,gastrointestinal microbiome,15
+dementia,humans,32
+dementia,male,9
+aged,biomarkers,33
+aged,feces,29
+aged,middle aged,66
+alzheimer disease,biomarkers,80
+alzheimer disease,feces,57
+alzheimer disease,middle aged,60
+biomarkers,cognitive dysfunction,37
+biomarkers,feces,9
+biomarkers,female,31
+biomarkers,gastrointestinal microbiome,40
+biomarkers,humans,66
+biomarkers,male,38
+biomarkers,middle aged,20
+biomarkers,"plaque, amyloid",4
+cognitive dysfunction,feces,25
+cognitive dysfunction,middle aged,37
+cognitive dysfunction,"plaque, amyloid",5
+feces,female,35
+feces,gastrointestinal microbiome,55
+feces,humans,43
+feces,male,49
+feces,middle aged,19
+female,middle aged,66
+female,"plaque, amyloid",11
+gastrointestinal microbiome,middle aged,42
+humans,middle aged,67
+male,middle aged,66
+male,"plaque, amyloid",17
+alzheimer disease,signal transduction,65
+animals,signal transduction,65
+bacteria,brain-gut axis,6
+brain,signal transduction,29
+brain-gut axis,signal transduction,9
+gastrointestinal microbiome,signal transduction,42
+humans,signal transduction,41
+alzheimer disease,presenilin-1,41
+amyloid beta-protein precursor,male,42
+amyloid beta-protein precursor,microbiota,3
+amyloid beta-protein precursor,presenilin-1,39
+animals,presenilin-1,41
+"disease models, animal",microbiota,17
+"disease models, animal",presenilin-1,38
+male,microbiota,18
+male,neuroinflammatory diseases,26
+male,presenilin-1,28
+mice,presenilin-1,38
+"mice, transgenic",presenilin-1,39
+neuroinflammatory diseases,presenilin-1,4
+"disease models, animal",probiotics,42
+female,probiotics,17
+aged,animals,23
+aged,brain-gut axis,8
+aged,"disease models, animal",8
+aged,mice,16
+aged,"mice, transgenic",6
+aged,"rna, ribosomal, 16s",16
+amyloid beta-peptides,amyloid beta-protein precursor,42
+amyloid beta-peptides,brain-gut axis,24
+amyloid beta-peptides,"rna, ribosomal, 16s",8
+amyloid beta-protein precursor,brain-gut axis,8
+brain-gut axis,"disease models, animal",42
+brain-gut axis,"rna, ribosomal, 16s",8
+alzheimer disease,"fatty acids, volatile",38
+animals,"fatty acids, volatile",32
+"fatty acids, volatile",female,10
+"fatty acids, volatile",gastrointestinal microbiome,36
+"fatty acids, volatile",male,24
+"fatty acids, volatile",mice,17
+female,microglia,14
+male,microglia,28
+microglia,"plaque, amyloid",7
+aged,"aged, 80 and over",71
+aged,dysbiosis,25
+"aged, 80 and over",alzheimer disease,66
+"aged, 80 and over",brain,12
+"aged, 80 and over",cognition,15
+"aged, 80 and over",cognitive dysfunction,33
+"aged, 80 and over",dysbiosis,10
+"aged, 80 and over",feces,18
+"aged, 80 and over",female,65
+"aged, 80 and over",gastrointestinal microbiome,37
+"aged, 80 and over",humans,72
+"aged, 80 and over",male,62
+"aged, 80 and over",middle aged,42
+brain,feces,17
+brain,middle aged,9
+cognition,feces,13
+cognition,middle aged,12
+cognitive dysfunction,dysbiosis,32
+dysbiosis,feces,10
+dysbiosis,female,25
+dysbiosis,male,35
+dysbiosis,middle aged,11
+alzheimer disease,"drugs, chinese herbal",32
+animals,"drugs, chinese herbal",31
+brain,"disease models, animal",123
+brain,"drugs, chinese herbal",12
+brain,"mice, inbred c57bl",58
+brain-gut axis,"drugs, chinese herbal",5
+brain-gut axis,"mice, inbred c57bl",12
+"disease models, animal","drugs, chinese herbal",20
+"drugs, chinese herbal",gastrointestinal microbiome,25
+"drugs, chinese herbal",mice,15
+"drugs, chinese herbal","mice, inbred c57bl",7
+"drugs, chinese herbal","mice, transgenic",6
+"drugs, chinese herbal",neuroinflammatory diseases,6
+dysbiosis,"mice, inbred c57bl",11
+dysbiosis,"mice, transgenic",20
+"mice, inbred c57bl",neuroinflammatory diseases,13
+inflammation,male,31
+inflammation,"mice, inbred c57bl",15
+inflammation,oxidative stress,12
+inflammation,signal transduction,12
+male,oxidative stress,27
+male,signal transduction,31
+mice,oxidative stress,20
+mice,signal transduction,30
+"mice, inbred c57bl",oxidative stress,8
+"mice, inbred c57bl",signal transduction,16
+neuroinflammatory diseases,oxidative stress,8
+neuroinflammatory diseases,signal transduction,10
+oxidative stress,signal transduction,14
+animals,tau proteins,66
+"disease models, animal",fecal microbiota transplantation,18
+"disease models, animal",tau proteins,41
+fecal microbiota transplantation,inflammation,4
+fecal microbiota transplantation,"mice, transgenic",11
+fecal microbiota transplantation,tau proteins,4
+inflammation,"mice, transgenic",25
+inflammation,tau proteins,6
+"mice, transgenic","plaque, amyloid",15
+"mice, transgenic",tau proteins,23
+"plaque, amyloid",tau proteins,6
+alzheimer disease,gastrointestinal tract,26
+animals,gastrointestinal tract,22
+bacteria,probiotics,3
+brain,gastrointestinal tract,28
+brain-gut axis,gastrointestinal tract,6
+dysbiosis,gastrointestinal tract,9
+gastrointestinal microbiome,gastrointestinal tract,22
+gastrointestinal tract,humans,31
+gastrointestinal tract,probiotics,4
+animals,middle aged,5
+mice,middle aged,4
+aged,tau proteins,10
+"aged, 80 and over",biomarkers,18
+biomarkers,brain,21
+biomarkers,dysbiosis,14
+biomarkers,tau proteins,13
+cognitive dysfunction,tau proteins,19
+dysbiosis,tau proteins,6
+feces,tau proteins,3
+female,tau proteins,12
+male,tau proteins,27
+middle aged,tau proteins,3
+"disease models, animal",signal transduction,30
+"drugs, chinese herbal",male,19
+"drugs, chinese herbal",microglia,3
+"drugs, chinese herbal",signal transduction,4
+"mice, transgenic",signal transduction,11
+microglia,signal transduction,6
+aged,diet,7
+aged,"fatty acids, volatile",9
+biomarkers,"fatty acids, volatile",6
+cognitive dysfunction,"fatty acids, volatile",17
+"fatty acids, volatile",humans,27
+"fatty acids, volatile",middle aged,6
+amyloid beta-protein precursor,"mice, inbred c57bl",29
+gastrointestinal microbiome,presenilin-1,21
+"mice, inbred c57bl",presenilin-1,22
+animals,prebiotics,19
+brain-gut axis,prebiotics,9
+fecal microbiota transplantation,mice,24
+fecal microbiota transplantation,prebiotics,6
+mice,prebiotics,9
+cognitive dysfunction,microbiota,17
+cognitive dysfunction,neuroinflammatory diseases,24
+animals,diet,30
+anti-bacterial agents,cognition,4
+brain-gut axis,cognitive dysfunction,33
+brain-gut axis,male,35
+male,probiotics,37
+amyloid,amyloid beta-peptides,14
+amyloid,cytokines,4
+amyloid,"disease models, animal",5
+amyloid,"plaque, amyloid",4
+amyloid beta-peptides,"plaque, amyloid",22
+amyloid beta-protein precursor,cytokines,6
+amyloid beta-protein precursor,"plaque, amyloid",10
+animals,cytokines,30
+cytokines,"disease models, animal",22
+cytokines,gastrointestinal microbiome,19
+cytokines,mice,18
+cytokines,"mice, transgenic",16
+cytokines,"plaque, amyloid",3
+amyloid beta-peptides,presenilin-1,19
+amyloid beta-protein precursor,hippocampus,13
+amyloid beta-protein precursor,microglia,6
+amyloid beta-protein precursor,tau proteins,7
+brain,hippocampus,23
+brain,"plaque, amyloid",14
+brain,presenilin-1,13
+brain,"rna, ribosomal, 16s",11
+hippocampus,"mice, inbred c57bl",26
+hippocampus,microglia,8
+hippocampus,"plaque, amyloid",5
+hippocampus,presenilin-1,6
+hippocampus,tau proteins,10
+male,"rna, ribosomal, 16s",19
+mice,tau proteins,38
+"mice, inbred c57bl","plaque, amyloid",6
+"mice, inbred c57bl","rna, ribosomal, 16s",6
+"mice, inbred c57bl",tau proteins,12
+microglia,presenilin-1,3
+microglia,tau proteins,5
+"plaque, amyloid",presenilin-1,5
+presenilin-1,tau proteins,5
+"rna, ribosomal, 16s",tau proteins,4
+inflammation,probiotics,15
+probiotics,tau proteins,6
+rats,tau proteins,4
+brain-gut axis,neurodegenerative diseases,35
+amyloid beta-peptides,gastrointestinal tract,7
+amyloid beta-peptides,dysbiosis,26
+amyloid beta-peptides,prebiotics,5
+amyloid beta-peptides,probiotics,27
+brain,prebiotics,16
+neurodegenerative diseases,prebiotics,5
+neurodegenerative diseases,probiotics,21
+blood-brain barrier,signal transduction,6
+alzheimer disease,neuroprotective agents,91
+animals,dietary supplements,27
+animals,neuroprotective agents,88
+anti-bacterial agents,brain-gut axis,5
+anti-bacterial agents,parkinson disease,3
+brain,dietary supplements,14
+brain,neuroprotective agents,30
+brain-gut axis,dietary supplements,5
+brain-gut axis,neuroprotective agents,9
+dietary supplements,dysbiosis,3
+dietary supplements,gastrointestinal microbiome,28
+dietary supplements,neuroprotective agents,5
+dysbiosis,neuroprotective agents,3
+gastrointestinal microbiome,neuroprotective agents,51
+humans,neuroprotective agents,54
+neuroprotective agents,parkinson disease,4
+microbiota,probiotics,9
+diet,dysbiosis,9
+aging,cognitive dysfunction,21
+aging,dietary supplements,3
+aging,neuroprotective agents,3
+cognitive dysfunction,neuroprotective agents,21
+dietary supplements,inflammation,3
+inflammation,neuroprotective agents,5
+alzheimer disease,"rats, sprague-dawley",35
+animals,"rats, sprague-dawley",37
+brain-gut axis,"fatty acids, volatile",7
+brain-gut axis,hippocampus,10
+brain-gut axis,rats,5
+brain-gut axis,"rats, sprague-dawley",3
+"disease models, animal","fatty acids, volatile",17
+"disease models, animal",rats,43
+"disease models, animal","rats, sprague-dawley",24
+dysbiosis,"fatty acids, volatile",7
+dysbiosis,hippocampus,7
+"fatty acids, volatile",hippocampus,6
+"fatty acids, volatile",rats,4
+"fatty acids, volatile","rats, sprague-dawley",4
+gastrointestinal microbiome,"rats, sprague-dawley",27
+hippocampus,"rats, sprague-dawley",19
+male,rats,49
+male,"rats, sprague-dawley",32
+rats,"rats, sprague-dawley",34
+amyloid,inflammation,5
+brain-gut axis,inflammation,15
+disease progression,microbiota,5
+brain-gut axis,"plaque, amyloid",3
+brain-gut axis,cognition,14
+alzheimer disease,risk factors,33
+animals,risk factors,15
+brain-gut axis,risk factors,3
+gastrointestinal microbiome,risk factors,19
+humans,risk factors,38
+inflammation,risk factors,7
+aged,inflammation,14
+"aged, 80 and over",brain-gut axis,3
+"aged, 80 and over",dietary supplements,5
+"aged, 80 and over",inflammation,6
+"aged, 80 and over",probiotics,6
+brain-gut axis,feces,5
+brain-gut axis,female,9
+brain-gut axis,middle aged,3
+dietary supplements,feces,4
+dietary supplements,female,9
+dietary supplements,male,18
+dietary supplements,middle aged,4
+feces,inflammation,6
+female,inflammation,15
+inflammation,middle aged,4
+middle aged,probiotics,5
+aging,amyloid beta-peptides,7
+aging,gastrointestinal tract,3
+gastrointestinal tract,inflammation,3
+diet,probiotics,7
+parkinson disease,probiotics,10
+microbiota,neurodegenerative diseases,25
+microbiota,parkinson disease,10
+animals,biomarkers,35
+biomarkers,"disease models, animal",15
+"disease models, animal",gastrointestinal tract,8
+aged,neurodegenerative diseases,16
+diet,neurodegenerative diseases,9
+bacteria,"fatty acids, volatile",7
+bacteria,male,30
+"fatty acids, volatile","mice, inbred c57bl",11
+"fatty acids, volatile","mice, transgenic",9
+cognitive dysfunction,fecal microbiota transplantation,12
+cognitive dysfunction,lipopolysaccharides,9
+"disease models, animal",lipopolysaccharides,9
+fecal microbiota transplantation,female,10
+fecal microbiota transplantation,male,20
+female,lipopolysaccharides,6
+lipopolysaccharides,male,14
+aging,"disease models, animal",12
+aging,male,18
+cognitive dysfunction,signal transduction,14
+probiotics,signal transduction,8
+signal transduction,tau proteins,6
+brain,"fatty acids, volatile",17
+cognitive dysfunction,"drugs, chinese herbal",8
+animals,dementia,11
+brain-gut axis,dementia,4
+brain,"rats, sprague-dawley",8
+cognitive dysfunction,rats,21
+cognitive dysfunction,"rats, sprague-dawley",11
+neuroinflammatory diseases,"rats, sprague-dawley",3
+probiotics,"rats, sprague-dawley",5
+rats,signal transduction,8
+"rats, sprague-dawley",signal transduction,4
+female,neurodegenerative diseases,6
+male,neurodegenerative diseases,7
+fecal microbiota transplantation,neurodegenerative diseases,4
+fecal microbiota transplantation,parkinson disease,4
+amyloid beta-peptides,"fatty acids, volatile",13
+"fatty acids, volatile",neuroinflammatory diseases,5
+"disease models, animal",oxidative stress,22
+fecal microbiota transplantation,"mice, inbred c57bl",15
+"mice, transgenic",oxidative stress,6
+amyloid beta-peptides,middle aged,6
+animals,feces,30
+"disease models, animal",feces,17
+"disease models, animal",neuroprotective agents,39
+"fatty acids, volatile",feces,9
+"fatty acids, volatile",neuroprotective agents,4
+fecal microbiota transplantation,feces,7
+feces,mice,20
+feces,"mice, inbred c57bl",8
+male,neuroprotective agents,39
+mice,neuroprotective agents,44
+"mice, inbred c57bl",neuroprotective agents,18
+amyloid beta-peptides,signal transduction,17
+diet,"disease models, animal",5
+diet,mice,6
+diet,microbiota,3
+diet,risk factors,4
+"disease models, animal",risk factors,4
+mice,risk factors,3
+microbiota,risk factors,5
+blood-brain barrier,brain-gut axis,14
+dysbiosis,signal transduction,6
+amyloid beta-peptides,feces,12
+feces,"mice, transgenic",15
+brain,risk factors,8
+cognition,risk factors,4
+dysbiosis,risk factors,4
+aged,aging,13
+"aged, 80 and over",aging,4
+aging,dysbiosis,16
+aging,female,6
+aging,middle aged,4
+alzheimer disease,nervous system diseases,10
+animals,nervous system diseases,23
+gastrointestinal microbiome,nervous system diseases,34
+humans,nervous system diseases,36
+inflammation,nervous system diseases,4
+nervous system diseases,risk factors,3
+animals,antioxidants,24
+antioxidants,brain-gut axis,4
+antioxidants,neuroprotective agents,12
+antioxidants,oxidative stress,7
+brain-gut axis,oxidative stress,8
+neuroinflammatory diseases,neuroprotective agents,10
+neuroprotective agents,oxidative stress,14
+amyloid beta-peptides,biomarkers,20
+biomarkers,brain-gut axis,8
+biomarkers,lipopolysaccharides,3
+biomarkers,"rna, ribosomal, 16s",5
+aging,microbiota,6
+fecal microbiota transplantation,microbiota,3
+amyloid beta-protein precursor,cognition,11
+amyloid beta-protein precursor,cognitive dysfunction,14
+cognition,"mice, inbred c57bl",10
+cognition,presenilin-1,6
+cognitive dysfunction,presenilin-1,6
+amyloid beta-peptides,fecal microbiota transplantation,5
+amyloid beta-peptides,maze learning,11
+cognition,fecal microbiota transplantation,7
+cognition,maze learning,7
+fecal microbiota transplantation,hippocampus,4
+hippocampus,maze learning,10
+male,maze learning,18
+aged,bacteria,16
+bacteria,diet,4
+bacteria,female,17
+diet,female,6
+diet,male,5
+amyloid beta-peptides,bacteria,9
+amyloid beta-peptides,oxidative stress,18
+bacteria,oxidative stress,3
+brain-gut axis,tau proteins,7
+neuroinflammatory diseases,tau proteins,5
+oxidative stress,tau proteins,7
+"aged, 80 and over","fatty acids, volatile",3
+blood-brain barrier,disease progression,4
+disease progression,dysbiosis,7
+disease progression,neuroinflammatory diseases,3
+amyloid beta-protein precursor,inflammation,8
+inflammation,presenilin-1,4
+cognitive dysfunction,prebiotics,4
+cognitive dysfunction,"rna, ribosomal, 16s",22
+neuroinflammatory diseases,prebiotics,3
+"drugs, chinese herbal",fecal microbiota transplantation,3
+fecal microbiota transplantation,signal transduction,4
+biomarkers,neuroinflammatory diseases,4
+cytokines,hippocampus,7
+cytokines,male,21
+cytokines,"mice, inbred c57bl",11
+biomarkers,microbiota,8
+amyloid,bacteria,5
+brain,cytokines,15
+diet,prebiotics,5
+cognition,oxidative stress,13
+"disease models, animal",neurodegenerative diseases,10
+brain,nervous system diseases,19
+dysbiosis,nervous system diseases,11
+nervous system diseases,parkinson disease,12
+nervous system diseases,probiotics,8
+amyloid beta-peptides,anti-bacterial agents,9
+anti-bacterial agents,inflammation,4
+anti-bacterial agents,microbiota,4
+bacteria,hippocampus,4
+disease progression,hippocampus,3
+disease progression,male,17
+neurodegenerative diseases,risk factors,4
+parkinson disease,risk factors,3
+"aged, 80 and over",bacteria,10
+"aged, 80 and over",dementia,8
+"aged, 80 and over","rna, ribosomal, 16s",9
+bacteria,feces,12
+bacteria,"rna, ribosomal, 16s",10
+dementia,dysbiosis,6
+dementia,inflammation,6
+feces,"rna, ribosomal, 16s",14
+female,"rna, ribosomal, 16s",12
+gastrointestinal tract,male,4
+gastrointestinal tract,mice,5
+gastrointestinal tract,signal transduction,3
+disease progression,probiotics,4
+biomarkers,mice,12
+aging,feces,4
+feces,rats,7
+amyloid beta-protein precursor,fecal microbiota transplantation,3
+bacteria,neuroprotective agents,3
+hippocampus,neuroprotective agents,16
+neuroprotective agents,tau proteins,8
+inflammation,parkinson disease,5
+female,microbiota,14
+aging,cognition,11
+aging,fecal microbiota transplantation,5
+amyloid beta-peptides,neuroprotective agents,39
+amyloid beta-protein precursor,feces,5
+amyloid beta-protein precursor,neuroprotective agents,3
+"mice, transgenic",neuroprotective agents,17
+amyloid beta-protein precursor,female,17
+biomarkers,probiotics,5
+aged,oxidative stress,8
+aging,oxidative stress,7
+cognitive dysfunction,oxidative stress,13
+dietary supplements,oxidative stress,3
+gastrointestinal tract,"mice, transgenic",4
+cytokines,female,8
+cytokines,inflammation,15
+cytokines,probiotics,7
+"mice, inbred c57bl",probiotics,6
+cognition,cytokines,4
+cognitive dysfunction,cytokines,6
+cytokines,presenilin-1,4
+presenilin-1,probiotics,4
+aging,neurodegenerative diseases,17
+inflammation,neurodegenerative diseases,23
+diet,"mice, transgenic",4
+amyloid beta-protein precursor,maze learning,5
+brain,maze learning,6
+maze learning,presenilin-1,3
+amyloid beta-protein precursor,dietary supplements,3
+dietary supplements,"disease models, animal",14
+dietary supplements,hippocampus,6
+dietary supplements,mice,16
+dietary supplements,"mice, transgenic",11
+aging,brain-gut axis,13
+aging,"mice, inbred c57bl",6
+cognition,tau proteins,9
+female,rats,9
+aged,microbiota,17
+"aged, 80 and over",microbiota,9
+anti-bacterial agents,female,7
+anti-bacterial agents,tau proteins,3
+alzheimer disease,peptide fragments,40
+amyloid beta-peptides,disease progression,10
+amyloid beta-peptides,peptide fragments,39
+animals,peptide fragments,33
+brain,peptide fragments,11
+"disease models, animal",peptide fragments,22
+disease progression,signal transduction,4
+dysbiosis,peptide fragments,4
+gastrointestinal tract,microbiota,6
+humans,peptide fragments,23
+microbiota,signal transduction,3
+peptide fragments,signal transduction,5
+antioxidants,"disease models, animal",5
+antioxidants,male,4
+antioxidants,rats,4
+hippocampus,oxidative stress,10
+humans,"rats, sprague-dawley",3
+oxidative stress,rats,10
+oxidative stress,"rats, sprague-dawley",6
+"mice, inbred c57bl",neurodegenerative diseases,4
+neurodegenerative diseases,neuroprotective agents,9
+neurodegenerative diseases,"rna, ribosomal, 16s",4
+blood-brain barrier,inflammation,9
+female,neuroinflammatory diseases,8
+aged,fecal microbiota transplantation,6
+aged,neuroinflammatory diseases,7
+"aged, 80 and over",animals,5
+"aged, 80 and over",fecal microbiota transplantation,5
+"aged, 80 and over",mice,4
+parkinson disease,prebiotics,3
+amyloid,biomarkers,3
+amyloid,male,3
+amyloid,microbiota,3
+biomarkers,cognition,8
+biomarkers,cytokines,4
+biomarkers,disease progression,7
+biomarkers,"mice, transgenic",9
+cognition,disease progression,4
+cognition,microbiota,8
+cytokines,disease progression,5
+cytokines,microbiota,3
+amyloid beta-peptides,dietary supplements,7
+microbiota,"rna, ribosomal, 16s",12
+amyloid beta-protein precursor,neurodegenerative diseases,3
+cognition,neuroprotective agents,10
+cognitive dysfunction,neurodegenerative diseases,12
+oxidative stress,probiotics,10
+brain-gut axis,nervous system diseases,8
+fecal microbiota transplantation,nervous system diseases,6
+blood-brain barrier,cognitive dysfunction,7
+blood-brain barrier,"disease models, animal",13
+blood-brain barrier,female,7
+blood-brain barrier,male,19
+disease progression,female,11
+cognition,"drugs, chinese herbal",5
+cognition,microglia,4
+"drugs, chinese herbal",hippocampus,6
+"drugs, chinese herbal",neuroprotective agents,4
+microglia,neuroprotective agents,5
+bacteria,cognition,8
+bacteria,middle aged,9
+aged,disease progression,9
+"aged, 80 and over",disease progression,6
+disease progression,middle aged,6
+middle aged,"rna, ribosomal, 16s",5
+cognitive dysfunction,peptide fragments,11
+gastrointestinal microbiome,peptide fragments,20
+hippocampus,peptide fragments,8
+male,peptide fragments,23
+mice,peptide fragments,19
+"mice, inbred c57bl",peptide fragments,9
+neuroprotective agents,peptide fragments,10
+peptide fragments,tau proteins,5
+cognition,prebiotics,6
+"disease models, animal",prebiotics,6
+humans,presenilin-1,8
+male,prebiotics,5
+"mice, transgenic",prebiotics,3
+neuroprotective agents,probiotics,6
+blood-brain barrier,tau proteins,6
+lipopolysaccharides,neuroinflammatory diseases,6
+amyloid beta-peptides,"drugs, chinese herbal",7
+amyloid beta-peptides,rats,30
+amyloid beta-peptides,"rats, sprague-dawley",16
+cytokines,neuroprotective agents,3
+cytokines,rats,5
+cytokines,"rats, sprague-dawley",3
+"drugs, chinese herbal",rats,9
+"drugs, chinese herbal","rats, sprague-dawley",7
+hippocampus,neuroinflammatory diseases,8
+neuroprotective agents,rats,17
+neuroprotective agents,"rats, sprague-dawley",6
+"mice, transgenic",peptide fragments,5
+peptide fragments,probiotics,7
+"fatty acids, volatile",neurodegenerative diseases,3
+"fatty acids, volatile",parkinson disease,3
+biomarkers,hippocampus,4
+biomarkers,peptide fragments,4
+cognition,peptide fragments,4
+aged,lipopolysaccharides,3
+aged,parkinson disease,6
+lipopolysaccharides,neurodegenerative diseases,3
+microbiota,middle aged,4
+middle aged,parkinson disease,3
+probiotics,"rna, ribosomal, 16s",3
+rats,"rna, ribosomal, 16s",3
+female,presenilin-1,9
+amyloid beta-protein precursor,dysbiosis,6
+microglia,probiotics,4
+aging,"rna, ribosomal, 16s",3
+cytokines,dysbiosis,4
+dysbiosis,lipopolysaccharides,5
+neurodegenerative diseases,tau proteins,7
+"drugs, chinese herbal",peptide fragments,3
+fecal microbiota transplantation,"rats, sprague-dawley",3
+peptide fragments,rats,9
+peptide fragments,"rats, sprague-dawley",6
+antioxidants,mice,11
+amyloid,microglia,3
+cytokines,peptide fragments,3
+microglia,peptide fragments,4
+biomarkers,"mice, inbred c57bl",3
+blood-brain barrier,oxidative stress,7
+anti-bacterial agents,male,12
+biomarkers,inflammation,12
+amyloid,dysbiosis,5
+bacteria,rats,3
+oxidative stress,peptide fragments,6
+female,"rats, sprague-dawley",3
+fecal microbiota transplantation,middle aged,3
+dietary supplements,"mice, inbred c57bl",4
+female,risk factors,8
+female,signal transduction,7
+risk factors,signal transduction,3
+"drugs, chinese herbal",maze learning,4
+blood-brain barrier,"mice, inbred c57bl",7
+aged,blood-brain barrier,3
+"aged, 80 and over",amyloid beta-peptides,5
+amyloid beta-peptides,blood-brain barrier,18
+biomarkers,blood-brain barrier,5
+lipopolysaccharides,"mice, inbred c57bl",8
+hippocampus,signal transduction,10
+cognition,"rats, sprague-dawley",4
+female,neuroprotective agents,7
+neuroprotective agents,signal transduction,9
+microbiota,microglia,6
+neurodegenerative diseases,oxidative stress,15
+gastrointestinal tract,neurodegenerative diseases,7
+gastrointestinal tract,prebiotics,3
+blood-brain barrier,microglia,6
+aging,dementia,4
+blood-brain barrier,dementia,3
+blood-brain barrier,neurodegenerative diseases,8
+biomarkers,neurodegenerative diseases,6
+"drugs, chinese herbal",humans,13
+biomarkers,neuroprotective agents,3
+aged,hippocampus,4
+lipopolysaccharides,maze learning,3
+maze learning,probiotics,6
+"plaque, amyloid",probiotics,3
+hippocampus,probiotics,11
+maze learning,rats,7
+aging,biomarkers,3
+biomarkers,signal transduction,3
+"disease models, animal",parkinson disease,3
+female,parkinson disease,5
+aged,risk factors,8
+biomarkers,dementia,4
+cognitive dysfunction,risk factors,8
+dementia,middle aged,6
+dementia,risk factors,6
+male,risk factors,9
+middle aged,risk factors,7
+aged,amyloid,3
+amyloid,tau proteins,3
+hippocampus,lipopolysaccharides,6
+maze learning,"rats, sprague-dawley",6
+diet,neuroprotective agents,4
+hippocampus,inflammation,6
+blood-brain barrier,peptide fragments,3
+diet,dietary supplements,3
+feces,presenilin-1,3
+oxidative stress,parkinson disease,7
+antioxidants,neurodegenerative diseases,5
+dementia,disease progression,3
+dementia,microbiota,4
+"drugs, chinese herbal",oxidative stress,3
+"fatty acids, volatile",inflammation,3
+feces,"rats, sprague-dawley",3
+antioxidants,"mice, transgenic",3
+feces,hippocampus,5
+"rats, sprague-dawley",tau proteins,3
+maze learning,neuroprotective agents,3
+bacteria,biomarkers,4
+bacteria,parkinson disease,5
+biomarkers,parkinson disease,3
+male,parkinson disease,4
+aged,"mice, inbred c57bl",4
+aged,microglia,4
+"fatty acids, volatile",microbiota,4
+maze learning,oxidative stress,4
+cytokines,signal transduction,3
+blood-brain barrier,microbiota,8
+cytokines,oxidative stress,4
+aged,neuroprotective agents,3
+aged,cytokines,3
+biomarkers,microglia,3
+amyloid beta-protein precursor,peptide fragments,4
+"mice, inbred c57bl",rats,4
+amyloid beta-peptides,risk factors,3
+amyloid,neurodegenerative diseases,4
+bacteria,neurodegenerative diseases,6
+disease progression,neurodegenerative diseases,4
+microbiota,nervous system diseases,4
+aging,diet,5
+blood-brain barrier,neuroprotective agents,7
+diet,oxidative stress,3
+maze learning,tau proteins,3
+female,maze learning,3
+female,oxidative stress,4
+blood-brain barrier,hippocampus,3
+amyloid beta-protein precursor,biomarkers,3
+aging,hippocampus,4
+"aged, 80 and over",risk factors,4
+amyloid beta-peptides,antioxidants,8
+biomarkers,oxidative stress,5
+maze learning,peptide fragments,3
+neurodegenerative diseases,signal transduction,5
+parkinson disease,signal transduction,3
+diet,nervous system diseases,3
+nervous system diseases,prebiotics,3
