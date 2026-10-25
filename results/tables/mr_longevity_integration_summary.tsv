@@ -1,0 +1,9 @@
+metric	value
+n_mr_genera	123.0
+n_mapped_to_gmlp	86.0
+n_mr_nominal	6.0
+n_concordant_clean	3.0
+n_pleiotropy_flagged	1.0
+fisher_OR_longevity_protective_vs_mr_protective	1.6483516483516483
+fisher_p	0.4438356760177923
+n_mr_fdr_sig	0.0

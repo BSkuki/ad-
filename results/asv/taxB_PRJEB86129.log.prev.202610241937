@@ -1,0 +1,30 @@
+[PRJEB86129] 清单 102 个 run, 分组: AD=51 CTRL=51
+        细分: Alzheimer=51 control=51
+模式: single-end | 线程 6
+[cache] ft 命中, 跳过该步
+
+过滤保留 reads:
+            reads.in reads.out
+ERR14656113    15448     14637
+ERR14656115    70211     67231
+ERR14656117    19035     17584
+ERR14656119    26720     24729
+ERR14656121     7156      6877
+中位保留率: 92.5%
+质量分: 25 个取值, 最常见占 28.4% -> 有质量信息, USE_QUALS=TRUE
+[cache] errF 命中, 跳过该步
+[cache] seqtab 命中, 跳过该步
+
+ASV 表: 102 样本 x 6910 ASV
+[cache] seqtab_nochim 命中, 跳过该步
+去嵌合体: ASV 6910 -> 3866 | 保留 reads 94.6%
+assignTaxonomy — 参考库: silva_138.1_dada2_train_compressB.fa.gz:14667716:202610241855
+Finished processing reference fasta.注释成功 ASV: 3866/3866
+  属名补科前缀的 ASV: 83 条 (Oscillospiraceae UCG-002, Oscillospiraceae UCG-005, Oscillospiraceae NK4A214 group, Oscillospiraceae UCG-003 ...)
+
+属水平标签数: 344 | 未注释 ASV 占比: 0.9%
+Error in h(simpleError(msg, call)) : 
+  error in evaluating the argument 'X' in selecting a method for function 'sapply': object 'ddF' not found
+Calls: data.frame -> sapply -> .handleSimpleError -> h
+Execution halted
+EXIT=1

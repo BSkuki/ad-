@@ -1,0 +1,10 @@
+[queue 2026-10-23 08:04:07] 启动看门狗: 4 个队列, 并发上限 1 (锁 results/asv/.queue_watchdog.lock/)
+[queue 2026-10-24 15:27:09] 启动 PRJEB86129 (在跑 0/1): PRJEB86129 --threads 2 --min-ram 6
+[queue 2026-10-24 15:28:09] 启动 PRJNA1471705 (在跑 0/1): PRJNA1471705 --threads 2 --min-ram 6
+[queue 2026-10-24 15:29:10] 启动 PRJNA1090543 (在跑 0/1): PRJNA1090543 --runs PRJNA1090543_16S_only.tsv --threads 2 --min-ram 6
+[queue 2026-10-24 15:30:11] 全部队列已结束
+[queue 2026-10-24 15:30:11] === 最终状态 ===
+[queue 2026-10-24 15:30:11]   PRJEB86129: EXIT=1
+[queue 2026-10-24 15:30:11]   PRJNA1471705: EXIT=1
+[queue 2026-10-24 15:30:11]   PRJNA1090543: EXIT=1
+[queue 2026-10-24 15:30:11]   PRJNA1028813: EXIT=1

@@ -1,0 +1,15 @@
+signature	species_type	n_species
+aging-like depletion (百岁与青年同向降低)	binomial	10
+aging-like depletion (百岁与青年同向降低)	genus_only	20
+aging-like depletion (百岁与青年同向降低)	group	1
+centenarian-depleted	binomial	14
+centenarian-depleted	genus_only	42
+centenarian-depleted	group	4
+centenarian-enriched (百岁特异性富集)	binomial	3
+centenarian-enriched (百岁特异性富集)	genus_only	6
+centenarian-enriched (百岁特异性富集)	group	2
+not significant	binomial	15
+not significant	genus_only	22
+youth-associated retained (百岁与青年同向升高)	binomial	2
+youth-associated retained (百岁与青年同向升高)	genus_only	14
+youth-associated retained (百岁与青年同向升高)	group	1

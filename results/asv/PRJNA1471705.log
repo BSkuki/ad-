@@ -1,0 +1,25 @@
+[PRJNA1471705] 清单 35 个 run, 分组: AD=12 CTRL=11 MCI=12
+        细分: AD=12 MCI=12 normal_control=11
+模式: paired-end | 线程 2
+[cache] ft 命中, 跳过该步
+
+过滤保留 reads:
+            reads.in reads.out
+SRR38883034    66586     56114
+SRR38883035    80159     67748
+SRR38883036    95424     82249
+SRR38883037    41231     35033
+SRR38883038    73608     62149
+中位保留率: 85.3%
+质量分: 30 个取值, 最常见占 82.5% -> 有质量信息, USE_QUALS=TRUE
+[cache] errF 命中, 跳过该步
+[cache] errR 命中, 跳过该步
+[cache] seqtab 命中, 跳过该步
+
+ASV 表: 35 样本 x 123988 ASV
+[cache] seqtab_nochim 命中, 跳过该步
+去嵌合体: ASV 123988 -> 8646 | 保留 reads 31.5%
+assignTaxonomy (SILVA 138.1) — 大库, 可能需要较长时间...
+Error: Memory allocation failed.
+Execution halted
+EXIT=1

@@ -1,0 +1,8 @@
+metric	value
+n_gmlp_genera	148.0
+n_ad_genera	121.0
+n_matched	86.0
+n_protective_candidates	12.0
+n_risk_candidates	12.0
+fisher_OR_protective_vs_ADdepleted	0.8035714285714286
+fisher_p	0.6531734375876717

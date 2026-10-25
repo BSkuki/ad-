@@ -1,0 +1,337 @@
+[PRJEB86129] 清单 102 个 run, 分组: AD=51 CTRL=51
+        细分: Alzheimer=51 control=51
+模式: single-end | 线程 2
+Multithreading has been DISABLED, as forking is not supported on .Platform$OS.type 'windows'
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656113.fastq.gz
+Read in 15448, output 14637 (94.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656115.fastq.gz
+Read in 70211, output 67231 (95.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656117.fastq.gz
+Read in 19035, output 17584 (92.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656119.fastq.gz
+Read in 26720, output 24729 (92.5%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656121.fastq.gz
+Read in 7156, output 6877 (96.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656123.fastq.gz
+Read in 15553, output 14867 (95.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656125.fastq.gz
+Read in 7397, output 7063 (95.5%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656127.fastq.gz
+Read in 21786, output 20170 (92.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656129.fastq.gz
+Read in 25115, output 23441 (93.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656131.fastq.gz
+Read in 14188, output 13174 (92.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656132.fastq.gz
+Read in 80162, output 75974 (94.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656134.fastq.gz
+Read in 9944, output 9496 (95.5%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656136.fastq.gz
+Read in 45933, output 44443 (96.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656138.fastq.gz
+Read in 11097, output 10449 (94.2%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656140.fastq.gz
+Read in 15112, output 14294 (94.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656142.fastq.gz
+Read in 45599, output 43182 (94.7%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656144.fastq.gz
+Read in 35545, output 33803 (95.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656147.fastq.gz
+Read in 37666, output 35285 (93.7%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656149.fastq.gz
+Read in 28297, output 26690 (94.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656151.fastq.gz
+Read in 53842, output 51810 (96.2%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656153.fastq.gz
+Read in 37946, output 36463 (96.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656155.fastq.gz
+Read in 21907, output 21527 (98.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656157.fastq.gz
+Read in 47488, output 44479 (93.7%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656159.fastq.gz
+Read in 21589, output 21289 (98.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656160.fastq.gz
+Read in 39634, output 37623 (94.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656161.fastq.gz
+Read in 72070, output 68509 (95.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656163.fastq.gz
+Read in 44491, output 40733 (91.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656165.fastq.gz
+Read in 35370, output 33561 (94.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656166.fastq.gz
+Read in 33045, output 31328 (94.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656168.fastq.gz
+Read in 35275, output 28168 (79.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656174.fastq.gz
+Read in 52051, output 44305 (85.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656176.fastq.gz
+Read in 37669, output 31880 (84.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656179.fastq.gz
+Read in 53802, output 46035 (85.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656181.fastq.gz
+Read in 35582, output 30542 (85.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656183.fastq.gz
+Read in 29075, output 25805 (88.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656186.fastq.gz
+Read in 37246, output 28978 (77.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656188.fastq.gz
+Read in 44358, output 37742 (85.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656190.fastq.gz
+Read in 51213, output 43076 (84.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656192.fastq.gz
+Read in 39605, output 34478 (87.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656194.fastq.gz
+Read in 46228, output 37810 (81.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656196.fastq.gz
+Read in 51479, output 41727 (81.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656198.fastq.gz
+Read in 35512, output 30200 (85%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656200.fastq.gz
+Read in 46183, output 37818 (81.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656202.fastq.gz
+Read in 72847, output 60127 (82.5%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656205.fastq.gz
+Read in 64336, output 51572 (80.2%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656207.fastq.gz
+Read in 37408, output 29608 (79.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656209.fastq.gz
+Read in 42666, output 34991 (82%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656211.fastq.gz
+Read in 55966, output 46374 (82.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656212.fastq.gz
+Read in 41346, output 35730 (86.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656213.fastq.gz
+Read in 37584, output 30317 (80.7%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656214.fastq.gz
+Read in 83972, output 66346 (79%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656114.fastq.gz
+Read in 27032, output 26076 (96.5%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656116.fastq.gz
+Read in 22829, output 21684 (95%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656118.fastq.gz
+Read in 49675, output 48168 (97%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656120.fastq.gz
+Read in 20817, output 19444 (93.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656122.fastq.gz
+Read in 59581, output 58731 (98.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656124.fastq.gz
+Read in 100793, output 96196 (95.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656126.fastq.gz
+Read in 43354, output 41392 (95.5%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656128.fastq.gz
+Read in 37790, output 34050 (90.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656130.fastq.gz
+Read in 14305, output 13571 (94.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656133.fastq.gz
+Read in 14181, output 13712 (96.7%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656135.fastq.gz
+Read in 26632, output 25639 (96.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656137.fastq.gz
+Read in 10471, output 10054 (96%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656139.fastq.gz
+Read in 15054, output 14612 (97.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656141.fastq.gz
+Read in 15466, output 14424 (93.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656143.fastq.gz
+Read in 23508, output 22468 (95.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656145.fastq.gz
+Read in 43123, output 41540 (96.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656146.fastq.gz
+Read in 28739, output 27162 (94.5%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656148.fastq.gz
+Read in 50265, output 47089 (93.7%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656150.fastq.gz
+Read in 51983, output 49822 (95.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656152.fastq.gz
+Read in 40728, output 38833 (95.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656154.fastq.gz
+Read in 24252, output 23768 (98%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656156.fastq.gz
+Read in 38887, output 37388 (96.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656158.fastq.gz
+Read in 44006, output 41702 (94.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656162.fastq.gz
+Read in 40104, output 37947 (94.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656164.fastq.gz
+Read in 55975, output 52153 (93.2%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656167.fastq.gz
+Read in 76310, output 65333 (85.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656169.fastq.gz
+Read in 30567, output 25195 (82.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656170.fastq.gz
+Read in 51864, output 43716 (84.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656171.fastq.gz
+Read in 48180, output 40910 (84.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656172.fastq.gz
+Read in 40119, output 34278 (85.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656173.fastq.gz
+Read in 68583, output 57230 (83.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656175.fastq.gz
+Read in 36867, output 30715 (83.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656177.fastq.gz
+Read in 37631, output 31007 (82.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656178.fastq.gz
+Read in 55389, output 45163 (81.5%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656180.fastq.gz
+Read in 32794, output 28230 (86.1%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656182.fastq.gz
+Read in 36028, output 30138 (83.7%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656184.fastq.gz
+Read in 55739, output 47158 (84.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656185.fastq.gz
+Read in 44318, output 37192 (83.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656187.fastq.gz
+Read in 42602, output 36592 (85.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656189.fastq.gz
+Read in 40477, output 22346 (55.2%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656191.fastq.gz
+Read in 23178, output 20694 (89.3%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656193.fastq.gz
+Read in 42583, output 35646 (83.7%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656195.fastq.gz
+Read in 50448, output 42577 (84.4%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656197.fastq.gz
+Read in 53310, output 44737 (83.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656199.fastq.gz
+Read in 42489, output 38921 (91.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656201.fastq.gz
+Read in 59778, output 48872 (81.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656203.fastq.gz
+Read in 35785, output 29911 (83.6%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656204.fastq.gz
+Read in 34871, output 28199 (80.9%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656206.fastq.gz
+Read in 38019, output 30102 (79.2%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656208.fastq.gz
+Read in 58295, output 50003 (85.8%) filtered sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJEB86129\filtered\ERR14656210.fastq.gz
+Read in 40819, output 34885 (85.5%) filtered sequences.
+
+过滤保留 reads:
+            reads.in reads.out
+ERR14656113    15448     14637
+ERR14656115    70211     67231
+ERR14656117    19035     17584
+ERR14656119    26720     24729
+ERR14656121     7156      6877
+中位保留率: 92.5%
+质量分: 25 个取值, 最常见占 28.4% -> 有质量信息, USE_QUALS=TRUE
+102310361 total bases in 407611 reads from 16 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 ................
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+Convergence after  5  rounds.
+Sample 1 - 14637 reads in 4343 unique sequences.
+Sample 2 - 67231 reads in 15584 unique sequences.
+Sample 3 - 17584 reads in 5432 unique sequences.
+Sample 4 - 24729 reads in 7081 unique sequences.
+Sample 5 - 6877 reads in 2416 unique sequences.
+Sample 6 - 14867 reads in 4565 unique sequences.
+Sample 7 - 7063 reads in 2428 unique sequences.
+Sample 8 - 20170 reads in 6563 unique sequences.
+Sample 9 - 23441 reads in 6243 unique sequences.
+Sample 10 - 13174 reads in 3912 unique sequences.
+Sample 11 - 75974 reads in 18279 unique sequences.
+Sample 12 - 9496 reads in 2658 unique sequences.
+Sample 13 - 44443 reads in 11074 unique sequences.
+Sample 14 - 10449 reads in 3520 unique sequences.
+Sample 15 - 14294 reads in 4649 unique sequences.
+Sample 16 - 43182 reads in 12459 unique sequences.
+Sample 17 - 33803 reads in 9089 unique sequences.
+Sample 18 - 35285 reads in 10663 unique sequences.
+Sample 19 - 26690 reads in 8969 unique sequences.
+Sample 20 - 51810 reads in 14269 unique sequences.
+Sample 21 - 36463 reads in 10471 unique sequences.
+Sample 22 - 21527 reads in 5969 unique sequences.
+Sample 23 - 44479 reads in 11688 unique sequences.
+Sample 24 - 21289 reads in 6343 unique sequences.
+Sample 25 - 37623 reads in 10384 unique sequences.
+Sample 26 - 68509 reads in 16428 unique sequences.
+Sample 27 - 40733 reads in 11893 unique sequences.
+Sample 28 - 33561 reads in 8148 unique sequences.
+Sample 29 - 31328 reads in 10102 unique sequences.
+Sample 30 - 28168 reads in 10118 unique sequences.
+Sample 31 - 44305 reads in 13225 unique sequences.
+Sample 32 - 31880 reads in 10283 unique sequences.
+Sample 33 - 46035 reads in 15641 unique sequences.
+Sample 34 - 30542 reads in 11083 unique sequences.
+Sample 35 - 25805 reads in 7414 unique sequences.
+Sample 36 - 28978 reads in 8831 unique sequences.
+Sample 37 - 37742 reads in 13863 unique sequences.
+Sample 38 - 43076 reads in 14759 unique sequences.
+Sample 39 - 34478 reads in 11255 unique sequences.
+Sample 40 - 37810 reads in 14415 unique sequences.
+Sample 41 - 41727 reads in 13000 unique sequences.
+Sample 42 - 30200 reads in 10169 unique sequences.
+Sample 43 - 37818 reads in 15306 unique sequences.
+Sample 44 - 60127 reads in 18467 unique sequences.
+Sample 45 - 51572 reads in 16394 unique sequences.
+Sample 46 - 29608 reads in 9342 unique sequences.
+Sample 47 - 34991 reads in 11934 unique sequences.
+Sample 48 - 46374 reads in 16044 unique sequences.
+Sample 49 - 35730 reads in 10354 unique sequences.
+Sample 50 - 30317 reads in 10938 unique sequences.
+Sample 51 - 66346 reads in 21647 unique sequences.
+Sample 52 - 26076 reads in 7981 unique sequences.
+Sample 53 - 21684 reads in 6173 unique sequences.
+Sample 54 - 48168 reads in 12601 unique sequences.
+Sample 55 - 19444 reads in 5996 unique sequences.
+Sample 56 - 58731 reads in 11452 unique sequences.
+Sample 57 - 96196 reads in 22144 unique sequences.
+Sample 58 - 41392 reads in 12694 unique sequences.
+Sample 59 - 34050 reads in 10379 unique sequences.
+Sample 60 - 13571 reads in 3898 unique sequences.
+Sample 61 - 13712 reads in 3993 unique sequences.
+Sample 62 - 25639 reads in 6654 unique sequences.
+Sample 63 - 10054 reads in 3122 unique sequences.
+Sample 64 - 14612 reads in 4436 unique sequences.
+Sample 65 - 14424 reads in 4531 unique sequences.
+Sample 66 - 22468 reads in 5927 unique sequences.
+Sample 67 - 41540 reads in 10188 unique sequences.
+Sample 68 - 27162 reads in 8310 unique sequences.
+Sample 69 - 47089 reads in 13779 unique sequences.
+Sample 70 - 49822 reads in 12236 unique sequences.
+Sample 71 - 38833 reads in 11384 unique sequences.
+Sample 72 - 23768 reads in 7097 unique sequences.
+Sample 73 - 37388 reads in 11701 unique sequences.
+Sample 74 - 41702 reads in 11936 unique sequences.
+Sample 75 - 37947 reads in 10864 unique sequences.
+Sample 76 - 52153 reads in 14915 unique sequences.
+Sample 77 - 65333 reads in 20832 unique sequences.
+Sample 78 - 25195 reads in 6790 unique sequences.
+Sample 79 - 43716 reads in 13769 unique sequences.
+Sample 80 - 40910 reads in 13196 unique sequences.
+Sample 81 - 34278 reads in 10947 unique sequences.
+Sample 82 - 57230 reads in 17014 unique sequences.
+Sample 83 - 30715 reads in 10631 unique sequences.
+Sample 84 - 31007 reads in 11231 unique sequences.
+Sample 85 - 45163 reads in 16915 unique sequences.
+Sample 86 - 28230 reads in 9804 unique sequences.
+Sample 87 - 30138 reads in 9642 unique sequences.
+Sample 88 - 47158 reads in 15880 unique sequences.
+Sample 89 - 37192 reads in 12578 unique sequences.
+Sample 90 - 36592 reads in 11149 unique sequences.
+Sample 91 - 22346 reads in 8484 unique sequences.
+Sample 92 - 20694 reads in 6801 unique sequences.
+Sample 93 - 35646 reads in 12144 unique sequences.
+Sample 94 - 42577 reads in 13722 unique sequences.
+Sample 95 - 44737 reads in 16720 unique sequences.
+Sample 96 - 38921 reads in 12394 unique sequences.
+Sample 97 - 48872 reads in 14766 unique sequences.
+Sample 98 - 29911 reads in 11721 unique sequences.
+Sample 99 - 28199 reads in 9884 unique sequences.
+Sample 100 - 30102 reads in 10668 unique sequences.
+Sample 101 - 50003 reads in 15274 unique sequences.
+Sample 102 - 34885 reads in 11355 unique sequences.
+
+   selfConsist step 2
+ASV 表: 102 样本 x 6910 ASV
+Identified 3044 bimeras out of 6910 input sequences.
+去嵌合体: ASV 6910 -> 3866 | 保留 reads 94.6%
+assignTaxonomy (SILVA 138.1) — 大库, 可能需要较长时间...
+Error: Memory allocation failed.
+Execution halted
+EXIT=1

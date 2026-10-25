@@ -1,0 +1,737 @@
+gmlp_name	harmonized_name	canon	changed
+Coprococcus 1	Coprococcus	coprococcus	True
+Coprococcus 2	Coprococcus	coprococcus	True
+Coprococcus 3	Coprococcus	coprococcus	True
+Ruminiclostridium 1	Ruminiclostridium	ruminiclostridium	True
+Ruminiclostridium 5	Ruminiclostridium	ruminiclostridium	True
+Ruminiclostridium 6	Ruminiclostridium	ruminiclostridium	True
+Ruminiclostridium 9	Ruminiclostridium	ruminiclostridium	True
+Ruminococcus 1	Ruminococcus	ruminococcus	True
+Ruminococcus 2	Ruminococcus	ruminococcus	True
+Tyzzerella 3	Tyzzerella	tyzzerella	True
+Tyzzerella 4	Tyzzerella	tyzzerella	True
+ASF356	ASF356	asf356	False
+Abiotrophia	Abiotrophia	abiotrophia	False
+Acetanaerobacterium	Acetanaerobacterium	acetanaerobacterium	False
+Acetitomaculum	Acetitomaculum	acetitomaculum	False
+Acetoanaerobium	Acetoanaerobium	acetoanaerobium	False
+Acholeplasma	Acholeplasma	acholeplasma	False
+Achromobacter	Achromobacter	achromobacter	False
+Acidaminococcus	Acidaminococcus	acidaminococcus	False
+Acidipropionibacterium	Acidipropionibacterium	acidipropionibacterium	False
+Acidovorax	Acidovorax	acidovorax	False
+Acinetobacter	Acinetobacter	acinetobacter	False
+Actinobacillus	Actinobacillus	actinobacillus	False
+Actinomyces	Actinomyces	actinomyces	False
+Adhaeribacter	Adhaeribacter	adhaeribacter	False
+Adlercreutzia	Adlercreutzia	adlercreutzia	False
+Advenella	Advenella	advenella	False
+Aequorivita	Aequorivita	aequorivita	False
+Aeriscardovia	Aeriscardovia	aeriscardovia	False
+Aerococcus	Aerococcus	aerococcus	False
+Aeromicrobium	Aeromicrobium	aeromicrobium	False
+Aeromonas	Aeromonas	aeromonas	False
+Aestuariicella	Aestuariicella	aestuariicella	False
+Aestuariimicrobium	Aestuariimicrobium	aestuariimicrobium	False
+Agathobacter	Agathobacter	agathobacter	False
+Aggregatibacter	Aggregatibacter	aggregatibacter	False
+Agromyces	Agromyces	agromyces	False
+Akkermansia	Akkermansia	akkermansia	False
+Albirhodobacter	Albirhodobacter	albirhodobacter	False
+Alcaligenes	Alcaligenes	alcaligenes	False
+Alcanivorax	Alcanivorax	alcanivorax	False
+Algoriphagus	Algoriphagus	algoriphagus	False
+Alicycliphilus	Alicycliphilus	alicycliphilus	False
+Aliicoccus	Aliicoccus	aliicoccus	False
+Aliidiomarina	Aliidiomarina	aliidiomarina	False
+Aliihoeflea	Aliihoeflea	aliihoeflea	False
+Alistipes	Alistipes	alistipes	False
+Alkaliphilus	Alkaliphilus	alkaliphilus	False
+Alkanibacter	Alkanibacter	alkanibacter	False
+Alkanindiges	Alkanindiges	alkanindiges	False
+Allisonella	Allisonella	allisonella	False
+Allobaculum	Allobaculum	allobaculum	False
+Alloiococcus	Alloiococcus	alloiococcus	False
+Alloprevotella	Alloprevotella	alloprevotella	False
+Alloscardovia	Alloscardovia	alloscardovia	False
+Altererythrobacter	Altererythrobacter	altererythrobacter	False
+Aminobacter	Aminobacter	aminobacter	False
+Amphibacillus	Amphibacillus	amphibacillus	False
+Anaerobiospirillum	Anaerobiospirillum	anaerobiospirillum	False
+Anaerococcus	Anaerococcus	anaerococcus	False
+Anaerofilum	Anaerofilum	anaerofilum	False
+Anaerofustis	Anaerofustis	anaerofustis	False
+Anaeroglobus	Anaeroglobus	anaeroglobus	False
+Anaeromyxobacter	Anaeromyxobacter	anaeromyxobacter	False
+Anaeroplasma	Anaeroplasma	anaeroplasma	False
+Anaerosporobacter	Anaerosporobacter	anaerosporobacter	False
+Anaerostipes	Anaerostipes	anaerostipes	False
+Anaerotruncus	Anaerotruncus	anaerotruncus	False
+Anaerovibrio	Anaerovibrio	anaerovibrio	False
+Anaerovorax	Anaerovorax	anaerovorax	False
+Angelakisella	Angelakisella	angelakisella	False
+Anoxybacillus	Anoxybacillus	anoxybacillus	False
+Antricoccus	Antricoccus	antricoccus	False
+Aquabacterium	Aquabacterium	aquabacterium	False
+Aquamicrobium	Aquamicrobium	aquamicrobium	False
+Aquaspirillum	Aquaspirillum	aquaspirillum	False
+Aquicella	Aquicella	aquicella	False
+Arcanobacterium	Arcanobacterium	arcanobacterium	False
+Arcobacter	Arcobacter	arcobacter	False
+Arenibacter	Arenibacter	arenibacter	False
+Arenimonas	Arenimonas	arenimonas	False
+Asaccharobacter	Asaccharobacter	asaccharobacter	False
+Asinibacterium	Asinibacterium	asinibacterium	False
+Asteroleplasma	Asteroleplasma	asteroleplasma	False
+Atopobium	Atopobium	atopobium	False
+Atopostipes	Atopostipes	atopostipes	False
+Aureimonas	Aureimonas	aureimonas	False
+Azorhizobium	Azorhizobium	azorhizobium	False
+Azospira	Azospira	azospira	False
+Azospirillum	Azospirillum	azospirillum	False
+Bacillus	Bacillus	bacillus	False
+Bacteroides	Bacteroides	bacteroides	False
+Balneola	Balneola	balneola	False
+Barnesiella	Barnesiella	barnesiella	False
+Bauldia	Bauldia	bauldia	False
+Bdellovibrio	Bdellovibrio	bdellovibrio	False
+Belliella	Belliella	belliella	False
+Bergeyella	Bergeyella	bergeyella	False
+Bifidobacterium	Bifidobacterium	bifidobacterium	False
+Bilophila	Bilophila	bilophila	False
+Blastocatella	Blastocatella	blastocatella	False
+Blastococcus	Blastococcus	blastococcus	False
+Blastomonas	Blastomonas	blastomonas	False
+Blastopirellula	Blastopirellula	blastopirellula	False
+Blautia	Blautia	blautia	False
+Bogoriella	Bogoriella	bogoriella	False
+Bordetella	Bordetella	bordetella	False
+Bosea	Bosea	bosea	False
+Brachybacterium	Brachybacterium	brachybacterium	False
+Brachyspira	Brachyspira	brachyspira	False
+Bradyrhizobium	Bradyrhizobium	bradyrhizobium	False
+Brevibacillus	Brevibacillus	brevibacillus	False
+Brevibacterium	Brevibacterium	brevibacterium	False
+Brevundimonas	Brevundimonas	brevundimonas	False
+Breznakia	Breznakia	breznakia	False
+Brumimicrobium	Brumimicrobium	brumimicrobium	False
+Bryobacter	Bryobacter	bryobacter	False
+Bulleidia	Bulleidia	bulleidia	False
+Burkholderia-Caballeronia-Paraburkholderia	Burkholderia-Caballeronia-Paraburkholderia	burkholderia-caballeronia-paraburkholderia	False
+Butyricicoccus	Butyricicoccus	butyricicoccus	False
+Butyricimonas	Butyricimonas	butyricimonas	False
+Butyrivibrio	Butyrivibrio	butyrivibrio	False
+Butyrivibrio 2	Butyrivibrio 2	butyrivibrio 2	False
+CAG-352	CAG-352	cag-352	False
+CAG-56	CAG-56	cag-56	False
+CAG-873	CAG-873	cag-873	False
+Caldicoprobacter	Caldicoprobacter	caldicoprobacter	False
+Campylobacter	Campylobacter	campylobacter	False
+Candidatus Alysiosphaera	Candidatus Alysiosphaera	candidatus alysiosphaera	False
+Candidatus Megaira	Candidatus Megaira	candidatus megaira	False
+Candidatus Melainabacteria bacterium MEL.A1	Candidatus Melainabacteria bacterium MEL.A1	candidatus melainabacteria bacterium mel.a1	False
+Candidatus Methanomethylophilus	Candidatus Methanomethylophilus	candidatus methanomethylophilus	False
+Candidatus Methanoplasma	Candidatus Methanoplasma	candidatus methanoplasma	False
+Candidatus Nitrosotenuis	Candidatus Nitrosotenuis	candidatus nitrosotenuis	False
+Candidatus Nucleicultrix	Candidatus Nucleicultrix	candidatus nucleicultrix	False
+Candidatus Odyssella	Candidatus Odyssella	candidatus odyssella	False
+Candidatus Paracaedibacter	Candidatus Paracaedibacter	candidatus paracaedibacter	False
+Candidatus Rubidus	Candidatus Rubidus	candidatus rubidus	False
+Candidatus Saccharibacteria oral taxon TM7x	Candidatus Saccharibacteria oral taxon TM7x	candidatus saccharibacteria oral taxon tm7x	False
+Candidatus Saccharimonas	Candidatus Saccharimonas	candidatus saccharimonas	False
+Candidatus Soleaferrea	Candidatus Soleaferrea	candidatus soleaferrea	False
+Candidatus Stoquefichus	Candidatus Stoquefichus	candidatus stoquefichus	False
+Capnocytophaga	Capnocytophaga	capnocytophaga	False
+Caproiciproducens	Caproiciproducens	caproiciproducens	False
+Cardiobacterium	Cardiobacterium	cardiobacterium	False
+Carnobacterium	Carnobacterium	carnobacterium	False
+Castellaniella	Castellaniella	castellaniella	False
+Catabacter	Catabacter	catabacter	False
+Catenibacterium	Catenibacterium	catenibacterium	False
+Catenisphaera	Catenisphaera	catenisphaera	False
+Catonella	Catonella	catonella	False
+Caulobacter	Caulobacter	caulobacter	False
+Cavicella	Cavicella	cavicella	False
+Cellulosilyticum	Cellulosilyticum	cellulosilyticum	False
+Cellvibrio	Cellvibrio	cellvibrio	False
+Cerasicoccus	Cerasicoccus	cerasicoccus	False
+Cetobacterium	Cetobacterium	cetobacterium	False
+Chlamydia	Chlamydia	chlamydia	False
+Christensenellaceae R-7 group	Christensenellaceae R-7 group	christensenellaceae r-7	False
+Chryseobacterium	Chryseobacterium	chryseobacterium	False
+Chryseolinea	Chryseolinea	chryseolinea	False
+Chryseomicrobium	Chryseomicrobium	chryseomicrobium	False
+Chthoniobacter	Chthoniobacter	chthoniobacter	False
+Chujaibacter	Chujaibacter	chujaibacter	False
+Citricoccus	Citricoccus	citricoccus	False
+Citrobacter	Citrobacter	citrobacter	False
+Clavibacter	Clavibacter	clavibacter	False
+Cloacibacillus	Cloacibacillus	cloacibacillus	False
+Cloacibacterium	Cloacibacterium	cloacibacterium	False
+Clostridiisalibacter	Clostridiisalibacter	clostridiisalibacter	False
+Clostridioides	Clostridioides	clostridioides	False
+Clostridium sensu stricto 1	Clostridium sensu stricto 1	clostridium sensu stricto 1	False
+Clostridium sensu stricto 11	Clostridium sensu stricto 11	clostridium sensu stricto 11	False
+Clostridium sensu stricto 12	Clostridium sensu stricto 12	clostridium sensu stricto 12	False
+Clostridium sensu stricto 13	Clostridium sensu stricto 13	clostridium sensu stricto 13	False
+Clostridium sensu stricto 2	Clostridium sensu stricto 2	clostridium sensu stricto 2	False
+Clostridium sensu stricto 3	Clostridium sensu stricto 3	clostridium sensu stricto 3	False
+Clostridium sensu stricto 6	Clostridium sensu stricto 6	clostridium sensu stricto 6	False
+Clostridium sp. CAG:306	Clostridium sp. CAG:306	clostridium sp. cag:306	False
+Clostridium sp. K4410.MGS-306	Clostridium sp. K4410.MGS-306	clostridium sp. k4410.mgs-306	False
+Cnuella	Cnuella	cnuella	False
+Collinsella	Collinsella	collinsella	False
+Comamonas	Comamonas	comamonas	False
+Constrictibacter	Constrictibacter	constrictibacter	False
+Coprobacillus	Coprobacillus	coprobacillus	False
+Coprobacter	Coprobacter	coprobacter	False
+Coriobacteriaceae UCG-002	Coriobacteriaceae UCG-002	coriobacteriaceae ucg-002	False
+Coriobacteriaceae UCG-003	Coriobacteriaceae UCG-003	coriobacteriaceae ucg-003	False
+Corynebacterium	Corynebacterium	corynebacterium	False
+Corynebacterium 1	Corynebacterium 1	corynebacterium 1	False
+Criibacterium bergeronii	Criibacterium bergeronii	criibacterium bergeronii	False
+Cronobacter	Cronobacter	cronobacter	False
+Cryomorpha	Cryomorpha	cryomorpha	False
+Cryptobacterium	Cryptobacterium	cryptobacterium	False
+Cuneatibacter	Cuneatibacter	cuneatibacter	False
+Curvibacter	Curvibacter	curvibacter	False
+Cutibacterium	Cutibacterium	cutibacterium	False
+Dechlorobacter	Dechlorobacter	dechlorobacter	False
+Dechloromonas	Dechloromonas	dechloromonas	False
+Defluviitalea	Defluviitalea	defluviitalea	False
+Defluviitaleaceae UCG-011	Defluviitaleaceae UCG-011	defluviitaleaceae ucg-011	False
+Deinococcus	Deinococcus	deinococcus	False
+Delftia	Delftia	delftia	False
+Denitrobacterium	Denitrobacterium	denitrobacterium	False
+Dermabacter	Dermabacter	dermabacter	False
+Dermacoccus	Dermacoccus	dermacoccus	False
+Dermatophilus	Dermatophilus	dermatophilus	False
+Desulfobulbus	Desulfobulbus	desulfobulbus	False
+Desulfonispora	Desulfonispora	desulfonispora	False
+Desulfotomaculum	Desulfotomaculum	desulfotomaculum	False
+Desulfovibrio	Desulfovibrio	desulfovibrio	False
+Desulfuromonas	Desulfuromonas	desulfuromonas	False
+Devosia	Devosia	devosia	False
+Dialister	Dialister	dialister	False
+Dielma	Dielma	dielma	False
+Dietzia	Dietzia	dietzia	False
+Dokdonella	Dokdonella	dokdonella	False
+Dolosicoccus	Dolosicoccus	dolosicoccus	False
+Dolosigranulum	Dolosigranulum	dolosigranulum	False
+Dongia	Dongia	dongia	False
+Dorea	Dorea	dorea	False
+Dubosiella	Dubosiella	dubosiella	False
+Dyella	Dyella	dyella	False
+Dysgonomonas	Dysgonomonas	dysgonomonas	False
+Edwardsiella	Edwardsiella	edwardsiella	False
+Eggerthella	Eggerthella	eggerthella	False
+Eggerthia	Eggerthia	eggerthia	False
+Eikenella	Eikenella	eikenella	False
+Eisenbergiella	Eisenbergiella	eisenbergiella	False
+Elizabethkingia	Elizabethkingia	elizabethkingia	False
+Elusimicrobium	Elusimicrobium	elusimicrobium	False
+Empedobacter	Empedobacter	empedobacter	False
+Enhydrobacter	Enhydrobacter	enhydrobacter	False
+Enorma	Enorma	enorma	False
+Enteractinococcus	Enteractinococcus	enteractinococcus	False
+Enterobacter	Enterobacter	enterobacter	False
+Enterococcus	Enterococcus	enterococcus	False
+Enterorhabdus	Enterorhabdus	enterorhabdus	False
+Epulopiscium	Epulopiscium	epulopiscium	False
+Erysipelatoclostridium	Erysipelatoclostridium	erysipelatoclostridium	False
+Erysipelothrix	Erysipelothrix	erysipelothrix	False
+Erysipelotrichaceae UCG-003	Erysipelotrichaceae UCG-003	erysipelotrichaceae ucg-003	False
+Erysipelotrichaceae UCG-004	Erysipelotrichaceae UCG-004	erysipelotrichaceae ucg-004	False
+Erysipelotrichaceae UCG-006	Erysipelotrichaceae UCG-006	erysipelotrichaceae ucg-006	False
+Erysipelotrichaceae UCG-009	Erysipelotrichaceae UCG-009	erysipelotrichaceae ucg-009	False
+Erysipelotrichaceae UCG-010	Erysipelotrichaceae UCG-010	erysipelotrichaceae ucg-010	False
+Escherichia-Shigella	Escherichia-Shigella	escherichia-shigella	False
+Eubacterium	Eubacterium	eubacterium	False
+Exiguobacterium	Exiguobacterium	exiguobacterium	False
+Ezakiella	Ezakiella	ezakiella	False
+Facklamia	Facklamia	facklamia	False
+Faecalibacterium	Faecalibacterium	faecalibacterium	False
+Faecalicoccus	Faecalicoccus	faecalicoccus	False
+Faecalitalea	Faecalitalea	faecalitalea	False
+Family XIII AD3011 group	Family XIII AD3011 group	family xiii ad3011	False
+Family XIII UCG-001	Family XIII UCG-001	family xiii ucg-001	False
+Fastidiosipila	Fastidiosipila	fastidiosipila	False
+Ferruginibacter	Ferruginibacter	ferruginibacter	False
+Filifactor	Filifactor	filifactor	False
+Filomicrobium	Filomicrobium	filomicrobium	False
+Finegoldia	Finegoldia	finegoldia	False
+Flaviflexus	Flaviflexus	flaviflexus	False
+Flavihumibacter	Flavihumibacter	flavihumibacter	False
+Flavisolibacter	Flavisolibacter	flavisolibacter	False
+Flavobacterium	Flavobacterium	flavobacterium	False
+Flavonifractor	Flavonifractor	flavonifractor	False
+Flexilinea	Flexilinea	flexilinea	False
+Fluviicola	Fluviicola	fluviicola	False
+Fodinicola	Fodinicola	fodinicola	False
+Fontimonas	Fontimonas	fontimonas	False
+Fournierella	Fournierella	fournierella	False
+Franconibacter	Franconibacter	franconibacter	False
+Fretibacterium	Fretibacterium	fretibacterium	False
+Fructobacillus	Fructobacillus	fructobacillus	False
+FukuN18 freshwater group	FukuN18 freshwater group	fukun18 freshwater	False
+Fusicatenibacter	Fusicatenibacter	fusicatenibacter	False
+Fusobacterium	Fusobacterium	fusobacterium	False
+GCA-900066225	GCA-900066225	gca-900066225	False
+GCA-900066575	GCA-900066575	gca-900066575	False
+GCA-900066755	GCA-900066755	gca-900066755	False
+Galbibacter	Galbibacter	galbibacter	False
+Gallicola	Gallicola	gallicola	False
+Gardnerella	Gardnerella	gardnerella	False
+Garicola	Garicola	garicola	False
+Gelidibacter	Gelidibacter	gelidibacter	False
+Gemella	Gemella	gemella	False
+Geminicoccus	Geminicoccus	geminicoccus	False
+Gemmatirosa	Gemmatirosa	gemmatirosa	False
+Gemmobacter	Gemmobacter	gemmobacter	False
+Geobacillus	Geobacillus	geobacillus	False
+Georgenia	Georgenia	georgenia	False
+Geothermobacter	Geothermobacter	geothermobacter	False
+Gillisia	Gillisia	gillisia	False
+Globicatella	Globicatella	globicatella	False
+Glutamicibacter	Glutamicibacter	glutamicibacter	False
+Gordonia	Gordonia	gordonia	False
+Gordonibacter	Gordonibacter	gordonibacter	False
+Gottschalkia	Gottschalkia	gottschalkia	False
+Gracilimonas	Gracilimonas	gracilimonas	False
+Granulicatella	Granulicatella	granulicatella	False
+Guggenheimella	Guggenheimella	guggenheimella	False
+Gulosibacter	Gulosibacter	gulosibacter	False
+Haematobacter	Haematobacter	haematobacter	False
+Haemophilus	Haemophilus	haemophilus	False
+Halioglobus	Halioglobus	halioglobus	False
+Haloechinothrix	Haloechinothrix	haloechinothrix	False
+Halomonas	Halomonas	halomonas	False
+Haoranjiania	Haoranjiania	haoranjiania	False
+Harryflintia	Harryflintia	harryflintia	False
+Hathewaya	Hathewaya	hathewaya	False
+Helcococcus	Helcococcus	helcococcus	False
+Helicobacter	Helicobacter	helicobacter	False
+Herbaspirillum	Herbaspirillum	herbaspirillum	False
+Herbinix	Herbinix	herbinix	False
+Hibiscus syriacus	Hibiscus syriacus	hibiscus syriacus	False
+Hirschia	Hirschia	hirschia	False
+Holdemanella	Holdemanella	holdemanella	False
+Holdemania	Holdemania	holdemania	False
+Howardella	Howardella	howardella	False
+Huakuichenia	Huakuichenia	huakuichenia	False
+Hungatella	Hungatella	hungatella	False
+Hydrogenoanaerobacterium	Hydrogenoanaerobacterium	hydrogenoanaerobacterium	False
+Hydrogenophaga	Hydrogenophaga	hydrogenophaga	False
+Hymenobacter	Hymenobacter	hymenobacter	False
+Hyphomicrobium	Hyphomicrobium	hyphomicrobium	False
+Idiomarina	Idiomarina	idiomarina	False
+Ignatzschineria	Ignatzschineria	ignatzschineria	False
+Ignavigranum	Ignavigranum	ignavigranum	False
+Incertae Sedis	Incertae Sedis	incertae sedis	False
+Intestinibacter	Intestinibacter	intestinibacter	False
+Intestinimonas	Intestinimonas	intestinimonas	False
+Jeotgalibaca	Jeotgalibaca	jeotgalibaca	False
+Jeotgalicoccus	Jeotgalicoccus	jeotgalicoccus	False
+Johnsonella	Johnsonella	johnsonella	False
+Jonquetella	Jonquetella	jonquetella	False
+Kingella	Kingella	kingella	False
+Klebsiella	Klebsiella	klebsiella	False
+Kluyvera	Kluyvera	kluyvera	False
+Kocuria	Kocuria	kocuria	False
+Kosakonia	Kosakonia	kosakonia	False
+Koukoulia	Koukoulia	koukoulia	False
+Kurthia	Kurthia	kurthia	False
+Lachnoanaerobaculum	Lachnoanaerobaculum	lachnoanaerobaculum	False
+Lachnoclostridium	Lachnoclostridium	lachnoclostridium	False
+Lachnoclostridium 10	Lachnoclostridium 10	lachnoclostridium 10	False
+Lachnoclostridium 5	Lachnoclostridium 5	lachnoclostridium 5	False
+Lachnospira	Lachnospira	lachnospira	False
+Lachnospiraceae AC2044 group	Lachnospiraceae AC2044 group	lachnospiraceae ac2044	False
+Lachnospiraceae FCS020 group	Lachnospiraceae FCS020 group	lachnospiraceae fcs020	False
+Lachnospiraceae FE2018 group	Lachnospiraceae FE2018 group	lachnospiraceae fe2018	False
+Lachnospiraceae NC2004 group	Lachnospiraceae NC2004 group	lachnospiraceae nc2004	False
+Lachnospiraceae ND3007 group	Lachnospiraceae ND3007 group	lachnospiraceae nd3007	False
+Lachnospiraceae NK3A20 group	Lachnospiraceae NK3A20 group	lachnospiraceae nk3a20	False
+Lachnospiraceae NK4A136 group	Lachnospiraceae NK4A136 group	lachnospiraceae nk4a136	False
+Lachnospiraceae NK4B4 group	Lachnospiraceae NK4B4 group	lachnospiraceae nk4b4	False
+Lachnospiraceae UCG-001	Lachnospiraceae UCG-001	lachnospiraceae ucg-001	False
+Lachnospiraceae UCG-002	Lachnospiraceae UCG-002	lachnospiraceae ucg-002	False
+Lachnospiraceae UCG-003	Lachnospiraceae UCG-003	lachnospiraceae ucg-003	False
+Lachnospiraceae UCG-004	Lachnospiraceae UCG-004	lachnospiraceae ucg-004	False
+Lachnospiraceae UCG-006	Lachnospiraceae UCG-006	lachnospiraceae ucg-006	False
+Lachnospiraceae UCG-007	Lachnospiraceae UCG-007	lachnospiraceae ucg-007	False
+Lachnospiraceae UCG-008	Lachnospiraceae UCG-008	lachnospiraceae ucg-008	False
+Lachnospiraceae UCG-010	Lachnospiraceae UCG-010	lachnospiraceae ucg-010	False
+Lacticigenium	Lacticigenium	lacticigenium	False
+Lactobacillus	Lactobacillus	lactobacillus	False
+Lactococcus	Lactococcus	lactococcus	False
+Lactonifactor	Lactonifactor	lactonifactor	False
+Lacunisphaera	Lacunisphaera	lacunisphaera	False
+Lampropedia	Lampropedia	lampropedia	False
+Laribacter	Laribacter	laribacter	False
+Lautropia	Lautropia	lautropia	False
+Lawsonella	Lawsonella	lawsonella	False
+Leadbetterella	Leadbetterella	leadbetterella	False
+Legionella	Legionella	legionella	False
+Leptospira	Leptospira	leptospira	False
+Leptotrichia	Leptotrichia	leptotrichia	False
+Leucobacter	Leucobacter	leucobacter	False
+Leuconostoc	Leuconostoc	leuconostoc	False
+Libanicoccus	Libanicoccus	libanicoccus	False
+Limnobacter	Limnobacter	limnobacter	False
+Listeria	Listeria	listeria	False
+Litorimonas	Litorimonas	litorimonas	False
+Luedemannella	Luedemannella	luedemannella	False
+Luteibacter	Luteibacter	luteibacter	False
+Luteimonas	Luteimonas	luteimonas	False
+Luteococcus	Luteococcus	luteococcus	False
+Luteolibacter	Luteolibacter	luteolibacter	False
+Lysinibacillus	Lysinibacillus	lysinibacillus	False
+Lysobacter	Lysobacter	lysobacter	False
+Macellibacteroides	Macellibacteroides	macellibacteroides	False
+Macrococcus	Macrococcus	macrococcus	False
+Mailhella	Mailhella	mailhella	False
+Marinicella	Marinicella	marinicella	False
+Marinilactibacillus	Marinilactibacillus	marinilactibacillus	False
+Mariniradius	Mariniradius	mariniradius	False
+Marinobacter	Marinobacter	marinobacter	False
+Marinospirillum	Marinospirillum	marinospirillum	False
+Marivirga	Marivirga	marivirga	False
+Marmoricola	Marmoricola	marmoricola	False
+Marvinbryantia	Marvinbryantia	marvinbryantia	False
+Massilia	Massilia	massilia	False
+Megamonas	Megamonas	megamonas	False
+Megasphaera	Megasphaera	megasphaera	False
+Membranicola	Membranicola	membranicola	False
+Merdibacter	Merdibacter	merdibacter	False
+Mesorhizobium	Mesorhizobium	mesorhizobium	False
+Methanobrevibacter	Methanobrevibacter	methanobrevibacter	False
+Methanocorpusculum	Methanocorpusculum	methanocorpusculum	False
+Methanosphaera	Methanosphaera	methanosphaera	False
+Methylobacterium	Methylobacterium	methylobacterium	False
+Methylophaga	Methylophaga	methylophaga	False
+Methylopila	Methylopila	methylopila	False
+Methyloversatilis	Methyloversatilis	methyloversatilis	False
+Microbacterium	Microbacterium	microbacterium	False
+Microbulbifer	Microbulbifer	microbulbifer	False
+Micrococcus	Micrococcus	micrococcus	False
+Microlunatus	Microlunatus	microlunatus	False
+Micropruina	Micropruina	micropruina	False
+Microvirga	Microvirga	microvirga	False
+Microvirgula	Microvirgula	microvirgula	False
+Millionella	Millionella	millionella	False
+Mitsuaria	Mitsuaria	mitsuaria	False
+Mitsuokella	Mitsuokella	mitsuokella	False
+Mobiluncus	Mobiluncus	mobiluncus	False
+Mogibacterium	Mogibacterium	mogibacterium	False
+Moheibacter	Moheibacter	moheibacter	False
+Monoraphidium neglectum	Monoraphidium neglectum	monoraphidium neglectum	False
+Morganella	Morganella	morganella	False
+Moryella	Moryella	moryella	False
+Mucispirillum	Mucispirillum	mucispirillum	False
+Murdochiella	Murdochiella	murdochiella	False
+Muribaculum	Muribaculum	muribaculum	False
+Muricauda	Muricauda	muricauda	False
+Murimonas	Murimonas	murimonas	False
+Musa ABB Group	Musa ABB Group	musa abb	False
+Musa itinerans	Musa itinerans	musa itinerans	False
+Mycobacterium	Mycobacterium	mycobacterium	False
+Mycoplasma	Mycoplasma	mycoplasma	False
+Myroides	Myroides	myroides	False
+Nakamurella	Nakamurella	nakamurella	False
+Nannocystis	Nannocystis	nannocystis	False
+Natronincola	Natronincola	natronincola	False
+Negativibacillus	Negativibacillus	negativibacillus	False
+Negativicoccus	Negativicoccus	negativicoccus	False
+Neisseria	Neisseria	neisseria	False
+Nelumbo nucifera	Nelumbo nucifera	nelumbo nucifera	False
+Neochlamydia	Neochlamydia	neochlamydia	False
+Nesterenkonia	Nesterenkonia	nesterenkonia	False
+Nevskia	Nevskia	nevskia	False
+Niabella	Niabella	niabella	False
+Nitrococcus	Nitrococcus	nitrococcus	False
+Nitrosomonas	Nitrosomonas	nitrosomonas	False
+Nitrospira	Nitrospira	nitrospira	False
+Nocardioides	Nocardioides	nocardioides	False
+Nordella	Nordella	nordella	False
+Nosocomiicoccus	Nosocomiicoccus	nosocomiicoccus	False
+Noviherbaspirillum	Noviherbaspirillum	noviherbaspirillum	False
+Novosphingobium	Novosphingobium	novosphingobium	False
+Nubsella	Nubsella	nubsella	False
+Oblitimonas	Oblitimonas	oblitimonas	False
+Oceanimonas	Oceanimonas	oceanimonas	False
+Oceaniovalibus	Oceaniovalibus	oceaniovalibus	False
+Oceanisphaera	Oceanisphaera	oceanisphaera	False
+Oceanobacillus	Oceanobacillus	oceanobacillus	False
+Oceanobacter	Oceanobacter	oceanobacter	False
+Ochrobactrum	Ochrobactrum	ochrobactrum	False
+Odoribacter	Odoribacter	odoribacter	False
+Ohtaekwangia	Ohtaekwangia	ohtaekwangia	False
+Oligella	Oligella	oligella	False
+Oligoflexus	Oligoflexus	oligoflexus	False
+Olsenella	Olsenella	olsenella	False
+Oribacterium	Oribacterium	oribacterium	False
+Ornithinicoccus	Ornithinicoccus	ornithinicoccus	False
+Ornithinimicrobium	Ornithinimicrobium	ornithinimicrobium	False
+Ornithobacterium	Ornithobacterium	ornithobacterium	False
+Oscillibacter	Oscillibacter	oscillibacter	False
+Oscillospira	Oscillospira	oscillospira	False
+Ottowia	Ottowia	ottowia	False
+Oxalobacter	Oxalobacter	oxalobacter	False
+Paenalcaligenes	Paenalcaligenes	paenalcaligenes	False
+Paenibacillus	Paenibacillus	paenibacillus	False
+Paeniclostridium	Paeniclostridium	paeniclostridium	False
+Paenochrobactrum	Paenochrobactrum	paenochrobactrum	False
+Pajaroellobacter	Pajaroellobacter	pajaroellobacter	False
+Paludibacter	Paludibacter	paludibacter	False
+Paludibacterium	Paludibacterium	paludibacterium	False
+Pandoraea	Pandoraea	pandoraea	False
+Pantoea	Pantoea	pantoea	False
+Papillibacter	Papillibacter	papillibacter	False
+Parabacteroides	Parabacteroides	parabacteroides	False
+Paraclostridium	Paraclostridium	paraclostridium	False
+Paracoccus	Paracoccus	paracoccus	False
+Paraeggerthella	Paraeggerthella	paraeggerthella	False
+Parafilimonas	Parafilimonas	parafilimonas	False
+Parafrigoribacterium	Parafrigoribacterium	parafrigoribacterium	False
+Paraprevotella	Paraprevotella	paraprevotella	False
+Parapusillimonas	Parapusillimonas	parapusillimonas	False
+Parascardovia	Parascardovia	parascardovia	False
+Parasutterella	Parasutterella	parasutterella	False
+Parvibacter	Parvibacter	parvibacter	False
+Parvimonas	Parvimonas	parvimonas	False
+Pasteurella	Pasteurella	pasteurella	False
+Patulibacter	Patulibacter	patulibacter	False
+Pediococcus	Pediococcus	pediococcus	False
+Pedobacter	Pedobacter	pedobacter	False
+Pelagibacterium	Pelagibacterium	pelagibacterium	False
+Pelagibius	Pelagibius	pelagibius	False
+Pelistega	Pelistega	pelistega	False
+Pelomonas	Pelomonas	pelomonas	False
+Peptoclostridium	Peptoclostridium	peptoclostridium	False
+Peptococcus	Peptococcus	peptococcus	False
+Peptoniphilus	Peptoniphilus	peptoniphilus	False
+Peptostreptococcus	Peptostreptococcus	peptostreptococcus	False
+Peredibacter	Peredibacter	peredibacter	False
+Petrimonas	Petrimonas	petrimonas	False
+Phascolarctobacterium	Phascolarctobacterium	phascolarctobacterium	False
+Phenylobacterium	Phenylobacterium	phenylobacterium	False
+Phocaeicola	Phocaeicola	phocaeicola	False
+Phocea	Phocea	phocea	False
+Phreatobacter	Phreatobacter	phreatobacter	False
+Phyllobacterium	Phyllobacterium	phyllobacterium	False
+Pir4 lineage	Pir4 lineage	pir4 lineage	False
+Pirellula	Pirellula	pirellula	False
+Piscicoccus	Piscicoccus	piscicoccus	False
+Piscinibacter	Piscinibacter	piscinibacter	False
+Planctomicrobium	Planctomicrobium	planctomicrobium	False
+Planctopirus	Planctopirus	planctopirus	False
+Planococcus	Planococcus	planococcus	False
+Pleomorphomonas	Pleomorphomonas	pleomorphomonas	False
+Plesiomonas	Plesiomonas	plesiomonas	False
+Pontibacter	Pontibacter	pontibacter	False
+Porphyrobacter	Porphyrobacter	porphyrobacter	False
+Porphyromonas	Porphyromonas	porphyromonas	False
+Prevotella	Prevotella	prevotella	False
+Prevotellaceae Ga6A1 group	Prevotellaceae Ga6A1 group	prevotellaceae ga6a1	False
+Prevotellaceae NK3B31 group	Prevotellaceae NK3B31 group	prevotellaceae nk3b31	False
+Prevotellaceae UCG-001	Prevotellaceae UCG-001	prevotellaceae ucg-001	False
+Prevotellaceae UCG-003	Prevotellaceae UCG-003	prevotellaceae ucg-003	False
+Prevotellaceae UCG-004	Prevotellaceae UCG-004	prevotellaceae ucg-004	False
+Pricia	Pricia	pricia	False
+Propionibacterium	Propionibacterium	propionibacterium	False
+Propionicicella	Propionicicella	propionicicella	False
+Propioniciclava	Propioniciclava	propioniciclava	False
+Propionispira	Propionispira	propionispira	False
+Propionivibrio	Propionivibrio	propionivibrio	False
+Prosthecobacter	Prosthecobacter	prosthecobacter	False
+Proteiniclasticum	Proteiniclasticum	proteiniclasticum	False
+Proteiniphilum	Proteiniphilum	proteiniphilum	False
+Proteocatella	Proteocatella	proteocatella	False
+Proteus	Proteus	proteus	False
+Providencia	Providencia	providencia	False
+Pseudochrobactrum	Pseudochrobactrum	pseudochrobactrum	False
+Pseudocitrobacter	Pseudocitrobacter	pseudocitrobacter	False
+Pseudoclavibacter	Pseudoclavibacter	pseudoclavibacter	False
+Pseudoflavitalea	Pseudoflavitalea	pseudoflavitalea	False
+Pseudoflavonifractor	Pseudoflavonifractor	pseudoflavonifractor	False
+Pseudofulvimonas	Pseudofulvimonas	pseudofulvimonas	False
+Pseudoglutamicibacter	Pseudoglutamicibacter	pseudoglutamicibacter	False
+Pseudohongiella	Pseudohongiella	pseudohongiella	False
+Pseudolabrys	Pseudolabrys	pseudolabrys	False
+Pseudomonas	Pseudomonas	pseudomonas	False
+Pseudonocardia	Pseudonocardia	pseudonocardia	False
+Pseudopropionibacterium	Pseudopropionibacterium	pseudopropionibacterium	False
+Pseudoramibacter	Pseudoramibacter	pseudoramibacter	False
+Pseudoxanthomonas	Pseudoxanthomonas	pseudoxanthomonas	False
+Psychrobacter	Psychrobacter	psychrobacter	False
+Psychroflexus	Psychroflexus	psychroflexus	False
+Pusillimonas	Pusillimonas	pusillimonas	False
+Pygmaiobacter	Pygmaiobacter	pygmaiobacter	False
+Pyramidobacter	Pyramidobacter	pyramidobacter	False
+Quadrisphaera	Quadrisphaera	quadrisphaera	False
+Ralstonia	Ralstonia	ralstonia	False
+Ramlibacter	Ramlibacter	ramlibacter	False
+Raoultella	Raoultella	raoultella	False
+Raoultibacter	Raoultibacter	raoultibacter	False
+Reyranella	Reyranella	reyranella	False
+Rheinheimera	Rheinheimera	rheinheimera	False
+Rhizobacter	Rhizobacter	rhizobacter	False
+Rhodanobacter	Rhodanobacter	rhodanobacter	False
+Rhodococcus	Rhodococcus	rhodococcus	False
+Rhodoferax	Rhodoferax	rhodoferax	False
+Rhodopirellula	Rhodopirellula	rhodopirellula	False
+Rhodovastum	Rhodovastum	rhodovastum	False
+Rikenella	Rikenella	rikenella	False
+Robinsoniella	Robinsoniella	robinsoniella	False
+Romboutsia	Romboutsia	romboutsia	False
+Roseburia	Roseburia	roseburia	False
+Roseibacillus	Roseibacillus	roseibacillus	False
+Roseomonas	Roseomonas	roseomonas	False
+Roseovarius	Roseovarius	roseovarius	False
+Rothia	Rothia	rothia	False
+Rubellimicrobium	Rubellimicrobium	rubellimicrobium	False
+Rubrivirga	Rubrivirga	rubrivirga	False
+Rudaeicoccus	Rudaeicoccus	rudaeicoccus	False
+Ruminiclostridium	Ruminiclostridium	ruminiclostridium	False
+Ruminococcaceae NK4A214 group	Ruminococcaceae NK4A214 group	ruminococcaceae nk4a214	False
+Ruminococcaceae UCG-002	Ruminococcaceae UCG-002	ruminococcaceae ucg-002	False
+Ruminococcaceae UCG-003	Ruminococcaceae UCG-003	ruminococcaceae ucg-003	False
+Ruminococcaceae UCG-004	Ruminococcaceae UCG-004	ruminococcaceae ucg-004	False
+Ruminococcaceae UCG-005	Ruminococcaceae UCG-005	ruminococcaceae ucg-005	False
+Ruminococcaceae UCG-007	Ruminococcaceae UCG-007	ruminococcaceae ucg-007	False
+Ruminococcaceae UCG-008	Ruminococcaceae UCG-008	ruminococcaceae ucg-008	False
+Ruminococcaceae UCG-009	Ruminococcaceae UCG-009	ruminococcaceae ucg-009	False
+Ruminococcaceae UCG-010	Ruminococcaceae UCG-010	ruminococcaceae ucg-010	False
+Ruminococcaceae UCG-011	Ruminococcaceae UCG-011	ruminococcaceae ucg-011	False
+Ruminococcaceae UCG-013	Ruminococcaceae UCG-013	ruminococcaceae ucg-013	False
+Ruminococcaceae UCG-014	Ruminococcaceae UCG-014	ruminococcaceae ucg-014	False
+Ruminococcaceae V9D2013 group	Ruminococcaceae V9D2013 group	ruminococcaceae v9d2013	False
+Rummeliibacillus	Rummeliibacillus	rummeliibacillus	False
+Saccharopolyspora	Saccharopolyspora	saccharopolyspora	False
+Salana	Salana	salana	False
+Salegentibacter	Salegentibacter	salegentibacter	False
+Salinicoccus	Salinicoccus	salinicoccus	False
+Salinimicrobium	Salinimicrobium	salinimicrobium	False
+Salinisphaera	Salinisphaera	salinisphaera	False
+Salmonella	Salmonella	salmonella	False
+Sandaracinobacter	Sandaracinobacter	sandaracinobacter	False
+Sanguibacteroides	Sanguibacteroides	sanguibacteroides	False
+Sarcina	Sarcina	sarcina	False
+Savagea	Savagea	savagea	False
+Scardovia	Scardovia	scardovia	False
+Sedimentibacter	Sedimentibacter	sedimentibacter	False
+Sediminibacterium	Sediminibacterium	sediminibacterium	False
+Segetibacter	Segetibacter	segetibacter	False
+Selenomonas	Selenomonas	selenomonas	False
+Selenomonas 3	Selenomonas 3	selenomonas 3	False
+Selenomonas 4	Selenomonas 4	selenomonas 4	False
+Sellimonas	Sellimonas	sellimonas	False
+Senegalimassilia	Senegalimassilia	senegalimassilia	False
+Serratia	Serratia	serratia	False
+Shimwellia	Shimwellia	shimwellia	False
+Shinella	Shinella	shinella	False
+Shuttleworthia	Shuttleworthia	shuttleworthia	False
+Silanimonas	Silanimonas	silanimonas	False
+Silvanigrella	Silvanigrella	silvanigrella	False
+Simplicispira	Simplicispira	simplicispira	False
+Slackia	Slackia	slackia	False
+Sneathia	Sneathia	sneathia	False
+Sneathiella	Sneathiella	sneathiella	False
+Solibacillus	Solibacillus	solibacillus	False
+Solirubrobacter	Solirubrobacter	solirubrobacter	False
+Solobacterium	Solobacterium	solobacterium	False
+Sphaerochaeta	Sphaerochaeta	sphaerochaeta	False
+Sphingoaurantiacus	Sphingoaurantiacus	sphingoaurantiacus	False
+Sphingobacterium	Sphingobacterium	sphingobacterium	False
+Sphingobium	Sphingobium	sphingobium	False
+Sphingomonas	Sphingomonas	sphingomonas	False
+Sphingopyxis	Sphingopyxis	sphingopyxis	False
+Sphingorhabdus	Sphingorhabdus	sphingorhabdus	False
+Sporosarcina	Sporosarcina	sporosarcina	False
+Staphylococcus	Staphylococcus	staphylococcus	False
+Stenotrophomonas	Stenotrophomonas	stenotrophomonas	False
+Stomatobaculum	Stomatobaculum	stomatobaculum	False
+Streptococcus	Streptococcus	streptococcus	False
+Streptomyces	Streptomyces	streptomyces	False
+Subdoligranulum	Subdoligranulum	subdoligranulum	False
+Succinatimonas	Succinatimonas	succinatimonas	False
+Succiniclasticum	Succiniclasticum	succiniclasticum	False
+Succinispira	Succinispira	succinispira	False
+Succinivibrio	Succinivibrio	succinivibrio	False
+Sulfurimonas	Sulfurimonas	sulfurimonas	False
+Sulfurospirillum	Sulfurospirillum	sulfurospirillum	False
+Sutterella	Sutterella	sutterella	False
+Synergistes	Synergistes	synergistes	False
+Syntrophococcus	Syntrophococcus	syntrophococcus	False
+Syntrophomonas	Syntrophomonas	syntrophomonas	False
+Syzygium luehmannii	Syzygium luehmannii	syzygium luehmannii	False
+Taibaiella	Taibaiella	taibaiella	False
+Tannerella	Tannerella	tannerella	False
+Terrimicrobium	Terrimicrobium	terrimicrobium	False
+Terrimonas	Terrimonas	terrimonas	False
+Terrisporobacter	Terrisporobacter	terrisporobacter	False
+Tessaracoccus	Tessaracoccus	tessaracoccus	False
+Tetragenococcus	Tetragenococcus	tetragenococcus	False
+Thauera	Thauera	thauera	False
+Thermicanus	Thermicanus	thermicanus	False
+Thermomonas	Thermomonas	thermomonas	False
+Thermus	Thermus	thermus	False
+Thioalkalimicrobium	Thioalkalimicrobium	thioalkalimicrobium	False
+Thiobacillus	Thiobacillus	thiobacillus	False
+Thiopseudomonas	Thiopseudomonas	thiopseudomonas	False
+Timonella	Timonella	timonella	False
+Tissierella	Tissierella	tissierella	False
+Tomitella	Tomitella	tomitella	False
+Treponema 2	Treponema 2	treponema 2	False
+Trichococcus	Trichococcus	trichococcus	False
+Tropheryma	Tropheryma	tropheryma	False
+Truepera	Truepera	truepera	False
+Trueperella	Trueperella	trueperella	False
+Turicella	Turicella	turicella	False
+Turicibacter	Turicibacter	turicibacter	False
+Turneriella	Turneriella	turneriella	False
+Tyzzerella	Tyzzerella	tyzzerella	False
+Ureibacillus	Ureibacillus	ureibacillus	False
+Uruburuella	Uruburuella	uruburuella	False
+Vagococcus	Vagococcus	vagococcus	False
+Varibaculum	Varibaculum	varibaculum	False
+Veillonella	Veillonella	veillonella	False
+Verticia	Verticia	verticia	False
+Vibrio	Vibrio	vibrio	False
+Vibrionimonas	Vibrionimonas	vibrionimonas	False
+Victivallis	Victivallis	victivallis	False
+Vitreoscilla	Vitreoscilla	vitreoscilla	False
+Vogesella	Vogesella	vogesella	False
+Vulcaniibacterium	Vulcaniibacterium	vulcaniibacterium	False
+Weeksella	Weeksella	weeksella	False
+Weissella	Weissella	weissella	False
+Wohlfahrtiimonas	Wohlfahrtiimonas	wohlfahrtiimonas	False
+Wolbachia	Wolbachia	wolbachia	False
+Xanthomarina	Xanthomarina	xanthomarina	False
+Xuhuaishuia	Xuhuaishuia	xuhuaishuia	False
+Yaniella	Yaniella	yaniella	False
+Zantedeschia aethiopica	Zantedeschia aethiopica	zantedeschia aethiopica	False
+Zoogloea	Zoogloea	zoogloea	False
+Zymobacter	Zymobacter	zymobacter	False
+[Anaerorhabdus] furcosa group	[Anaerorhabdus] furcosa group	anaerorhabdus furcosa	False
+[Bacteroides] pectinophilus group	[Bacteroides] pectinophilus group	bacteroides pectinophilus	False
+[Clostridium] innocuum group	[Clostridium] innocuum group	clostridium innocuum	False
+[Eubacterium] brachy group	[Eubacterium] brachy group	eubacterium brachy	False
+[Eubacterium] coprostanoligenes group	[Eubacterium] coprostanoligenes group	eubacterium coprostanoligenes	False
+[Eubacterium] eligens group	[Eubacterium] eligens group	eubacterium eligens	False
+[Eubacterium] fissicatena group	[Eubacterium] fissicatena group	eubacterium fissicatena	False
+[Eubacterium] hallii group	[Eubacterium] hallii group	eubacterium hallii	False
+[Eubacterium] nodatum group	[Eubacterium] nodatum group	eubacterium nodatum	False
+[Eubacterium] oxidoreducens group	[Eubacterium] oxidoreducens group	eubacterium oxidoreducens	False
+[Eubacterium] ruminantium group	[Eubacterium] ruminantium group	eubacterium ruminantium	False
+[Eubacterium] saphenum group	[Eubacterium] saphenum group	eubacterium saphenum	False
+[Eubacterium] ventriosum group	[Eubacterium] ventriosum group	eubacterium ventriosum	False
+[Eubacterium] xylanophilum group	[Eubacterium] xylanophilum group	eubacterium xylanophilum	False
+[Polaribacter] huanghezhanensis	[Polaribacter] huanghezhanensis	polaribacter huanghezhanensis	False
+[Ruminococcus] gauvreauii group	[Ruminococcus] gauvreauii group	ruminococcus gauvreauii	False
+[Ruminococcus] gnavus group	[Ruminococcus] gnavus group	ruminococcus gnavus	False
+[Ruminococcus] torques group	[Ruminococcus] torques group	ruminococcus torques	False
+candidate division TM7 single-cell isolate TM7a	candidate division TM7 single-cell isolate TM7a	candidate division tm7 single-cell isolate tm7a	False
+marine metagenome	marine metagenome	marine metagenome	False
+mouse gut metagenome	mouse gut metagenome	mouse gut metagenome	False

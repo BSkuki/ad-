@@ -1,0 +1,12 @@
+metric	value
+n_gmlp_species	156.0
+n_ad_species	152.0
+n_matched	69.0
+n_matched_binomial	17.0
+n_matched_genus_remainder	52.0
+n_protective_candidates	5.0
+n_protective_binomial	2.0
+n_risk_candidates	16.0
+n_risk_binomial	6.0
+fisher_OR_binomial_protective_vs_ADdepleted	1.5
+fisher_p_binomial	1.0

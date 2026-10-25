@@ -1,0 +1,37 @@
+[PRJNA1090543] 应用 run 子集 PRJNA1090543_16S_only.tsv: 156 -> 78 个 run
+[PRJNA1090543] 清单 78 个 run, 分组: AD=39 CTRL=39
+        细分: control=39 sporadic_AD=39
+模式: paired-end | 线程 6
+[cache] ft 命中, 跳过该步
+
+过滤保留 reads:
+            reads.in reads.out
+SRR28435908    40473     37491
+SRR28435919    36925     35770
+SRR28435930    49663     45777
+SRR28435941    45835     42654
+SRR28435952    44976     43675
+中位保留率: 92.9%
+质量分: 1 个取值, 最常见占 100.0% -> 恒定质量(无质量信息), 切换 USE_QUALS=FALSE / noqualErrfun
+  [note] 本队列 FASTQ 质量字符恒定, maxEE/truncQ 实际不起作用;
+         去噪改按丰度估错。读长分布与 mergePairs 不受影响。
+[cache] errF 命中, 跳过该步
+[cache] errR 命中, 跳过该步
+[cache] seqtab 命中, 跳过该步
+
+ASV 表: 78 样本 x 70842 ASV
+[cache] seqtab_nochim 命中, 跳过该步
+去嵌合体: ASV 70842 -> 11321 | 保留 reads 57.2%
+[cache] taxa 指纹不符 (子集或输入已变), 重建
+assignTaxonomy — 参考库: silva_138.1_dada2_train_compressB.fa.gz:14667716:202610241855
+随机种子: 42 (多线程下仍可能有极小残留抖动, 见 §4.6(j))
+Finished processing reference fasta.注释成功 ASV: 11321/11321
+  属名补科前缀的 ASV: 281 条 (Oscillospiraceae UCG-005, Oscillospiraceae UCG-002, Oscillospiraceae NK4A214 group, Butyricicoccaceae UCG-008 ...)
+
+属水平标签数: 253 | 未注释 ASV 占比: 0.6%
+  read_tracking 的 denoised 列来源: **NA —— 双端且无 denoised 缓存, 无法还原**
+  [警告] denoised 有 78/78 个样本为空
+
+完成 -> D:/AD_brain_gut_project/results/asv/PRJNA1090543
+  asv_table.tsv / taxonomy.tsv / genus_relab.tsv / read_tracking.tsv
+EXIT=0

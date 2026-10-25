@@ -1,0 +1,29 @@
+genera retained: 155 / 736 (prevalence>=0.1, mean>=0.0001)
+
+=== signature summary ===
+                            signature  n_genera
+                      not significant        51
+                 centenarian-depleted        43
+youth-associated retained (百岁与青年同向升高)        26
+     aging-like depletion (百岁与青年同向降低)        20
+       centenarian-enriched (百岁特异性富集)        15
+
+=== top 15 centenarian/youth-enriched ===
+                                                          signature  diff_clr_100-117_vs_66-85  fdr_100-117_vs_66-85  diff_clr_20-44_vs_66-85  fdr_20-44_vs_66-85   age_rho   age_rho_fdr  mean_relab
+Intestinibacter               youth-associated retained (百岁与青年同向升高)                   2.571997          2.193929e-13                 1.238562        1.971147e-03  0.136059  1.615040e-07    0.003497
+Terrisporobacter              youth-associated retained (百岁与青年同向升高)                   2.543277          5.786064e-04                 2.048828        6.360020e-06 -0.039785  1.375807e-01    0.001516
+Marvinbryantia                youth-associated retained (百岁与青年同向升高)                   2.439875          5.131926e-05                 1.023055        3.276193e-04  0.015358  5.759236e-01    0.000735
+Odoribacter                   youth-associated retained (百岁与青年同向升高)                   2.391539          1.381582e-22                 1.737457        2.938329e-16  0.057839  3.003590e-02    0.001876
+Turicibacter                  youth-associated retained (百岁与青年同向升高)                   2.389540          8.801387e-07                 1.621570        1.936552e-04  0.019565  4.778707e-01    0.001909
+Butyricimonas                 youth-associated retained (百岁与青年同向升高)                   2.291273          1.179495e-17                 1.303509        2.203118e-05  0.107408  4.178260e-05    0.001098
+Sutterella                    youth-associated retained (百岁与青年同向升高)                   1.964228          1.557276e-04                 2.821670        2.984356e-20 -0.232415  6.496963e-20    0.001530
+Eisenbergiella                       centenarian-enriched (百岁特异性富集)                   1.914132          1.417684e-07                -0.037358        3.048188e-02  0.220916  4.352687e-18    0.002177
+[Eubacterium] brachy group           centenarian-enriched (百岁特异性富集)                   1.899400          6.288460e-06                -0.090484        3.342207e-01  0.175896  6.960377e-12    0.000587
+Desulfovibrio                        centenarian-enriched (百岁特异性富集)                   1.892748          1.040318e-11                -0.822153        1.395875e-01  0.180556  1.928469e-12    0.005479
+[Clostridium] innocuum group         centenarian-enriched (百岁特异性富集)                   1.860853          8.563309e-07                -0.074897        6.386048e-02  0.204827  1.229113e-15    0.000721
+Oscillibacter                 youth-associated retained (百岁与青年同向升高)                   1.815458          5.664777e-08                 0.836993        2.028776e-04  0.040873  1.270394e-01    0.000590
+Bilophila                     youth-associated retained (百岁与青年同向升高)                   1.464913          7.289038e-08                 2.047919        1.324181e-20 -0.179515  2.568672e-12    0.001656
+Ruminococcaceae UCG-004              centenarian-enriched (百岁特异性富集)                   1.408433          8.091758e-12                -0.668837        1.518525e-01  0.241302  2.064527e-21    0.002266
+Parasutterella                youth-associated retained (百岁与青年同向升高)                   1.402704          1.948135e-06                 2.231168        1.114351e-18 -0.142172  4.031488e-08    0.001326
+
+wrote D:\AD_brain_gut_project\results\tables\gmlp_genus_stats.tsv

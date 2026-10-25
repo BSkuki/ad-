@@ -1,0 +1,878 @@
+query	truth_genus	truth_species	A_genus	A_species	A_hit_genus	A_wrong_genus	A_hit_species	R_genus	R_species	R_hit_genus	R_hit_species
+q1	Lachnospiraceae NK4A136 group		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q2	Escherichia-Shigella		Escherichia-Shigella	NA	TRUE	FALSE	FALSE	Escherichia-Shigella	NA	TRUE	FALSE
+q3	Amylolactobacillus	amylotrophicus	Amylolactobacillus	Lactobacillus amylophilus	TRUE	FALSE	FALSE	Lactobacillus	NA	FALSE	FALSE
+q4	Corynebacterium		Corynebacterium	Corynebacterium tuberculostearicum	TRUE	FALSE	FALSE	Corynebacterium	Corynebacterium tuberculostearicum	TRUE	FALSE
+q5	Nostoc PCC-8976		Nostoc PCC-8976	Nostoc sp. MGCY297	TRUE	FALSE	FALSE	Nostoc PCC-8976	Nostoc sp. CENA511	TRUE	FALSE
+q6	Actinopolymorpha		Actinopolymorpha	NA	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q7	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q8	Escherichia-Shigella	coli	Escherichia-Shigella	NA	TRUE	FALSE	FALSE	Escherichia-Shigella	Escherichia coli	TRUE	TRUE
+q9	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q10	Pseudarcicella		Pseudarcicella	uncultured bacterium	TRUE	FALSE	FALSE	Pseudarcicella	uncultured bacterium	TRUE	FALSE
+q11	Stenotrophomonas		Stenotrophomonas	NA	TRUE	FALSE	FALSE	Stenotrophomonas	[Pseudomonas] geniculata	TRUE	FALSE
+q12	Bryobacter		Bryobacter	uncultured bacterium	TRUE	FALSE	FALSE	Bryobacter	NA	TRUE	FALSE
+q13	Trichodesmium IMS101		Trichodesmium IMS101	Trichodesmium tenue	TRUE	FALSE	FALSE	Trichodesmium IMS101	uncultured bacterium	TRUE	FALSE
+q14	[Ruminococcus] gnavus group		Lachnospiraceae NC2004 group	uncultured organism	FALSE	TRUE	FALSE	[Ruminococcus] gnavus group	uncultured organism	TRUE	FALSE
+q15	Armatimonas		Armatimonas	Armatimonas rosea	TRUE	FALSE	FALSE		NA	FALSE	FALSE
+q16	Thauera		Simplicispira	Simplicispira limi	FALSE	TRUE	FALSE	uncultured	NA	FALSE	FALSE
+q17	W5		W5	uncultured bacterium	TRUE	FALSE	FALSE	Candidatus Cloacimonas	uncultured bacterium	FALSE	FALSE
+q18	Christensenellaceae R-7 group		Christensenellaceae R-7 group	uncultured prokaryote	TRUE	FALSE	FALSE	Christensenellaceae R-7 group	uncultured bacterium	TRUE	FALSE
+q19	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q20	Blautia		Blautia	Blautia hydrogenotrophica	TRUE	FALSE	FALSE	Blautia	uncultured bacterium	TRUE	FALSE
+q21	Salmonella	enterica	NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q22	Subsaxibacter		Gaetbulibacter	Gaetbulibacter marinus	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q23	[Ruminococcus] gnavus group		Lachnospiraceae NC2004 group	uncultured organism	FALSE	TRUE	FALSE	[Ruminococcus] gnavus group	uncultured organism	TRUE	FALSE
+q24	Ruminococcus	albus	Ruminococcus	NA	TRUE	FALSE	FALSE	Ruminococcus	NA	TRUE	FALSE
+q25	Pseudopelobacter	propionicus	Geobacter	uncultured bacterium	FALSE	TRUE	FALSE	Geobacter	uncultured bacterium	FALSE	FALSE
+q26	MND1		MND1	uncultured bacterium	TRUE	FALSE	FALSE	MND1	uncultured Burkholderiaceae bacterium	TRUE	FALSE
+q27	Granulicatella		Granulicatella	NA	TRUE	FALSE	FALSE	Granulicatella	NA	TRUE	FALSE
+q28	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q29	Streptomyces		Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	Streptomyces sp.	TRUE	FALSE
+q30	GKS98 freshwater group		GKS98 freshwater group	Achromobacter marplatensis	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q31	Variovorax		NA	NA	FALSE	FALSE	FALSE	Variovorax	uncultured bacterium	TRUE	FALSE
+q32	uncultured Acidobacteria bacterium		uncultured Acidobacterium sp.	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q33	uncultured rumen bacterium		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q34	Bacillus	velezensis	Bacillus	Pseudomonas aeruginosa	TRUE	FALSE	FALSE	Bacillus	metagenome	TRUE	FALSE
+q35	Prevotella_9		Prevotella_9	uncultured organism	TRUE	FALSE	FALSE	Prevotella_9	uncultured bacterium	TRUE	FALSE
+q36	Rhodoplanes		Rhodoplanes	Rhodoplanes piscinae	TRUE	FALSE	FALSE	uncultured	uncultured bacterium	FALSE	FALSE
+q37	Clostridium sensu stricto 13		Clostridium sensu stricto 13	NA	TRUE	FALSE	FALSE	Clostridium sensu stricto 13	uncultured bacterium	TRUE	FALSE
+q38	Acinetobacter		Acinetobacter	NA	TRUE	FALSE	FALSE	Acinetobacter	uncultured bacterium	TRUE	FALSE
+q39	Fluviicola		NA	NA	FALSE	FALSE	FALSE	Fluviicola	uncultured bacterium	TRUE	FALSE
+q40	Corynebacterium	renale	NA	NA	FALSE	FALSE	FALSE	Corynebacterium	NA	TRUE	FALSE
+q41	Anaerostipes		Agathobacter	NA	FALSE	TRUE	FALSE	Agathobacter	[Eubacterium] rectale M104/1	FALSE	FALSE
+q42	Solirubrobacter		Solirubrobacter	NA	TRUE	FALSE	FALSE	Solirubrobacter	uncultured bacterium	TRUE	FALSE
+q43	Desulfovibrio		Desulfovibrio	Desulfovibrio longreachensis	TRUE	FALSE	FALSE	Desulfovibrio	Desulfovibrio termitidis	TRUE	FALSE
+q44	Bacteroides		Bacteroides	Bacteroides plebeius	TRUE	FALSE	FALSE	Bacteroides	uncultured bacterium	TRUE	FALSE
+q45	Cutibacterium		Cutibacterium	NA	TRUE	FALSE	FALSE	Cutibacterium	uncultured bacterium	TRUE	FALSE
+q46	Geobacillus		Geobacillus	NA	TRUE	FALSE	FALSE	Geobacillus	uncultured organism	TRUE	FALSE
+q47	marine gamma proteobacterium HTCC2151		NA	NA	FALSE	FALSE	FALSE	uncultured gamma proteobacterium	NA	FALSE	FALSE
+q48	Streptomyces	anulatus	Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	Streptomyces sp.	TRUE	FALSE
+q49	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	metagenome	TRUE	FALSE
+q50	Salinibacter		Salinibacter	uncultured bacterium	TRUE	FALSE	FALSE	Salinibacter	uncultured bacterium	TRUE	FALSE
+q51	Clostridium sensu stricto 1		Clostridium sensu stricto 1	NA	TRUE	FALSE	FALSE	Clostridium sensu stricto 1	uncultured bacterium	TRUE	FALSE
+q52	uncultured		Acidobacteria bacterium enrichment culture clone CV-08	NA	FALSE	TRUE	FALSE	uncultured	uncultured Acidobacteria bacterium	TRUE	FALSE
+q53	Escherichia-Shigella		Escherichia-Shigella	NA	TRUE	FALSE	FALSE	Escherichia-Shigella	NA	TRUE	FALSE
+q54	Gemmatimonas		Gemmatimonas	Gemmatimonas phototrophica	TRUE	FALSE	FALSE	Gemmatimonas	uncultured bacterium	TRUE	FALSE
+q55	Sulfurimonas		Sulfurimonas	Sulfurimonas autotrophica	TRUE	FALSE	FALSE	Sulfurimonas	uncultured bacterium	TRUE	FALSE
+q56	Sphingomonas		Sphingomonas	NA	TRUE	FALSE	FALSE	Sphingomonas	uncultured Sphingomonas sp.	TRUE	FALSE
+q57	Alcanivorax		Alcanivorax	Alcanivorax jadensis	TRUE	FALSE	FALSE	Alcanivorax	uncultured Alcanivorax sp.	TRUE	FALSE
+q58	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	NA	TRUE	FALSE
+q59	Aquisphaera		Aquisphaera	uncultured planctomycete	TRUE	FALSE	FALSE	Aquisphaera	uncultured Singulisphaera sp.	TRUE	FALSE
+q60	Weissella	paramesenteroides	Weissella	NA	TRUE	FALSE	FALSE	Weissella	Weissella confusa	TRUE	FALSE
+q61	uncultured archaeon		NA	NA	FALSE	FALSE	FALSE	Candidatus Nitrosopumilus	uncultured archaeon	FALSE	FALSE
+q62	Lysobacter		Lysobacter	NA	TRUE	FALSE	FALSE	Lysobacter	uncultured bacterium	TRUE	FALSE
+q63	Paenibacillus	motobuensis	Paenibacillus	Paenibacillus motobuensis	TRUE	FALSE	TRUE	Fontibacillus	Paenibacillus vini	FALSE	FALSE
+q64	Nostoc PCC-7524	variabilis	NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q65	Capnocytophaga		Capnocytophaga	Capnocytophaga granulosa	TRUE	FALSE	FALSE	Capnocytophaga	uncultured bacterium	TRUE	FALSE
+q66	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q67	Streptomyces		Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	Streptomyces sp.	TRUE	FALSE
+q68	Streptococcus		Streptococcus	NA	TRUE	FALSE	FALSE	Streptococcus	uncultured bacterium	TRUE	FALSE
+q69	Lampropedia		Lampropedia	Lampropedia hyalina	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q70	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured Actinomycetales bacterium	NA	FALSE	FALSE
+q71	uncultured Rhodospirillaceae bacterium		uncultured Stella sp.	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q72	uncultured		Brevundimonas	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q73	Bacillus		Bacillus	Pseudomonas aeruginosa	TRUE	FALSE	FALSE	Bacillus	Bacillus halotolerans	TRUE	FALSE
+q74	Leptospira		Leptospira	Leptospira santarosai	TRUE	FALSE	FALSE	Leptospira	Leptospira interrogans serovar Copenhageni/Icterohaemorrhagiae	TRUE	FALSE
+q75	Erwinia	amylovora	NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q76	Arenimonas		Arenimonas	Arenimonas daechungensis	TRUE	FALSE	FALSE	Arenimonas	uncultured bacterium	TRUE	FALSE
+q77	Roseburia		NA	NA	FALSE	FALSE	FALSE	Roseburia	uncultured rumen bacterium	TRUE	FALSE
+q78	Desulforhopalus		Desulforhopalus	uncultured bacterium	TRUE	FALSE	FALSE	Desulforhopalus	uncultured bacterium	TRUE	FALSE
+q79	Marine Methylotrophic Group 3		Methylophaga	NA	FALSE	TRUE	FALSE	Methylophaga	NA	FALSE	FALSE
+q80	Tuzzerella		Tuzzerella	uncultured bacterium	TRUE	FALSE	FALSE	Tyzzerella	uncultured organism	FALSE	FALSE
+q81	Candidatus Saccharimonas		Candidatus Saccharimonas	uncultured rumen bacterium	TRUE	FALSE	FALSE	Candidatus Saccharimonas	uncultured bacterium	TRUE	FALSE
+q82	uncultured		Terrimonas	Terrimonas lutea	FALSE	TRUE	FALSE	Terrimonas	NA	FALSE	FALSE
+q83	Arthrobacter		NA	NA	FALSE	FALSE	FALSE	Arthrobacter	NA	TRUE	FALSE
+q84	uncultured marine group I thaumarchaeote		NA	NA	FALSE	FALSE	FALSE	uncultured archaeon	NA	FALSE	FALSE
+q85	Anaerococcus		Anaerococcus	Anaerococcus octavius	TRUE	FALSE	FALSE	Anaerococcus	uncultured bacterium	TRUE	FALSE
+q86	SWB02		NA	NA	FALSE	FALSE	FALSE	SWB02	uncultured Alphaproteobacteria bacterium	TRUE	FALSE
+q87	Microbispora		Sphaerimonospora	Sphaerimonospora mesophila	FALSE	TRUE	FALSE	Microbispora	Microbispora sp. 5-3-13	TRUE	FALSE
+q88	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q89	Methylobacterium-Methylorubrum		Methylobacterium-Methylorubrum	NA	TRUE	FALSE	FALSE	Methylobacterium-Methylorubrum	NA	TRUE	FALSE
+q90	Vibrio		Salinivibrio	NA	FALSE	TRUE	FALSE	Vibrio	uncultured bacterium	TRUE	FALSE
+q91	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q92	Pseudomonas	lutea	Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	NA	TRUE	FALSE
+q93	Clostridium sensu stricto 1		Sarcina	Clostridium tarantellae	FALSE	TRUE	FALSE	Clostridium sensu stricto 1	uncultured bacterium	TRUE	FALSE
+q94	Candidatus Udaeobacter		Candidatus Udaeobacter	Spartobacteria bacterium WX31	TRUE	FALSE	FALSE	Candidatus Udaeobacter	uncultured bacterium	TRUE	FALSE
+q95	Terrimonas		Terrimonas	NA	TRUE	FALSE	FALSE	Terrimonas	uncultured bacterium	TRUE	FALSE
+q96	Ruminococcus		Ruminococcus	Ruminococcus flavefaciens	TRUE	FALSE	FALSE	Ruminococcus	uncultured bacterium	TRUE	FALSE
+q97	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q98	Candidatus Phytoplasma		Candidatus Phytoplasma	Leafhopper-borne phytoplasma	TRUE	FALSE	FALSE	Candidatus Phytoplasma	'Gerbera sp.' phytoplasma	TRUE	FALSE
+q99	Sphingorhabdus		Novosphingobium	Novosphingobium endophyticum	FALSE	TRUE	FALSE	Novosphingobium	NA	FALSE	FALSE
+q100	uncultured		uncultured	Oryza longistaminata	TRUE	FALSE	FALSE	uncultured	metagenome	TRUE	FALSE
+q101	Geobacillus		Geobacillus	NA	TRUE	FALSE	FALSE	Geobacillus	NA	TRUE	FALSE
+q102	Lachnospiraceae AC2044 group		NA	NA	FALSE	FALSE	FALSE	Lachnospiraceae NK4A136 group	uncultured bacterium	FALSE	FALSE
+q103	uncultured organism		uncultured High G+C Gram-positive bacterium Sva0389	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q104	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q105	Streptococcus		Streptococcus	NA	TRUE	FALSE	FALSE	Streptococcus	uncultured bacterium	TRUE	FALSE
+q106	Candidatus Cloacimonas		uncultured Candidatus Cloacimonas sp.	NA	FALSE	TRUE	FALSE	Candidatus Cloacimonas	uncultured bacterium	TRUE	FALSE
+q107	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE		NA	FALSE	FALSE
+q108	Luteimonas		Luteimonas	Luteimonas pelagia	TRUE	FALSE	FALSE	Luteimonas	uncultured bacterium	TRUE	FALSE
+q109	Clostridium sensu stricto 1		Clostridium sensu stricto 1	NA	TRUE	FALSE	FALSE	Clostridium sensu stricto 1	uncultured bacterium	TRUE	FALSE
+q110	Rhodococcus	qingshengii	Rhodococcus	NA	TRUE	FALSE	FALSE	Rhodococcus	Rhodococcus erythropolis	TRUE	FALSE
+q111	Haemophilus		Haemophilus	NA	TRUE	FALSE	FALSE	Haemophilus	uncultured bacterium	TRUE	FALSE
+q112	Bryobacter		Bryobacter	uncultured bacterium	TRUE	FALSE	FALSE	Bryobacter	uncultured bacterium	TRUE	FALSE
+q113	Clostridium sensu stricto 18		Clostridium sensu stricto 12	NA	FALSE	TRUE	FALSE	Clostridium sensu stricto 12	NA	FALSE	FALSE
+q114	metagenome		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q115	Stenotrophomonas	maltophilia	Stenotrophomonas	NA	TRUE	FALSE	FALSE	Stenotrophomonas	Stenotrophomonas maltophilia	TRUE	TRUE
+q116	Nitrosomonas	ureae	Nitrosomonas	Nitrosomonas ureae	TRUE	FALSE	TRUE	Nitrosomonas	Nitrosomonas ureae	TRUE	TRUE
+q117	uncultured		NA	NA	FALSE	FALSE	FALSE	Colwellia	uncultured bacterium	FALSE	FALSE
+q118	Citrobacter	farmeri	NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q119	Pir4 lineage	planctomycete	NA	NA	FALSE	FALSE	FALSE	uncultured	NA	FALSE	FALSE
+q120	Sphingomonas		Sphingomonas	Sphingomonas rhizophila	TRUE	FALSE	FALSE	Sphingomonas	uncultured bacterium	TRUE	FALSE
+q121	Aquabacterium		Aquabacterium	NA	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q122	Alistipes		Alistipes	Alistipes finegoldii	TRUE	FALSE	FALSE	Alistipes	uncultured bacterium	TRUE	FALSE
+q123	Lachnospiraceae UCG-001		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q124	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q125	Pseudobutyrivibrio		Pseudobutyrivibrio	Pseudobutyrivibrio xylanivorans	TRUE	FALSE	FALSE	Pseudobutyrivibrio	Butyrivibrio fibrisolvens	TRUE	FALSE
+q126	uncultured		NA	NA	FALSE	FALSE	FALSE	Brumimicrobium	uncultured Bacteroidetes bacterium	FALSE	FALSE
+q127	Diaphorobacter		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q128	Morganella		Morganella	NA	TRUE	FALSE	FALSE	Morganella	Morganella morganii	TRUE	FALSE
+q129	[Ruminococcus] torques group		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q130	uncultured Acidobacteriales bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q131	Ferrovibrio		Ferrovibrio	Ferrovibrio soli	TRUE	FALSE	FALSE	Ferrovibrio	metagenome	TRUE	FALSE
+q132	Prevotella_7	histicola	Prevotella_7	Prevotella jejuni	TRUE	FALSE	FALSE	Prevotella_7	uncultured bacterium	TRUE	FALSE
+q133	Pseudoalteromonas	agarivorans	Pseudoalteromonas	NA	TRUE	FALSE	FALSE	Pseudoalteromonas	NA	TRUE	FALSE
+q134	Desulfobacter		Desulfobacter	Desulfobacter halotolerans	TRUE	FALSE	FALSE	Desulfobacter	uncultured bacterium	TRUE	FALSE
+q135	Enterobacter	cloacae	NA	NA	FALSE	FALSE	FALSE	Citrobacter	uncultured bacterium	FALSE	FALSE
+q136	uncultured marine bacterium		NA	NA	FALSE	FALSE	FALSE	marine metagenome	NA	FALSE	FALSE
+q137	Christensenellaceae R-7 group		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	FALSE	FALSE
+q138	Pseudomonas	libanensis	Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	NA	TRUE	FALSE
+q139	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q140	Lacticaseibacillus	casei	Lacticaseibacillus	NA	TRUE	FALSE	FALSE	Lacticaseibacillus	NA	TRUE	FALSE
+q141	Pedobacter	cryoconitis	Pedobacter	NA	TRUE	FALSE	FALSE	Pedobacter	uncultured bacterium	TRUE	FALSE
+q142	OM60(NOR5) clade		NA	NA	FALSE	FALSE	FALSE	OM60(NOR5) clade	uncultured gamma proteobacterium	TRUE	FALSE
+q143	Alicyclobacillus		Alicyclobacillus	Alicyclobacillus disulfidooxidans	TRUE	FALSE	FALSE	Alicyclobacillus	NA	TRUE	FALSE
+q144	Roseburia		NA	NA	FALSE	FALSE	FALSE	Roseburia	uncultured bacterium	TRUE	FALSE
+q145	Tissierella		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q146	Streptococcus	pyogenes	Streptococcus	Streptococcus ictaluri	TRUE	FALSE	FALSE	Streptococcus	Streptococcus pyogenes MGAS8232	TRUE	FALSE
+q147	Prevotella		Prevotella	Prevotella stercorea	TRUE	FALSE	FALSE	Prevotella	uncultured bacterium	TRUE	FALSE
+q148	Desulfoconvexum		Desulfobacula	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q149	Pseudomonas		Pseudomonas	Pseudomonas linyingensis	TRUE	FALSE	FALSE	Pseudomonas	bacterium	TRUE	FALSE
+q150	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q151	Weissella	cibaria	Weissella	NA	TRUE	FALSE	FALSE	Weissella	Weissella confusa	TRUE	FALSE
+q152	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q153	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas sp.	TRUE	FALSE
+q154	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q155	Buchnera		Buchnera	Dendrocerus carpenteri	TRUE	FALSE	FALSE	Buchnera	Buchnera aphidicola str. Ua (Uroleucon ambrosiae)	TRUE	FALSE
+q156	Enterococcus		Enterococcus	NA	TRUE	FALSE	FALSE	Enterococcus	Enterococcus faecium	TRUE	FALSE
+q157	Porphyromonas		NA	NA	FALSE	FALSE	FALSE	Porphyromonas	NA	TRUE	FALSE
+q158	Streptomyces	endophyticus	Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	NA	TRUE	FALSE
+q159	Streptomyces	malaysiensis	Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	NA	TRUE	FALSE
+q160	MSBL7		Desulfurivibrio	uncultured proteobacterium	FALSE	TRUE	FALSE	MSBL7	uncultured bacterium	TRUE	FALSE
+q161	Halomonas		Halomonas	NA	TRUE	FALSE	FALSE	Halomonas	NA	TRUE	FALSE
+q162	Subdoligranulum		Subdoligranulum	Subdoligranulum variabile	TRUE	FALSE	FALSE	Subdoligranulum	uncultured bacterium	TRUE	FALSE
+q163	Streptomyces	albidoflavus	Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	Streptomyces sp.	TRUE	FALSE
+q164	Piscirickettsia	salmonis	Piscirickettsia	Piscirickettsia litoralis	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q165	Haemophilus		Haemophilus	NA	TRUE	FALSE	FALSE	Haemophilus	uncultured bacterium	TRUE	FALSE
+q166	Curtobacterium		Curtobacterium	NA	TRUE	FALSE	FALSE	Curtobacterium	Curtobacterium sp.	TRUE	FALSE
+q167	Streptomyces	dengpaensis	Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	Streptomyces sp.	TRUE	FALSE
+q168	uncultured		uncultured	Oryza longistaminata	TRUE	FALSE	FALSE	uncultured	metagenome	TRUE	FALSE
+q169	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured sludge bacterium A3	TRUE	FALSE
+q170	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q171	Amycolatopsis		Amycolatopsis	NA	TRUE	FALSE	FALSE	Amycolatopsis	Amycolatopsis regifaucium	TRUE	FALSE
+q172	uncultured bacterium		uncultured bacterium 5G12	NA	FALSE	TRUE	FALSE	Gaiella	uncultured bacterium	FALSE	FALSE
+q173	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q174	Noviherbaspirillum		NA	NA	FALSE	FALSE	FALSE	Noviherbaspirillum	uncultured bacterium	TRUE	FALSE
+q175	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured soil bacterium	TRUE	FALSE
+q176	Hymenobacter		Hymenobacter	Hymenobacter agri	TRUE	FALSE	FALSE	Hymenobacter	NA	TRUE	FALSE
+q177	Campylobacter		Campylobacter	Campylobacter hyointestinalis	TRUE	FALSE	FALSE	Campylobacter	Campylobacter fetus subsp. venerealis NCTC 10354	TRUE	FALSE
+q178	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas sp.	TRUE	FALSE
+q179	Nitrosarchaeum	archaeon	Nitrosarchaeum	uncultured archaeon	TRUE	FALSE	TRUE	Nitrosarchaeum	uncultured archaeon	TRUE	TRUE
+q180	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium		Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium	Rhizobium ecuadorense	TRUE	FALSE	FALSE	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium	Rhizobium leguminosarum	TRUE	FALSE
+q181	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q182	Gordonia		Gordonia	Gordonia terrae	TRUE	FALSE	FALSE	Gordonia	uncultured bacterium	TRUE	FALSE
+q183	Fluviicola		Fluviicola	NA	TRUE	FALSE	FALSE	Fluviicola	uncultured bacterium	TRUE	FALSE
+q184	Lactococcus	lactis	Lactococcus	uncultured organism	TRUE	FALSE	FALSE	Lactococcus	Lactococcus sp. Da-18	TRUE	FALSE
+q185	Alcanivorax		Alcanivorax	NA	TRUE	FALSE	FALSE	Alcanivorax	uncultured Alcanivorax sp.	TRUE	FALSE
+q186	Stenotrophomonas		Stenotrophomonas	NA	TRUE	FALSE	FALSE	Stenotrophomonas	Stenotrophomonas rhizophila	TRUE	FALSE
+q187	Negativibacillus		Harryflintia	Harryflintia acetispora	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q188	uncultured		Longilinea	NA	FALSE	TRUE	FALSE	uncultured	denitrifying bacterium enrichment culture clone NOB_2_D12	TRUE	FALSE
+q189	Methanobrevibacter		Methanobrevibacter	Methanobrevibacter olleyae	TRUE	FALSE	FALSE	Methanobrevibacter	uncultured Methanobrevibacter sp.	TRUE	FALSE
+q190	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	metagenome	TRUE	FALSE
+q191	Veillonella		Veillonella	Veillonella sp. ADV 269.01	TRUE	FALSE	FALSE	Veillonella	uncultured organism	TRUE	FALSE
+q192	Burkholderia-Caballeronia-Paraburkholderia	multivorans	Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	uncultured Burkholderia sp.	TRUE	FALSE
+q193	Glutamicibacter		Arthrobacter	NA	FALSE	TRUE	FALSE	Arthrobacter	Arthrobacter sp.	FALSE	FALSE
+q194	Thiobacillus	prokaryote	Thiobacillus	uncultured proteobacterium	TRUE	FALSE	FALSE	Thiobacillus	uncultured bacterium	TRUE	FALSE
+q195	Fusobacterium		Fusobacterium	Fusobacterium nucleatum	TRUE	FALSE	FALSE	Fusobacterium	uncultured bacterium	TRUE	FALSE
+q196	MND1		MND1	uncultured proteobacterium	TRUE	FALSE	FALSE	MND1	uncultured bacterium	TRUE	FALSE
+q197	Maritimimonas		Maritimimonas	uncultured prokaryote	TRUE	FALSE	FALSE	Maritimimonas	uncultured bacterium	TRUE	FALSE
+q198	uncultured Rickettsiales bacterium		Rickettsia	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q199	Sulfurimonas		Sulfurimonas	Sulfurimonas paralvinellae	TRUE	FALSE	FALSE	Sulfurimonas	uncultured bacterium	TRUE	FALSE
+q200	Lachnospiraceae UCG-003		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q201	Arthrobacter		Pseudarthrobacter	NA	FALSE	TRUE	FALSE	Arthrobacter	Arthrobacter sp.	TRUE	FALSE
+q202	Burkholderia-Caballeronia-Paraburkholderia	phenazinium	Burkholderia-Caballeronia-Paraburkholderia	uncultured organism	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE
+q203	Lacticaseibacillus	casei	Lacticaseibacillus	NA	TRUE	FALSE	FALSE	Lacticaseibacillus	NA	TRUE	FALSE
+q204	Bacteroides		Bacteroides	NA	TRUE	FALSE	FALSE	Bacteroides	uncultured organism	TRUE	FALSE
+q205	UCG-002		UCG-002	uncultured bacterium	TRUE	FALSE	FALSE	UCG-002	uncultured bacterium	TRUE	FALSE
+q206	Bacillus	stratosphericus	Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	Bacillus altitudinis	TRUE	FALSE
+q207	Lachnospiraceae NK4A136 group		NA	NA	FALSE	FALSE	FALSE	Lachnospiraceae NK4A136 group	uncultured bacterium	TRUE	FALSE
+q208	Prevotella		Prevotella	NA	TRUE	FALSE	FALSE	Prevotella	uncultured bacterium	TRUE	FALSE
+q209	Bradyrhizobium	yuanmingense	Bradyrhizobium	NA	TRUE	FALSE	FALSE	Bradyrhizobium	uncultured bacterium	TRUE	FALSE
+q210	Lactococcus	garvieae	Lactococcus	NA	TRUE	FALSE	FALSE	Lactococcus	Lactococcus sp. D4	TRUE	FALSE
+q211	Bordetella	pertussis	Bordetella	Bordetella holmesii	TRUE	FALSE	FALSE	Achromobacter xylosoxidans	NA	FALSE	FALSE
+q212	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas stutzeri	TRUE	FALSE
+q213	Xenorhabdus		Xenorhabdus	NA	TRUE	FALSE	FALSE	Xenorhabdus	NA	TRUE	FALSE
+q214	Georgfuchsia		Georgfuchsia	Georgfuchsia toluolica	TRUE	FALSE	FALSE	Georgfuchsia	Georgfuchsia toluolica	TRUE	FALSE
+q215	possible genus 05		possible genus 05	uncultured Fibrobacterales bacterium	TRUE	FALSE	FALSE	possible genus 05	uncultured Fibrobacteres bacterium	TRUE	FALSE
+q216	Buchnera		Buchnera	NA	TRUE	FALSE	FALSE	Buchnera	Buchnera aphidicola (Lachnus quercihabitans)	TRUE	FALSE
+q217	Burkholderia-Caballeronia-Paraburkholderia	mimosarum	Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	Burkholderia sp.	TRUE	FALSE
+q218	Spirochaeta		NA	NA	FALSE	FALSE	FALSE	Spirochaeta	Spirochaeta thermophila DSM 6192	TRUE	FALSE
+q219	Veillonella		Veillonella	Veillonella sp. ADV 269.01	TRUE	FALSE	FALSE	Veillonella	uncultured organism	TRUE	FALSE
+q220	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured Actinomycetales bacterium	NA	FALSE	FALSE
+q221	Flectobacillus	pallidus	Flectobacillus	Flectobacillus fontis	TRUE	FALSE	FALSE	Arcicella	NA	FALSE	FALSE
+q222	Aquabacterium		Aquabacterium	NA	TRUE	FALSE	FALSE	Aquabacterium	uncultured bacterium	TRUE	FALSE
+q223	Sulfurovum		Sulfurovum	NA	TRUE	FALSE	FALSE	Sulfurovum	uncultured bacterium	TRUE	FALSE
+q224	uncultured		NA	NA	FALSE	FALSE	FALSE	Parabacteroides	NA	FALSE	FALSE
+q225	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas chlororaphis	TRUE	FALSE
+q226	uncultured organism		NA	NA	FALSE	FALSE	FALSE	uncultured organism	NA	TRUE	FALSE
+q227	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q228	Serratia		NA	NA	FALSE	FALSE	FALSE	Serratia	uncultured bacterium	TRUE	FALSE
+q229	Lactiplantibacillus	paraplantarum	Lactiplantibacillus	NA	TRUE	FALSE	FALSE	Lactiplantibacillus	Lactobacillus plantarum	TRUE	FALSE
+q230	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q231	Burkholderia-Caballeronia-Paraburkholderia		Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	uncultured Burkholderia sp.	TRUE	FALSE
+q232	Salinibacter		Salinibacter	uncultured bacterium	TRUE	FALSE	FALSE	Salinibacter	uncultured bacterium	TRUE	FALSE
+q233	Burkholderia-Caballeronia-Paraburkholderia	zhejiangensis	Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	uncultured Burkholderia sp.	TRUE	FALSE
+q234	Brevibacterium	casei	Brevibacterium	NA	TRUE	FALSE	FALSE	Brevibacterium	uncultured bacterium	TRUE	FALSE
+q235	uncultured bacterium		uncultured Planctomyces sp.	NA	FALSE	TRUE	FALSE	metagenome	NA	FALSE	FALSE
+q236	AqS1		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q237	Arthrospira PCC-7345		Arthrospira PCC-7345	Arthrospira platensis	TRUE	FALSE	FALSE	Arthrospira PCC-7345	Arthrospira sp. TJSD092	TRUE	FALSE
+q238	Bifidobacterium		Bifidobacterium	Bifidobacterium porcinum	TRUE	FALSE	FALSE	Bifidobacterium	NA	TRUE	FALSE
+q239	Xenorhabdus	nematophila	Xenorhabdus	NA	TRUE	FALSE	FALSE	Xenorhabdus	NA	TRUE	FALSE
+q240	Lacunisphaera		Lacunisphaera	Hypsibius dujardini	TRUE	FALSE	FALSE	Lacunisphaera	uncultured bacterium	TRUE	FALSE
+q241	Moraxella	bovoculi	Moraxella	NA	TRUE	FALSE	FALSE	Moraxella	Moraxella equi	TRUE	FALSE
+q242	Duganella	phyllosphaerae	Duganella	Duganella radicis	TRUE	FALSE	FALSE	Duganella	uncultured bacterium	TRUE	FALSE
+q243	Mycobacterium		Mycobacterium	NA	TRUE	FALSE	FALSE	Mycobacterium	uncultured bacterium	TRUE	FALSE
+q244	Nitrosomonas		Nitrosomonas	NA	TRUE	FALSE	FALSE	Nitrosomonas	NA	TRUE	FALSE
+q245	Pir4 lineage		Pir4 lineage	uncultured planctomycete	TRUE	FALSE	FALSE	Pir4 lineage	uncultured bacterium	TRUE	FALSE
+q246	uncultured bacterium		Longimicrobium	Longimicrobium terrae	FALSE	TRUE	FALSE	YC-ZSS-LKJ147	uncultured bacterium	FALSE	FALSE
+q247	Longilinea		ADurb.Bin120	Brevefilum fermentans	FALSE	TRUE	FALSE	Longilinea	uncultured bacterium	TRUE	FALSE
+q248	Bacillus	altitudinis	Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q249	uncultured organism		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q250	Lachnospiraceae NK4A136 group		NA	NA	FALSE	FALSE	FALSE	Lachnospiraceae NK4A136 group	uncultured organism	TRUE	FALSE
+q251	Nautella		NA	NA	FALSE	FALSE	FALSE	Aliiroseovarius	uncultured bacterium	FALSE	FALSE
+q252	Lysinibacillus	fusiformis	Lysinibacillus	NA	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q253	Hydrogenophaga		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q254	Streptococcus		Streptococcus	Streptococcus lactarius	TRUE	FALSE	FALSE	Streptococcus	uncultured bacterium	TRUE	FALSE
+q255	Prosthecobacter		Prosthecobacter	Cenchrus americanus	TRUE	FALSE	FALSE	Prosthecobacter	Prosthecobacter vanneervenii	TRUE	FALSE
+q256	Alteromonas	mediterranea	Alteromonas	NA	TRUE	FALSE	FALSE	Alteromonas	uncultured Alteromonas sp.	TRUE	FALSE
+q257	Arenimonas		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q258	Streptococcus		Streptococcus	NA	TRUE	FALSE	FALSE	Streptococcus	uncultured bacterium	TRUE	FALSE
+q259	Cutibacterium		Cutibacterium	Daphnia magna	TRUE	FALSE	FALSE	Cutibacterium	uncultured bacterium	TRUE	FALSE
+q260	uncultured		Puia	uncultured bacterium	FALSE	TRUE	FALSE	Puia	uncultured Chitinophagaceae bacterium	FALSE	FALSE
+q261	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q262	Lachnospiraceae NK4A136 group		NA	NA	FALSE	FALSE	FALSE	Lachnospiraceae NK4A136 group	uncultured bacterium	TRUE	FALSE
+q263	Sulfuritalea		NA	NA	FALSE	FALSE	FALSE	Sulfuritalea	uncultured bacterium	TRUE	FALSE
+q264	Capnocytophaga		Capnocytophaga	Capnocytophaga ochracea	TRUE	FALSE	FALSE	Capnocytophaga	uncultured bacterium	TRUE	FALSE
+q265	Ruegeria		NA	NA	FALSE	FALSE	FALSE	Ruegeria	uncultured bacterium	TRUE	FALSE
+q266	Pseudomonas	mendocina	Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas mendocina	TRUE	TRUE
+q267	Sphingopyxis	indica	Sphingopyxis	Sphingopyxis terrae	TRUE	FALSE	FALSE	Sphingopyxis	NA	TRUE	FALSE
+q268	Sulfurospirillum		Campylobacter	NA	FALSE	TRUE	FALSE	Sulfurospirillum	uncultured bacterium	TRUE	FALSE
+q269	Vulcanisaeta	distributa	Vulcanisaeta	Vulcanisaeta souniana	TRUE	FALSE	FALSE	Vulcanisaeta	Vulcanisaeta thermophila	TRUE	FALSE
+q270	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q271	GWE2-42-42		Bact-08	Bacteroidales bacterium CF	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	FALSE	FALSE
+q272	Acinetobacter		Acinetobacter	Acinetobacter rhizosphaerae	TRUE	FALSE	FALSE	Acinetobacter	NA	TRUE	FALSE
+q273	Saccharofermentans		Saccharofermentans	NA	TRUE	FALSE	FALSE	Saccharofermentans	uncultured bacterium	TRUE	FALSE
+q274	Stenotrophomonas	maltophilia	Stenotrophomonas	Stenotrophomonas tumulicola	TRUE	FALSE	FALSE	Stenotrophomonas	uncultured soil bacterium	TRUE	FALSE
+q275	Pelagibacterium		Pelagibacterium	Pelagibacterium nitratireducens	TRUE	FALSE	FALSE	Pelagibacterium	Hyphomicrobiaceae bacterium M20	TRUE	FALSE
+q276	Acinetobacter	baumannii	Acinetobacter	NA	TRUE	FALSE	FALSE	Acinetobacter	uncultured bacterium	TRUE	FALSE
+q277	Meiothermus		Meiothermus	uncultured bacterium	TRUE	FALSE	FALSE	Meiothermus	uncultured bacterium	TRUE	FALSE
+q278	Fastidiosipila		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q279	Aeromonas	simiae	Aeromonas	NA	TRUE	FALSE	FALSE	Aeromonas	uncultured bacterium	TRUE	FALSE
+q280	Colwellia		Colwellia	NA	TRUE	FALSE	FALSE	Colwellia	Colwellia sp. BSw20188	TRUE	FALSE
+q281	Chryseobacterium	culicivorax	Chryseobacterium	NA	TRUE	FALSE	FALSE	Chryseobacterium	NA	TRUE	FALSE
+q282	Ensifer		Ensifer	NA	TRUE	FALSE	FALSE	Ensifer	Ensifer meliloti	TRUE	FALSE
+q283	Klebsiella		Enterobacter	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q284	Sulfurovum		Sulfurovum	uncultured Epsilonproteobacteria bacterium	TRUE	FALSE	FALSE	Sulfurovum	uncultured bacterium	TRUE	FALSE
+q285	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	NA	TRUE	FALSE
+q286	Candidatus Nitrosopumilus		Candidatus Nitrosopumilus	NA	TRUE	FALSE	FALSE	Candidatus Nitrosopumilus	uncultured archaeon	TRUE	FALSE
+q287	Bifidobacterium	ingluviei	Bifidobacterium	NA	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q288	Mycoplasma	alvi	Mycoplasma	Mycoplasmoides pirum	TRUE	FALSE	FALSE	Mycoplasma	Mycoplasma amphoriforme A39	TRUE	FALSE
+q289	Paenibacillus	peoriae	Paenibacillus	Paenibacillus kribbensis	TRUE	FALSE	FALSE	Paenibacillus	Paenibacillus polymyxa	TRUE	FALSE
+q290	Sulfurimonas		Sulfurimonas	uncultured prokaryote	TRUE	FALSE	FALSE	Sulfurimonas	uncultured bacterium	TRUE	FALSE
+q291	Erysipelotrichaceae UCG-003		Erysipelotrichaceae UCG-003	uncultured organism	TRUE	FALSE	FALSE	Erysipelotrichaceae UCG-003	uncultured bacterium	TRUE	FALSE
+q292	Salinibacter		Salinibacter	uncultured bacterium	TRUE	FALSE	FALSE	Salinibacter	uncultured bacterium	TRUE	FALSE
+q293	Cutibacterium		Cutibacterium	Daphnia magna	TRUE	FALSE	FALSE	Cutibacterium	NA	TRUE	FALSE
+q294	Anoxybacillus		Anoxybacillus	NA	TRUE	FALSE	FALSE	Anoxybacillus	uncultured organism	TRUE	FALSE
+q295	Treponema	pedis	Treponema	Treponema putidum	TRUE	FALSE	FALSE	Treponema	NA	TRUE	FALSE
+q296	Dehalococcoides		Dehalococcoides	Dehalococcoides mccartyi CBDB1	TRUE	FALSE	FALSE	Dehalococcoides	unidentified	TRUE	FALSE
+q297	SEEP-SRB1		Sva0081 sediment group	uncultured organism	FALSE	TRUE	FALSE	Sva0081 sediment group	uncultured bacterium	FALSE	FALSE
+q298	Pelosinus		Pelosinus	Psychrosinus fermentans	TRUE	FALSE	FALSE	Pelosinus	Pelosinus sp. UFO1	TRUE	FALSE
+q299	Paenibacillus		Paenibacillus	NA	TRUE	FALSE	FALSE	Paenibacillus	Paenibacillus tarimensis	TRUE	FALSE
+q300	Bacillus	drentensis	NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q301	Riemerella	anatipestifer	Riemerella	Riemerella columbipharyngis	TRUE	FALSE	FALSE	Riemerella	Riemerella anatipestifer	TRUE	TRUE
+q302	Truepera		Truepera	Truepera radiovictrix	TRUE	FALSE	FALSE	Truepera	uncultured bacterium	TRUE	FALSE
+q303	Anaerococcus		Anaerococcus	NA	TRUE	FALSE	FALSE	Anaerococcus	uncultured bacterium	TRUE	FALSE
+q304	Bifidobacterium	choerinum	Bifidobacterium	NA	TRUE	FALSE	FALSE	Bifidobacterium	Bifidobacterium breve	TRUE	FALSE
+q305	Sandaracinus		Sandaracinus	Sandaracinus amylolyticus	TRUE	FALSE	FALSE	Sandaracinus	uncultured bacterium	TRUE	FALSE
+q306	Staphylococcus	saprophyticus	Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q307	uncultured		Pseudarcobacter	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q308	Pseudobutyrivibrio		Pseudobutyrivibrio	Pseudobutyrivibrio xylanivorans	TRUE	FALSE	FALSE	Pseudobutyrivibrio	Butyrivibrio fibrisolvens	TRUE	FALSE
+q309	Lachnospiraceae FCS020 group		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q310	Caulobacter		Phenylobacterium	NA	FALSE	TRUE	FALSE	Caulobacter	Caulobacter sp.	TRUE	FALSE
+q311	Acetomicrobium		Acetomicrobium	Acetomicrobium mobile	TRUE	FALSE	FALSE	Acetomicrobium	uncultured Bacillus sp.	TRUE	FALSE
+q312	Enterobacter		NA	NA	FALSE	FALSE	FALSE	Klebsiella	Klebsiella pneumoniae	FALSE	FALSE
+q313	Pseudomonas	putida	Pseudomonas	Pseudomonas hunanensis	TRUE	FALSE	FALSE	Pseudomonas	NA	TRUE	FALSE
+q314	SWB02		NA	NA	FALSE	FALSE	FALSE	SWB02	metagenome	TRUE	FALSE
+q315	Deinococcus	aerolatus	Deinococcus	NA	TRUE	FALSE	FALSE	Deinococcus	uncultured bacterium	TRUE	FALSE
+q316	Clostridium sensu stricto 1		Clostridium sensu stricto 1	Clostridium sartagoforme	TRUE	FALSE	FALSE	Clostridium sensu stricto 1	uncultured bacterium	TRUE	FALSE
+q317	Subgroup 23		Subgroup 23	uncultured bacterium	TRUE	FALSE	FALSE	Subgroup 23	uncultured bacterium	TRUE	FALSE
+q318	Limnobacter		NA	NA	FALSE	FALSE	FALSE	Limnobacter	uncultured beta proteobacterium	TRUE	FALSE
+q319	Sumerlaea		NA	NA	FALSE	FALSE	FALSE	Sumerlaea	uncultured bacterium	TRUE	FALSE
+q320	Parabacteroides		Parabacteroides	Parabacteroides distasonis	TRUE	FALSE	FALSE	Parabacteroides	NA	TRUE	FALSE
+q321	Subdoligranulum		Subdoligranulum	uncultured bacterium	TRUE	FALSE	FALSE	Subdoligranulum	uncultured bacterium	TRUE	FALSE
+q322	uncultured	archaeon	NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q323	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q324	Sphaerochaeta		Sphaerochaeta	NA	TRUE	FALSE	FALSE	Sphaerochaeta	uncultured bacterium	TRUE	FALSE
+q325	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q326	Clostridium sensu stricto 13	sulfidigenes	Clostridium sensu stricto 13	uncultured organism	TRUE	FALSE	FALSE	Clostridium sensu stricto 13	iron-reducing enrichment clone Cl-W3	TRUE	FALSE
+q327	metagenome		uncultured Sphaerobacteraceae bacterium	NA	FALSE	TRUE	FALSE	uncultured Chloroflexi bacterium	NA	FALSE	FALSE
+q328	Staphylococcus		Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q329	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q330	Fournierella		Subdoligranulum	uncultured bacterium	FALSE	TRUE	FALSE	Subdoligranulum	uncultured bacterium	FALSE	FALSE
+q331	Staphylococcus		Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q332	Sharpea		Catenibacterium	NA	FALSE	TRUE	FALSE	Sharpea	Lachnospiraceae bacterium DJF_VP34	TRUE	FALSE
+q333	Pseudomonas	aeruginosa	Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas aeruginosa	TRUE	TRUE
+q334	Vibrio	cholerae	Vibrio	Vibrio mimicus	TRUE	FALSE	FALSE	Vibrio	NA	TRUE	FALSE
+q335	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q336	uncultured organism		NA	NA	FALSE	FALSE	FALSE	uncultured Bacteroidetes bacterium	NA	FALSE	FALSE
+q337	Pseudomonas	fragi	Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas sp.	TRUE	FALSE
+q338	Sneathiella		Sneathiella	Sneathiella chungangensis	TRUE	FALSE	FALSE	Sneathiella	uncultured bacterium	TRUE	FALSE
+q339	uncultured archaeon		uncultured Nitrosopumilales archaeon	NA	FALSE	TRUE	FALSE	uncultured archaeon	NA	TRUE	FALSE
+q340	Virgibacillus		Virgibacillus	NA	TRUE	FALSE	FALSE	Virgibacillus	uncultured bacterium	TRUE	FALSE
+q341	Synechococcus CC9902		Synechococcus CC9902	Synechococcus sp. RS9910	TRUE	FALSE	FALSE	Synechococcus CC9902	uncultured bacterium	TRUE	FALSE
+q342	Ellin6067		Ellin6067	uncultured delta proteobacterium	TRUE	FALSE	FALSE	Ellin6067	uncultured bacterium	TRUE	FALSE
+q343	Halocynthiibacter		Amylibacter lutimaris	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q344	Prevotellaceae NK3B31 group		NA	NA	FALSE	FALSE	FALSE	Prevotellaceae NK3B31 group	uncultured bacterium	TRUE	FALSE
+q345	Streptomyces		Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	NA	TRUE	FALSE
+q346	Haemophilus		NA	NA	FALSE	FALSE	FALSE	Haemophilus	uncultured bacterium	TRUE	FALSE
+q347	Crossiella		Crossiella	uncultured actinobacterium	TRUE	FALSE	FALSE	Crossiella	uncultured bacterium	TRUE	FALSE
+q348	uncultured Acidobacteria bacterium		uncultured bacterium 259	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q349	uncultured bacterium		Muribaculum	Muribaculum intestinale	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q350	uncultured bacterium		human gut metagenome	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q351	Escherichia-Shigella		Escherichia-Shigella	NA	TRUE	FALSE	FALSE	Escherichia-Shigella	NA	TRUE	FALSE
+q352	Neisseria	gonorrhoeae	Neisseria	Neisseria polysaccharea	TRUE	FALSE	FALSE	Neisseria	Neisseria meningitidis	TRUE	FALSE
+q353	Rhodoferax		Rhodoferax	NA	TRUE	FALSE	FALSE	Rhodoferax	uncultured bacterium	TRUE	FALSE
+q354	Methanosaeta		Methanosaeta	NA	TRUE	FALSE	FALSE	Methanosaeta	uncultured Methanosarcinales archaeon	TRUE	FALSE
+q355	Pseudomonas		Pseudomonas	Pseudomonas acephalitica	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas nitroreducens HBP1	TRUE	FALSE
+q356	Rikenellaceae RC9 gut group		NA	NA	FALSE	FALSE	FALSE	Rikenellaceae RC9 gut group	uncultured bacterium	TRUE	FALSE
+q357	uncultured Acidobacteria bacterium		Acidobacteria bacterium WX27	NA	FALSE	TRUE	FALSE	uncultured Acidobacteriaceae bacterium	NA	FALSE	FALSE
+q358	Lachnospiraceae NK4A136 group		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q359	Pedobacter	rhizosphaerae	Pedobacter	NA	TRUE	FALSE	FALSE	Pedobacter	uncultured bacterium	TRUE	FALSE
+q360	uncultured bacterium		Dsc1	Dehalococcoidia bacterium Dsc1	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q361	Sphingobacterium		Sphingobacterium	NA	TRUE	FALSE	FALSE	Sphingobacterium	uncultured bacterium	TRUE	FALSE
+q362	SCADC1-2-3		Desulfofundulus	Desulfofundulus kuznetsovii	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q363	Bacteroides		Bacteroides	NA	TRUE	FALSE	FALSE	Bacteroides	uncultured organism	TRUE	FALSE
+q364	Streptococcus		Streptococcus	NA	TRUE	FALSE	FALSE	Streptococcus	uncultured bacterium	TRUE	FALSE
+q365	uncultured		DMER64	uncultured prokaryote	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q366	Bacteroides		Bacteroides	Bacteroides uniformis	TRUE	FALSE	FALSE	Bacteroides	uncultured bacterium	TRUE	FALSE
+q367	Nocardia		NA	NA	FALSE	FALSE	FALSE	Nocardia	NA	TRUE	FALSE
+q368	Albirhodobacter	marinus	Albirhodobacter	uncultured bacterium	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q369	Paenibacillus	ferrarius	Paenibacillus	Paenibacillus alginolyticus	TRUE	FALSE	FALSE	Paenibacillus	Paenibacillus marchantiophytorum	TRUE	FALSE
+q370	Trabulsiella		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q371	uncultured archaeon		uncultured archaeon 19a-18	NA	FALSE	TRUE	FALSE	uncultured archaeon	NA	TRUE	FALSE
+q372	Candidatus Captivus		NA	NA	FALSE	FALSE	FALSE	Candidatus Captivus	uncultured bacterium	TRUE	FALSE
+q373	Pseudomonas	synxantha	Pseudomonas	Pseudomonas salomonii	TRUE	FALSE	FALSE	Pseudomonas	uncultured bacterium	TRUE	FALSE
+q374	uncultured Methanosarcinales archaeon		uncultured archaeon 19c-36	NA	FALSE	TRUE	FALSE	uncultured archaeon	NA	FALSE	FALSE
+q375	uncultured forest soil bacterium		uncultured Hyphomicrobiaceae bacterium	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q376	JGI-0000079-D21		JGI-0000079-D21	uncultured bacterium	TRUE	FALSE	FALSE	Acetomicrobium	uncultured Bacillus sp.	FALSE	FALSE
+q377	Arthrobacter		NA	NA	FALSE	FALSE	FALSE	Arthrobacter	NA	TRUE	FALSE
+q378	Aliivibrio	wodanis	Aliivibrio	Aliivibrio wodanis	TRUE	FALSE	TRUE	Vibrio	NA	FALSE	FALSE
+q379	Maritimimonas		Lutibacter	NA	FALSE	TRUE	FALSE	Lutibacter	uncultured bacterium	FALSE	FALSE
+q380	Neisseria	meningitidis	Neisseria	Neisseria polysaccharea	TRUE	FALSE	FALSE	Neisseria	Neisseria meningitidis	TRUE	TRUE
+q381	Paraclostridium	bifermentans	Paraclostridium	NA	TRUE	FALSE	FALSE	Paraclostridium	NA	TRUE	FALSE
+q382	uncultured bacterium		Aquibacter	uncultured Cytophaga sp.	FALSE	TRUE	FALSE	Aquibacter	uncultured bacterium	FALSE	FALSE
+q383	Coxiella		NA	NA	FALSE	FALSE	FALSE	Coxiella	NA	TRUE	FALSE
+q384	Lactobacillus		Lactobacillus	NA	TRUE	FALSE	FALSE	Lactobacillus	NA	TRUE	FALSE
+q385	Cyanobium PCC-6307		Cyanobium PCC-6307	NA	TRUE	FALSE	FALSE	Cyanobium PCC-6307	uncultured bacterium	TRUE	FALSE
+q386	Lysobacter	olei	Lysobacter	Lysobacter ruishenii	TRUE	FALSE	FALSE	Thermomonas	uncultured bacterium	FALSE	FALSE
+q387	Sphingomonas		Sphingomonas	Sphingomonas lutea	TRUE	FALSE	FALSE	Sphingomonas	uncultured bacterium	TRUE	FALSE
+q388	uncultured Kordiimonas sp.		Kordiimonas	NA	FALSE	TRUE	FALSE	Kordiimonas	NA	FALSE	FALSE
+q389	uncultured		Desulfatibacillum	NA	FALSE	TRUE	FALSE	uncultured	uncultured organism	TRUE	FALSE
+q390	TM7x		TM7a	uncultured bacterium	FALSE	TRUE	FALSE	TM7a	uncultured bacterium	FALSE	FALSE
+q391	uncultured rumen bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q392	Sphingomonas	hengshuiensis	Sphingomonas	NA	TRUE	FALSE	FALSE	Sphingomonas	NA	TRUE	FALSE
+q393	Fusobacterium		Fusobacterium	Fusobacterium naviforme	TRUE	FALSE	FALSE	Fusobacterium	uncultured bacterium	TRUE	FALSE
+q394	Pediococcus	pentosaceus	Pediococcus	Pediococcus pentosaceus	TRUE	FALSE	TRUE	Pediococcus	Pediococcus pentosaceus	TRUE	TRUE
+q395	Acinetobacter		Acinetobacter	NA	TRUE	FALSE	FALSE	Acinetobacter	Acinetobacter johnsonii	TRUE	FALSE
+q396	Lysinibacillus	sphaericus	Lysinibacillus	NA	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q397	Haloferula		Haloferula	Haloferula chungangensis	TRUE	FALSE	FALSE	Luteolibacter	NA	FALSE	FALSE
+q398	Nodularia PCC-9350		NA	NA	FALSE	FALSE	FALSE	Nodularia PCC-9350	Trichormus variabilis SABC011501	TRUE	FALSE
+q399	Sumerlaea		Sumerlaea	uncultured organism	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q400	Listeria		Bacillus	NA	FALSE	TRUE	FALSE	Listeria	NA	TRUE	FALSE
+q401	Bauldia		NA	NA	FALSE	FALSE	FALSE	Bauldia	uncultured bacterium	TRUE	FALSE
+q402	unidentified		Proteiniclasticum	Proteiniclasticum ruminis	FALSE	TRUE	FALSE	Proteiniclasticum	uncultured bacterium	FALSE	FALSE
+q403	Muricauda	marina	Muricauda	NA	TRUE	FALSE	FALSE	Muricauda	Muricauda sp.	TRUE	FALSE
+q404	Methanobrevibacter	archaeon	Methanobrevibacter	Methanobrevibacter millerae	TRUE	FALSE	FALSE	Methanobrevibacter	uncultured archaeon	TRUE	TRUE
+q405	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured Chloroflexi bacterium	TRUE	FALSE
+q406	uncultured bacterium		Bacteroidetes bacterium RIFCSPLOWO2_12_FULL_35_15	NA	FALSE	TRUE	FALSE	metagenome	NA	FALSE	FALSE
+q407	Citrifermentans		Citrifermentans	Geobacter bemidjiensis	TRUE	FALSE	FALSE	Citrifermentans	uncultured bacterium	TRUE	FALSE
+q408	Candidatus Udaeobacter		Candidatus Udaeobacter	Spartobacteria bacterium WX31	TRUE	FALSE	FALSE	Candidatus Udaeobacter	uncultured bacterium	TRUE	FALSE
+q409	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	Bacillus simplex	TRUE	FALSE
+q410	Bacteroides		Bacteroides	NA	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q411	Prevotellaceae UCG-001		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q412	Cutibacterium		Cutibacterium	Daphnia magna	TRUE	FALSE	FALSE	Cutibacterium	uncultured bacterium	TRUE	FALSE
+q413	Candidatus Megaira		Candidatus Megaira	uncultured bacterium	TRUE	FALSE	FALSE	Rickettsia	NA	FALSE	FALSE
+q414	uncultured archaeon		Nitrosarchaeum	uncultured thaumarchaeote	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q415	Streptomyces		Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	Streptomyces sp.	TRUE	FALSE
+q416	Dechloromonas		Dechloromonas	Dechloromonas agitata	TRUE	FALSE	FALSE	Dechloromonas	NA	TRUE	FALSE
+q417	uncultured		Lachnospiraceae UCG-008	uncultured organism	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q418	Knoellia	actinobacterium	Janibacter	Janibacter terrae	FALSE	TRUE	FALSE		NA	FALSE	FALSE
+q419	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q420	Magnetococcus		Magnetococcus	uncultured proteobacterium	TRUE	FALSE	FALSE	Magnetococcus	uncultured Magnetococcus sp.	TRUE	FALSE
+q421	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q422	uncultured bacterium		uncultured Nautiliales bacterium	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q423	Achromobacter	insolitus	Achromobacter	NA	TRUE	FALSE	FALSE	Achromobacter xylosoxidans	NA	FALSE	FALSE
+q424	uncultured bacterium		CAG-873	uncultured bacterium	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q425	Enterococcus	raffinosus	Enterococcus	NA	TRUE	FALSE	FALSE	Enterococcus	Enterococcus faecium	TRUE	FALSE
+q426	Pseudarcobacter		Pseudarcobacter	Pseudarcobacter venerupis	TRUE	FALSE	FALSE	Pseudarcobacter	uncultured bacterium	TRUE	FALSE
+q427	Methylotenera		Methylotenera	uncultured bacterium	TRUE	FALSE	FALSE	Methylotenera	uncultured bacterium	TRUE	FALSE
+q428	Thiovulum		Thiovulum	uncultured bacterium	TRUE	FALSE	FALSE	Thiovulum	uncultured Epsilonproteobacteria bacterium	TRUE	FALSE
+q429	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas sp.	TRUE	FALSE
+q430	uncultured organism		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q431	Microbacterium		Microbacterium	NA	TRUE	FALSE	FALSE	Microbacterium	NA	TRUE	FALSE
+q432	uncultured bacterium		uncultured bacterium SHA-116	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q433	uncultured Cytophagales bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q434	UCG-009		UCG-009	uncultured organism	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q435	Lachnospiraceae UCG-008		NA	NA	FALSE	FALSE	FALSE	uncultured	unidentified	FALSE	FALSE
+q436	Parvularcula		Parvularcula	NA	TRUE	FALSE	FALSE	Parvularcula	uncultured organism	TRUE	FALSE
+q437	Massilia		Massilia	Rugamonas rubra	TRUE	FALSE	FALSE	Massilia	uncultured bacterium	TRUE	FALSE
+q438	uncultured		UC5-1-2E3	uncultured organism	FALSE	TRUE	FALSE	Agathobacter	uncultured organism	FALSE	FALSE
+q439	uncultured bacterium		mouse gut metagenome	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q440	Halomonas		Halomonas	NA	TRUE	FALSE	FALSE	Halomonas	uncultured bacterium	TRUE	FALSE
+q441	uncultured marine group I thaumarchaeote		NA	NA	FALSE	FALSE	FALSE	uncultured archaeon	NA	FALSE	FALSE
+q442	Filifactor		Filifactor	Filifactor villosus	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q443	Candidatus Nitrosopumilus		Candidatus Nitrosopumilus	NA	TRUE	FALSE	FALSE	Candidatus Nitrosopumilus	uncultured marine archaeon	TRUE	FALSE
+q444	Paenibacillus	pabuli	Paenibacillus	NA	TRUE	FALSE	FALSE	Paenibacillus	NA	TRUE	FALSE
+q445	Pir4 lineage		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	FALSE	FALSE
+q446	Bacteroides		Bacteroides	NA	TRUE	FALSE	FALSE	Bacteroides	uncultured bacterium	TRUE	FALSE
+q447	Nocardiopsis	dassonvillei	Nocardiopsis	NA	TRUE	FALSE	FALSE	Nocardiopsis	Nocardiopsis dassonvillei	TRUE	TRUE
+q448	Sphingomonas		Sphingomonas	NA	TRUE	FALSE	FALSE	Sphingomonas	uncultured bacterium	TRUE	FALSE
+q449	Bacillus	sinesaloumensis	Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q450	Denitromonas		Denitromonas	Denitromonas aromaticus	TRUE	FALSE	FALSE	Azoarcus	uncultured bacterium	FALSE	FALSE
+q451	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured organism	NA	FALSE	FALSE
+q452	Sulfurovum		Sulfurovum	NA	TRUE	FALSE	FALSE	Sulfurovum	NA	TRUE	FALSE
+q453	Streptococcus		Streptococcus	NA	TRUE	FALSE	FALSE	Streptococcus	NA	TRUE	FALSE
+q454	uncultured organism		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q455	Desulfovibrio	proteobacterium	Desulfovibrio	uncultured proteobacterium	TRUE	FALSE	TRUE	Desulfovibrio	uncultured proteobacterium	TRUE	TRUE
+q456	Streptococcus		Streptococcus	Streptococcus sanguinis	TRUE	FALSE	FALSE	Streptococcus	uncultured bacterium	TRUE	FALSE
+q457	uncultured bacterium		bacterium LWQ8	NA	FALSE	TRUE	FALSE		NA	FALSE	FALSE
+q458	Calothrix PCC-6303		Calothrix PCC-6303	Calothrix sp. NIES-4071	TRUE	FALSE	FALSE	Calothrix PCC-6303	Nostoc sp. CAWBG77	TRUE	FALSE
+q459	Veillonella		Veillonella	NA	TRUE	FALSE	FALSE	Veillonella	uncultured organism	TRUE	FALSE
+q460	Isoptericola	halotolerans	NA	NA	FALSE	FALSE	FALSE	Isoptericola	Isoptericola variabilis	TRUE	FALSE
+q461	Anaerostignum		Anaerostignum	Anaerotignum aminivorans	TRUE	FALSE	FALSE	Anaerostignum	uncultured bacterium	TRUE	FALSE
+q462	Haemophilus		Conservatibacter	Conservatibacter flavescens	FALSE	TRUE	FALSE	Haemophilus	uncultured bacterium	TRUE	FALSE
+q463	Bacteroides		Bacteroides	NA	TRUE	FALSE	FALSE	Bacteroides	uncultured organism	TRUE	FALSE
+q464	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	Bacillus circulans	TRUE	FALSE
+q465	Bacillus	coagulans	Bacillus	Bacillus aerolacticus	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q466	Limosilactobacillus		Lactobacillus	NA	FALSE	TRUE	FALSE	Lactobacillus	Lactobacillus johnsonii	FALSE	FALSE
+q467	uncultured actinobacterium		NA	NA	FALSE	FALSE	FALSE	Iamia	uncultured bacterium	FALSE	FALSE
+q468	Pirellula		NA	NA	FALSE	FALSE	FALSE	Pirellula	NA	TRUE	FALSE
+q469	uncultured		Desulfatibacillum	NA	FALSE	TRUE	FALSE	uncultured	uncultured organism	TRUE	FALSE
+q470	Jannaschia	cystaugens	Jannaschia	NA	TRUE	FALSE	FALSE	uncultured	NA	FALSE	FALSE
+q471	Tyzzerella		Tyzzerella	[Clostridium] colinum	TRUE	FALSE	FALSE	Tyzzerella	NA	TRUE	FALSE
+q472	Coleofasciculus PCC-7420		Coleofasciculus PCC-7420	Coleofasciculus chthonoplastes PCC 7420	TRUE	FALSE	FALSE	Coleofasciculus PCC-7420	uncultured organism	TRUE	FALSE
+q473	Marvinbryantia		NA	NA	FALSE	FALSE	FALSE	Blautia	NA	FALSE	FALSE
+q474	uncultured marine archaeon		NA	NA	FALSE	FALSE	FALSE	uncultured archaeon	NA	FALSE	FALSE
+q475	Robbsia		Burkholderia-Caballeronia-Paraburkholderia	NA	FALSE	TRUE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	uncultured bacterium	FALSE	FALSE
+q476	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	metagenome	TRUE	FALSE
+q477	Listeria	grayi	NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q478	Prevotellaceae Ga6A1 group		Prevotellaceae Ga6A1 group	uncultured rumen bacterium	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q479	uncultured bacterium		Candidatus Promineofilum breve	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q480	BSV13		BSV13	uncultured bacterium FukuN63	TRUE	FALSE	FALSE	BSV13	uncultured bacterium	TRUE	FALSE
+q481	Mesorhizobium		Ensifer	NA	FALSE	TRUE	FALSE	Ensifer	Ensifer fredii	FALSE	FALSE
+q482	Pontibacter	korlensis	Pontibacter	NA	TRUE	FALSE	FALSE	Pontibacter	uncultured bacterium	TRUE	FALSE
+q483	Lentimicrobium		NA	NA	FALSE	FALSE	FALSE	Lentimicrobium	uncultured Bacteroidetes bacterium	TRUE	FALSE
+q484	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q485	Amycolatopsis	xylanica	Amycolatopsis	NA	TRUE	FALSE	FALSE	Amycolatopsis	Amycolatopsis sp. A1MSW2902	TRUE	FALSE
+q486	Candidatus Phytoplasma		Candidatus Phytoplasma	'Empoasca decipiens' phytoplasma	TRUE	FALSE	FALSE	Candidatus Phytoplasma	'Elaeagnus angustifolia' witches'-broom phytoplasma	TRUE	FALSE
+q487	Mesorhizobium		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q488	uncultured archaeon		unidentified archaeon SCA1158	NA	FALSE	TRUE	FALSE	uncultured archaeon	NA	TRUE	FALSE
+q489	RB41		RB41	uncultured Acidobacteria bacterium	TRUE	FALSE	FALSE	RB41	uncultured bacterium	TRUE	FALSE
+q490	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q491	Microbacterium		Microbacterium	NA	TRUE	FALSE	FALSE	Microbacterium	NA	TRUE	FALSE
+q492	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas sp.	TRUE	FALSE
+q493	Methyloprofundus		Methyloprofundus	Bathymodiolus japonicus methanotrophic gill symbiont	TRUE	FALSE	FALSE	Methyloprofundus	uncultured bacterium	TRUE	FALSE
+q494	Sphingomonas		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q495	Lachnospiraceae AC2044 group		NA	NA	FALSE	FALSE	FALSE	Lachnospiraceae NK4A136 group	uncultured bacterium	FALSE	FALSE
+q496	Butyricicoccus		Butyricicoccus	Agathobaculum desmolans	TRUE	FALSE	FALSE	UCG-008	uncultured bacterium	FALSE	FALSE
+q497	Ruminococcus		UCG-001	uncultured rumen bacterium	FALSE	TRUE	FALSE	Ruminococcus	uncultured bacterium	TRUE	FALSE
+q498	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium		Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium	NA	TRUE	FALSE	FALSE	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium	Agrobacterium radiobacter	TRUE	FALSE
+q499	Desulfallas-Sporotomaculum		Desulfallas-Sporotomaculum	Desulfallas gibsoniae	TRUE	FALSE	FALSE	Desulfallas-Sporotomaculum	Sporotomaculum syntrophicum	TRUE	FALSE
+q500	Nocardia	beijingensis	Nocardia	NA	TRUE	FALSE	FALSE	Nocardia	Nocardia exalbida	TRUE	FALSE
+q501	uncultured Acidobacteria bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured Acidobacteria bacterium	NA	TRUE	FALSE
+q502	Sideroxydans		NA	NA	FALSE	FALSE	FALSE	Sideroxydans	uncultured bacterium	TRUE	FALSE
+q503	Nitrolancea		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q504	Fusobacterium		Fusobacterium	Fusobacterium naviforme	TRUE	FALSE	FALSE	Fusobacterium	NA	TRUE	FALSE
+q505	Flexithrix	dorotheae	Flexithrix	Flammeovirga arenaria	TRUE	FALSE	FALSE	Flexithrix	uncultured Flammeovirgaceae bacterium	TRUE	FALSE
+q506	[Eubacterium] oxidoreducens group		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q507	Tyzzerella		Tyzzerella	[Clostridium] colinum	TRUE	FALSE	FALSE	Tyzzerella	uncultured Clostridiales bacterium	TRUE	FALSE
+q508	uncultured		NA	NA	FALSE	FALSE	FALSE	Lachnospiraceae NK4A136 group	uncultured bacterium	FALSE	FALSE
+q509	Bergeyella		Chryseobacterium	NA	FALSE	TRUE	FALSE	Bergeyella	uncultured bacterium	TRUE	FALSE
+q510	Liquorilactobacillus		Liquorilactobacillus	NA	TRUE	FALSE	FALSE	Ligilactobacillus	NA	FALSE	FALSE
+q511	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q512	Phaeodactylibacter		Lewinella	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q513	uncultured Alphaproteobacteria bacterium		bacterium A52C2	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q514	Alteromonas		Alteromonas	Alteromonas australica	TRUE	FALSE	FALSE	Alteromonas	uncultured Alteromonas sp.	TRUE	FALSE
+q515	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q516	Chryseobacterium		Chryseobacterium	NA	TRUE	FALSE	FALSE	Chryseobacterium	uncultured bacterium	TRUE	FALSE
+q517	Nautella		NA	NA	FALSE	FALSE	FALSE	Silicimonas	uncultured bacterium	FALSE	FALSE
+q518	uncultured Chloroflexi bacterium		bacterium YC-LK-LKJ38	NA	FALSE	TRUE	FALSE	uncultured organism	NA	FALSE	FALSE
+q519	uncultured		Micromonospora	NA	FALSE	TRUE	FALSE	Actinoplanes	uncultured bacterium	FALSE	FALSE
+q520	Fructilactobacillus	fructivorans	Levilactobacillus	NA	FALSE	TRUE	FALSE	Levilactobacillus	Lactobacillus brevis	FALSE	FALSE
+q521	Haloplanus	euryarchaeote	Haloplanus	Haloplanus natans	TRUE	FALSE	FALSE	Haloplanus	Haloplanus vescus	TRUE	FALSE
+q522	Lactiplantibacillus	plantarum	Lactiplantibacillus	NA	TRUE	FALSE	FALSE	Lactiplantibacillus	Lactobacillus plantarum	TRUE	TRUE
+q523	Bryobacter		Candidatus Solibacter	uncultured proteobacterium	FALSE	TRUE	FALSE	Bryobacter	uncultured bacterium	TRUE	FALSE
+q524	Jeotgalibaca		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q525	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured organism	TRUE	FALSE
+q526	Pseudanabaena PCC-7429	galeata	Pseudanabaena PCC-7429	Pseudanabaena sp. ABRG5-3	TRUE	FALSE	FALSE	Pseudanabaena PCC-7429	Pseudanabaena galeata	TRUE	TRUE
+q527	Proteiniphilum		Petrimonas	Petrimonas sulfuriphila	FALSE	TRUE	FALSE	Proteiniphilum	uncultured bacterium	TRUE	FALSE
+q528	WCHB1-32		WCHB1-32	NA	TRUE	FALSE	FALSE	WCHB1-32	uncultured bacterium	TRUE	FALSE
+q529	Streptomyces	brevispora	Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	Streptomyces sp.	TRUE	FALSE
+q530	Xanthomonas		NA	NA	FALSE	FALSE	FALSE	Xanthomonas	NA	TRUE	FALSE
+q531	Burkholderia-Caballeronia-Paraburkholderia		Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	uncultured Burkholderia sp.	TRUE	FALSE
+q532	Fenollaria		NA	NA	FALSE	FALSE	FALSE	Fenollaria	uncultured bacterium	TRUE	FALSE
+q533	Dactylosporangium	cerinum	Dactylosporangium	NA	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q534	Laceyella	thermophila	Laceyella	Laceyella putida	TRUE	FALSE	FALSE	Laceyella	Laceyella sacchari	TRUE	FALSE
+q535	uncultured bacterium		uncultured Ardenticatenia bacterium	NA	FALSE	TRUE	FALSE	uncultured Ardenticatenia bacterium	NA	FALSE	FALSE
+q536	Ruminococcus		Ruminococcus	NA	TRUE	FALSE	FALSE	Ruminococcus	uncultured bacterium	TRUE	FALSE
+q537	uncultured		Rhodopila	bacterium Ellin5134	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q538	NS5 marine group		NS5 marine group	uncultured Flavobacterium sp.	TRUE	FALSE	FALSE	NS5 marine group	marine metagenome	TRUE	FALSE
+q539	Cutibacterium		Cutibacterium	Daphnia magna	TRUE	FALSE	FALSE	Cutibacterium	uncultured organism	TRUE	FALSE
+q540	Bacillus		NA	NA	FALSE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q541	Ruminococcus		Ruminococcus	NA	TRUE	FALSE	FALSE	Ruminococcus	uncultured bacterium	TRUE	FALSE
+q542	Faecalibacterium		Faecalibacterium	NA	TRUE	FALSE	FALSE	Faecalibacterium	uncultured organism	TRUE	FALSE
+q543	Methanosaeta		Methanosaeta	uncultured organism	TRUE	FALSE	FALSE	Methanosaeta	Methanosaeta pelagica	TRUE	FALSE
+q544	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q545	uncultured		UCG-009	uncultured bacterium	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q546	Acinetobacter		Acinetobacter	Acinetobacter rhizosphaerae	TRUE	FALSE	FALSE	Acinetobacter	Acinetobacter nosocomialis	TRUE	FALSE
+q547	Salinibacter		Salinibacter	uncultured organism	TRUE	FALSE	FALSE	Salinibacter	uncultured halophilic eubacterium	TRUE	FALSE
+q548	Neisseria		Neisseria	NA	TRUE	FALSE	FALSE	Neisseria	uncultured bacterium	TRUE	FALSE
+q549	Luteolibacter		Luteolibacter	NA	TRUE	FALSE	FALSE	Luteolibacter	uncultured bacterium	TRUE	FALSE
+q550	Serratia	plymuthica	NA	NA	FALSE	FALSE	FALSE	Serratia	NA	TRUE	FALSE
+q551	Cohnella		Cohnella	NA	TRUE	FALSE	FALSE	Cohnella	uncultured bacterium	TRUE	FALSE
+q552	Proteus	mirabilis	Proteus	Proteus vulgaris	TRUE	FALSE	FALSE	Proteus	Proteus mirabilis	TRUE	TRUE
+q553	Natribacillus		Geomicrobium	Geomicrobium halophilum	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q554	RumEn M2	archaeon	RumEn M2	uncultured archaeon	TRUE	FALSE	TRUE	RumEn M2	uncultured archaeon	TRUE	TRUE
+q555	NK4A214 group		Papillibacter	uncultured bacterium	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q556	Flavobacterium	commune	Flavobacterium	NA	TRUE	FALSE	FALSE	Flavobacterium	uncultured Bacteroidetes bacterium	TRUE	FALSE
+q557	Flavobacterium		Flavobacterium	Flavobacterium frigoris	TRUE	FALSE	FALSE	Flavobacterium	Flavobacterium crassostreae	TRUE	FALSE
+q558	uncultured		uncultured	Rectinema cohabitans	TRUE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q559	Brucella	melitensis	Ochrobactrum	NA	FALSE	TRUE	FALSE	Ochrobactrum	Ochrobactrum sp.	FALSE	FALSE
+q560	Treponema		Treponema	uncultured organism	TRUE	FALSE	FALSE	Treponema	uncultured bacterium	TRUE	FALSE
+q561	Bradyrhizobium		NA	NA	FALSE	FALSE	FALSE	Bradyrhizobium	Bradyrhizobium sp.	TRUE	FALSE
+q562	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q563	Capra hircus (goat)		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q564	OM60(NOR5) clade		Marimicrobium	uncultured gamma proteobacterium	FALSE	TRUE	FALSE	Marimicrobium	uncultured bacterium	FALSE	FALSE
+q565	Calypogeia muelleriana		NA	NA	FALSE	FALSE	FALSE	Calypogeia arguta	NA	FALSE	FALSE
+q566	uncultured bacterium		uncultured High G+C Gram-positive bacterium Sva0389	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q567	Faecalibacterium		Faecalibacterium	NA	TRUE	FALSE	FALSE	Faecalibacterium	uncultured organism	TRUE	FALSE
+q568	uncultured		Erysipelotrichaceae UCG-006	uncultured bacterium	FALSE	TRUE	FALSE	[Anaerorhabdus] furcosa group	Erysipelotrichaceae bacterium feline oral taxon 121	FALSE	FALSE
+q569	Natrialba		Natrialba	Natrialba hulunbeirensis	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q570	Labrenzia		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q571	Dorea		Dorea	Dorea longicatena	TRUE	FALSE	FALSE	Dorea	uncultured bacterium	TRUE	FALSE
+q572	Paracoccus		Paracoccus	NA	TRUE	FALSE	FALSE	Paracoccus	uncultured bacterium	TRUE	FALSE
+q573	Acinetobacter		Acinetobacter	NA	TRUE	FALSE	FALSE	Acinetobacter	uncultured bacterium	TRUE	FALSE
+q574	Streptococcus	agalactiae	Streptococcus	uncultured prokaryote	TRUE	FALSE	FALSE	Streptococcus	NA	TRUE	FALSE
+q575	Prevotella	intermedia	Prevotella	Prevotella aurantiaca	TRUE	FALSE	FALSE	Prevotella	Prevotella intermedia	TRUE	TRUE
+q576	Paramaledivibacter		Paramaledivibacter	Wukongibacter baidiensis	TRUE	FALSE	FALSE	Alkaliphilus sp. V37_03_1	NA	FALSE	FALSE
+q577	Thermus		Thermus	NA	TRUE	FALSE	FALSE	Thermus	uncultured Thermus sp.	TRUE	FALSE
+q578	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q579	Anaerostipes		Anaerostipes	Anaerostipes hadrus	TRUE	FALSE	FALSE	Anaerostipes	Anaerostipes hadrus	TRUE	FALSE
+q580	uncultured bacterium		Bacteroidia bacterium feline oral taxon 141	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q581	Bacillus	licheniformis	NA	NA	FALSE	FALSE	FALSE	Bacillus	Bacillus licheniformis	TRUE	TRUE
+q582	Aeromonas	salmonicida	Aeromonas	NA	TRUE	FALSE	FALSE	Aeromonas	uncultured bacterium	TRUE	FALSE
+q583	Megamonas		Pectinatus	NA	FALSE	TRUE	FALSE	Pectinatus	uncultured Pectinatus sp.	FALSE	FALSE
+q584	Thermogladius		Thermogladius	uncultured archaeon	TRUE	FALSE	FALSE	uncultured	uncultured Thermoproteales archaeon	FALSE	FALSE
+q585	Bacillus		Anoxybacillus	Anoxybacillus caldiproteolyticus	FALSE	TRUE	FALSE	Bacillus	NA	TRUE	FALSE
+q586	Bacteroides		Bacteroides	NA	TRUE	FALSE	FALSE	Bacteroides	uncultured organism	TRUE	FALSE
+q587	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q588	Delftia	acidovorans	Delftia	NA	TRUE	FALSE	FALSE	Delftia	uncultured bacterium	TRUE	FALSE
+q589	Devosia		Arsenicitalea sp.	NA	FALSE	TRUE	FALSE	Devosia	metagenome	TRUE	FALSE
+q590	Arthrobacter		NA	NA	FALSE	FALSE	FALSE	Arthrobacter	NA	TRUE	FALSE
+q591	Prevotella	maculosa	Prevotella	Prevotella oris	TRUE	FALSE	FALSE	Prevotella	uncultured bacterium	TRUE	FALSE
+q592	Bryobacter		Candidatus Solibacter	uncultured proteobacterium	FALSE	TRUE	FALSE	Bryobacter	uncultured bacterium	TRUE	FALSE
+q593	Rikenellaceae RC9 gut group		NA	NA	FALSE	FALSE	FALSE	Rikenellaceae RC9 gut group	uncultured bacterium	TRUE	FALSE
+q594	Enterobacter	cloacae	NA	NA	FALSE	FALSE	FALSE	Enterobacter	NA	TRUE	FALSE
+q595	Mycobacterium		Mycobacterium	NA	TRUE	FALSE	FALSE	Mycobacterium	uncultured bacterium	TRUE	FALSE
+q596	Sulfitobacter		NA	NA	FALSE	FALSE	FALSE	Phaeobacter	Phaeobacter inhibens	FALSE	FALSE
+q597	uncultured		Intestinimonas	Intestinimonas timonensis	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q598	Pirellula		Pirellula	NA	TRUE	FALSE	FALSE	Pirellula	uncultured Pasteuria sp.	TRUE	FALSE
+q599	Hyphomonas	atlantica	Hyphomonas	Hyphomonas beringensis	TRUE	FALSE	FALSE	Hyphomonas	uncultured bacterium	TRUE	FALSE
+q600	Methyloversatilis		Methyloversatilis	NA	TRUE	FALSE	FALSE	Methyloversatilis	NA	TRUE	FALSE
+q601	uncultured Fibrobacteres bacterium		uncultured Fibrobacteres bacterium	NA	TRUE	FALSE	FALSE	uncultured Fibrobacteres bacterium	NA	TRUE	FALSE
+q602	candidate division TM6 bacterium GW2011_GWF2_43_87		candidate division TM6 bacterium GW2011_GWE2_42_60	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q603	Azospirillum		Azospirillum	NA	TRUE	FALSE	FALSE	Azospirillum	NA	TRUE	FALSE
+q604	Sarcina	maxima	Sarcina	NA	TRUE	FALSE	FALSE	Sarcina	uncultured bacterium	TRUE	FALSE
+q605	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas sp.	TRUE	FALSE
+q606	Marinobacter		Marinobacter	NA	TRUE	FALSE	FALSE	Marinobacter	uncultured bacterium	TRUE	FALSE
+q607	Sulfuritalea		Sulfuritalea	Sulfuritalea hydrogenivorans	TRUE	FALSE	FALSE	Sulfuritalea	uncultured bacterium	TRUE	FALSE
+q608	uncultured		Albimonas	Albimonas pacifica	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q609	Sphaerochaeta		Sphaerochaeta	uncultured bacterium	TRUE	FALSE	FALSE	Sphaerochaeta	uncultured bacterium	TRUE	FALSE
+q610	Neisseria		Neisseria	Neisseria flava	TRUE	FALSE	FALSE	Neisseria	uncultured bacterium	TRUE	FALSE
+q611	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q612	Cellulomonas		NA	NA	FALSE	FALSE	FALSE	Actinotalea	NA	FALSE	FALSE
+q613	Staphylococcus	arlettae	Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q614	Oblitimonas	alkaliphila	Thiopseudomonas	uncultured prokaryote	FALSE	TRUE	FALSE	Pseudomonas	Pseudomonas sp.	FALSE	FALSE
+q615	metagenome		NA	NA	FALSE	FALSE	FALSE	uncultured rumen bacterium	NA	FALSE	FALSE
+q616	Methanoculleus		Methanoculleus	Methanoculleus chikugoensis	TRUE	FALSE	FALSE	Methanoculleus	uncultured archaeon	TRUE	FALSE
+q617	LD29		FukuN18 freshwater group	uncultured Verrucomicrobia bacterium	FALSE	TRUE	FALSE	LD29	uncultured Verrucomicrobia bacterium	TRUE	FALSE
+q618	[Eubacterium] ventriosum group		[Eubacterium] ventriosum group	Eubacterium ventriosum	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q619	Actinomadura		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q620	Limnohabitans		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q621	Brachyspira		Brachyspira	NA	TRUE	FALSE	FALSE	Brachyspira	Brachyspira innocens	TRUE	FALSE
+q622	Amnipila		Amnipila	NA	TRUE	FALSE	FALSE	Amnipila	uncultured bacterium	TRUE	FALSE
+q623	Lysinibacillus		Lysinibacillus	NA	TRUE	FALSE	FALSE	Lysinibacillus	Lysinibacillus fusiformis	TRUE	FALSE
+q624	uncultured bacterium		uncultured Alkaliflexus sp.	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q625	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q626	Rubritalea		NA	NA	FALSE	FALSE	FALSE	Luteolibacter	NA	FALSE	FALSE
+q627	Burkholderia-Caballeronia-Paraburkholderia	pseudomallei	Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	Burkholderia sp.	TRUE	FALSE
+q628	uncultured		[Eubacterium] nodatum group	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q629	metagenome		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q630	Propioniciclava		Propioniciclava	uncultured bacterium	TRUE	FALSE	FALSE	Propioniciclava	uncultured bacterium	TRUE	FALSE
+q631	Roseburia		Agathobacter	NA	FALSE	TRUE	FALSE	Roseburia	uncultured organism	TRUE	FALSE
+q632	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q633	Halonotius	haloarchaeon	Halonotius	uncultured euryarchaeote	TRUE	FALSE	FALSE	Halonotius	uncultured archaeon	TRUE	FALSE
+q634	uncultured		Nitrospina	NA	FALSE	TRUE	FALSE	Nitrospina	NA	FALSE	FALSE
+q635	uncultured bacterium		uncultured bacterium AD106-G4	NA	FALSE	TRUE	FALSE	uncultured Acidobacteriales bacterium	NA	FALSE	FALSE
+q636	Bacillus	megaterium	Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	Bacillus megaterium	TRUE	TRUE
+q637	Methylobacterium-Methylorubrum	aquaticum	Methylobacterium-Methylorubrum	NA	TRUE	FALSE	FALSE	Methylobacterium-Methylorubrum	uncultured Methylobacterium sp.	TRUE	FALSE
+q638	Campylobacter		Campylobacter	Campylobacter helveticus	TRUE	FALSE	FALSE	Campylobacter	NA	TRUE	FALSE
+q639	Halapricum	haloarchaeon	Halapricum	NA	TRUE	FALSE	FALSE	Halapricum	uncultured archaeon	TRUE	FALSE
+q640	Haemophilus		Conservatibacter	Conservatibacter flavescens	FALSE	TRUE	FALSE	Haemophilus	uncultured bacterium	TRUE	FALSE
+q641	Acidovorax		Acidovorax	Acidovorax temperans	TRUE	FALSE	FALSE	Acidovorax	uncultured Acidovorax sp.	TRUE	FALSE
+q642	Gaiella		uncultured Gaiella sp.	NA	FALSE	TRUE	FALSE	Gaiella	uncultured bacterium	TRUE	FALSE
+q643	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	NA	TRUE	FALSE
+q644	Prevotella_9		Prevotella_9	NA	TRUE	FALSE	FALSE	Prevotella_9	uncultured bacterium	TRUE	FALSE
+q645	Limosilactobacillus	ingluviei	Limosilactobacillus	Lactobacillus alvi	TRUE	FALSE	FALSE	Limosilactobacillus	NA	TRUE	FALSE
+q646	Methanobrevibacter	archaeon	Methanobrevibacter	Methanobrevibacter millerae	TRUE	FALSE	FALSE	Methanobrevibacter	uncultured archaeon	TRUE	TRUE
+q647	Parabacteroides		Parabacteroides	Parabacteroides merdae	TRUE	FALSE	FALSE	Parabacteroides	uncultured bacterium	TRUE	FALSE
+q648	Rikenellaceae RC9 gut group		NA	NA	FALSE	FALSE	FALSE	Rikenellaceae RC9 gut group	uncultured bacterium	TRUE	FALSE
+q649	Cylindrospermum PCC-7417		Calothrix NIES-2100	Calothrix sp. NIES-2100	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q650	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q651	Pseudoalteromonas		Pseudoalteromonas	NA	TRUE	FALSE	FALSE	Pseudoalteromonas	uncultured bacterium	TRUE	FALSE
+q652	Cocleimonas		Cocleimonas	NA	TRUE	FALSE	FALSE	Cocleimonas	uncultured gamma proteobacterium	TRUE	FALSE
+q653	Chlamydia		Chlamydia	Chlamydia muridarum	TRUE	FALSE	FALSE	Chlamydia	Chlamydia trachomatis RC-J/953	TRUE	FALSE
+q654	Blautia		Acetatifactor	NA	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	FALSE	FALSE
+q655	Bordetella	parapertussis	Bordetella	NA	TRUE	FALSE	FALSE	Achromobacter xylosoxidans	NA	FALSE	FALSE
+q656	uncultured actinobacterium		Solirubrobacter	uncultured actinobacterium	FALSE	TRUE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q657	Rikenellaceae RC9 gut group		Rikenellaceae RC9 gut group	uncultured organism	TRUE	FALSE	FALSE	Rikenellaceae RC9 gut group	uncultured bacterium	TRUE	FALSE
+q658	Thiobacillus		Thiobacillus	Thiobacillus thioparus	TRUE	FALSE	FALSE	Thiobacillus	uncultured bacterium	TRUE	FALSE
+q659	uncultured	archaeon	Methanomassiliicoccus	uncultured archaeon	FALSE	TRUE	FALSE	uncultured	uncultured archaeon	TRUE	TRUE
+q660	Pir4 lineage		Bythopirellula	NA	FALSE	TRUE	FALSE	Pir4 lineage	uncultured bacterium	TRUE	FALSE
+q661	Clade Ib		Clade Ib	uncultured proteobacterium	TRUE	FALSE	FALSE	Clade Ib	uncultured bacterium	TRUE	FALSE
+q662	Klebsiella		NA	NA	FALSE	FALSE	FALSE	Klebsiella	Klebsiella pneumoniae	TRUE	FALSE
+q663	uncultured		Lewinella	Lewinella nigricans	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q664	Sulfurimonas		Sulfurimonas	Sulfurimonas autotrophica	TRUE	FALSE	FALSE	Sulfurimonas	uncultured bacterium	TRUE	FALSE
+q665	Lachnospiraceae NK4A136 group		possible genus Sk018	uncultured rumen bacterium	FALSE	TRUE	FALSE	Lachnospiraceae NK4A136 group	uncultured bacterium	TRUE	FALSE
+q666	Robinsoniella		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q667	Paenibacillus	graminis	Paenibacillus	NA	TRUE	FALSE	FALSE	Paenibacillus	Paenibacillus odorifer	TRUE	FALSE
+q668	uncultured rumen bacterium		bacterium P201	NA	FALSE	TRUE	FALSE	uncultured rumen bacterium	NA	TRUE	FALSE
+q669	Methanosaeta	archaeon	Methanosaeta	NA	TRUE	FALSE	FALSE	Methanosaeta	uncultured archaeon	TRUE	TRUE
+q670	Fictibacillus	arsenicus	Fictibacillus	NA	TRUE	FALSE	FALSE	Fictibacillus	uncultured bacterium	TRUE	FALSE
+q671	uncultured		[Desulfobacterium] catecholicum group	[Desulfobacterium] catecholicum	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q672	Christensenellaceae R-7 group		Christensenellaceae R-7 group	uncultured microorganism	TRUE	FALSE	FALSE	Christensenellaceae R-7 group	uncultured rumen bacterium	TRUE	FALSE
+q673	Anaeromusa-Anaeroarcus	burkinensis	Anaeromusa-Anaeroarcus	Anaeromusa acidaminophila	TRUE	FALSE	FALSE	Anaeromusa-Anaeroarcus	uncultured bacterium	TRUE	FALSE
+q674	Staphylococcus	hominis	Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	NA	TRUE	FALSE
+q675	Bacteroides		Bacteroides	NA	TRUE	FALSE	FALSE	Bacteroides	uncultured organism	TRUE	FALSE
+q676	Ferrithrix	actinobacterium	Ferrithrix	Ferrithrix thermotolerans	TRUE	FALSE	FALSE		NA	FALSE	FALSE
+q677	Staphylococcus	schleiferi	Staphylococcus	Staphylococcus chromogenes	TRUE	FALSE	FALSE	Staphylococcus	Staphylococcus aureus	TRUE	FALSE
+q678	Geobacillus	thermoglucosidasius	Geobacillus	Parageobacillus toebii	TRUE	FALSE	FALSE	Geobacillus	NA	TRUE	FALSE
+q679	Parvimonas		Parvimonas	uncultured organism	TRUE	FALSE	FALSE	Parvimonas	uncultured bacterium	TRUE	FALSE
+q680	Staphylococcus		Staphylococcus	Staphylococcus devriesei	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q681	Pir4 lineage		NA	NA	FALSE	FALSE	FALSE	Pir4 lineage	uncultured bacterium	TRUE	FALSE
+q682	Legionella		Legionella	NA	TRUE	FALSE	FALSE	Legionella	uncultured bacterium	TRUE	FALSE
+q683	Pseudomonas	alcaligenes	Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	NA	TRUE	FALSE
+q684	Amaricoccus		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q685	Nitrospira		Nitrospira	Nitrospira japonica	TRUE	FALSE	FALSE	Nitrospira	uncultured bacterium	TRUE	FALSE
+q686	Sulfitobacter	pontiacus	Sulfitobacter	Sulfitobacter pontiacus	TRUE	FALSE	TRUE	Sulfitobacter	Roseobacter sp. JLN-A530	TRUE	FALSE
+q687	Staphylococcus	equorum	Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q688	Escherichia-Shigella		Escherichia-Shigella	NA	TRUE	FALSE	FALSE	Escherichia-Shigella	NA	TRUE	FALSE
+q689	Rhodopirellula		NA	NA	FALSE	FALSE	FALSE	Rhodopirellula	uncultured bacterium	TRUE	FALSE
+q690	Sphingomonas		Sphingomonas	NA	TRUE	FALSE	FALSE	Sphingomonas	metagenome	TRUE	FALSE
+q691	Deinococcus	actinosclerus	Deinococcus	Deinococcus grandis	TRUE	FALSE	FALSE	Deinococcus	uncultured bacterium	TRUE	FALSE
+q692	Salmonella		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q693	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q694	Streptococcus		Streptococcus	NA	TRUE	FALSE	FALSE	Streptococcus	Streptococcus salivarius subsp. thermophilus	TRUE	FALSE
+q695	Paenibacillus	xylanilyticus	Paenibacillus	NA	TRUE	FALSE	FALSE	Paenibacillus	Paenibacillus sp.	TRUE	FALSE
+q696	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	Bacillus halotolerans	TRUE	FALSE
+q697	Marinococcus		Marinococcus	Marinococcus luteus	TRUE	FALSE	FALSE	Halobacillus	NA	FALSE	FALSE
+q698	Cognatiyoonia		Cognatiyoonia	uncultured marine bacterium	TRUE	FALSE	FALSE	Amylibacter	uncultured bacterium	FALSE	FALSE
+q699	Staphylococcus		Staphylococcus	Staphylococcus devriesei	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q700	Amaricoccus		Amaricoccus	Amaricoccus tamworthensis	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q701	Kosakonia		NA	NA	FALSE	FALSE	FALSE	Cronobacter	NA	FALSE	FALSE
+q702	uncultured		NA	NA	FALSE	FALSE	FALSE	Ruminiclostridium	uncultured bacterium	FALSE	FALSE
+q703	Brachymonas		NA	NA	FALSE	FALSE	FALSE	Brachymonas	NA	TRUE	FALSE
+q704	Granulicatella		Granulicatella	NA	TRUE	FALSE	FALSE	Granulicatella	uncultured bacterium	TRUE	FALSE
+q705	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured Clostridia bacterium	TRUE	FALSE
+q706	Donghicola		NA	NA	FALSE	FALSE	FALSE	Ruegeria	uncultured bacterium	FALSE	FALSE
+q707	Sphingomonas		Sphingomonas	NA	TRUE	FALSE	FALSE	Sphingomonas	NA	TRUE	FALSE
+q708	Dietzia		Dietzia	NA	TRUE	FALSE	FALSE	Dietzia	NA	TRUE	FALSE
+q709	Desulfobulbus		Desulfobulbus	Desulfobulbus propionicus	TRUE	FALSE	FALSE	Desulfobulbus	uncultured bacterium	TRUE	FALSE
+q710	Ketobacter		Ketobacter	Ketobacter alkanivorans	TRUE	FALSE	FALSE	Alcanivorax	NA	FALSE	FALSE
+q711	Limosilactobacillus		Limosilactobacillus	NA	TRUE	FALSE	FALSE	Limosilactobacillus	uncultured bacterium	TRUE	FALSE
+q712	Candidatus Amoebophilus		Candidatus Amoebophilus	uncultured Bacteroidetes bacterium	TRUE	FALSE	FALSE	Candidatus Amoebophilus	uncultured bacterium	TRUE	FALSE
+q713	Aggregatibacter		NA	NA	FALSE	FALSE	FALSE	Aggregatibacter	NA	TRUE	FALSE
+q714	Corynebacterium		Corynebacterium	Corynebacterium massiliense	TRUE	FALSE	FALSE	Corynebacterium	uncultured bacterium	TRUE	FALSE
+q715	Bacillus	anthracis	Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	Bacillus thuringiensis	TRUE	FALSE
+q716	uncultured Clostridiaceae bacterium		human gut metagenome	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q717	Desulfonema		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q718	Intestinimonas		Colidextribacter	unidentified	FALSE	TRUE	FALSE	Colidextribacter	uncultured bacterium	FALSE	FALSE
+q719	Sanguibacter-Flavimobilis		Sanguibacter-Flavimobilis	NA	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q720	Crossiella		Crossiella	uncultured actinobacterium	TRUE	FALSE	FALSE	Crossiella	uncultured bacterium	TRUE	FALSE
+q721	Erysipelothrix		NA	NA	FALSE	FALSE	FALSE	Erysipelothrix	uncultured bacterium	TRUE	FALSE
+q722	Macellibacteroides		Macellibacteroides	Macellibacteroides fermentans	TRUE	FALSE	FALSE	Macellibacteroides	uncultured bacterium	TRUE	FALSE
+q723	Leptolyngbya PCC-6306		Leptolyngbya PCC-6306	uncultured cyanobacterium	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q724	Candidatus Udaeobacter		Candidatus Udaeobacter	uncultured organism	TRUE	FALSE	FALSE	Candidatus Udaeobacter	uncultured bacterium	TRUE	FALSE
+q725	uncultured bacterium		Lachnobacterium	Lachnobacterium bovis	FALSE	TRUE	FALSE	Roseburia	NA	FALSE	FALSE
+q726	uncultured	archaeon	uncultured	Halobium palmae	TRUE	FALSE	FALSE	Halonotius	uncultured archaeon	FALSE	FALSE
+q727	Myceligenerans	xiligouense	Myceligenerans	Myceligenerans salitolerans	TRUE	FALSE	FALSE	Myceligenerans	Myceligenerans halotolerans	TRUE	FALSE
+q728	uncultured Chloroflexi bacterium		uncultured Thermomicrobia bacterium	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q729	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q730	Erythrobacter		Erythrobacter	Erythrobacter atlanticus	TRUE	FALSE	FALSE	Erythrobacter	alpha proteobacterium MBIC3035	TRUE	FALSE
+q731	Rhodoferax		Rhodoferax	NA	TRUE	FALSE	FALSE	Rhodoferax	uncultured bacterium	TRUE	FALSE
+q732	Burkholderia-Caballeronia-Paraburkholderia	fungorum	Burkholderia-Caballeronia-Paraburkholderia	uncultured organism	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE
+q733	Salipaludibacillus		Salipaludibacillus	Bacillus beveridgei	TRUE	FALSE	FALSE	Salipaludibacillus	[Bacillus] vedderi	TRUE	FALSE
+q734	uncultured delta proteobacterium		bacterium YC-ZSS-LKJ193	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q735	Dickeya		Incertae Sedis	Brenneria nigrifluens	FALSE	TRUE	FALSE	Pectobacterium	Pectobacterium parmentieri	FALSE	FALSE
+q736	Gemmatimonas		Gemmatimonas	Gemmatimonas aurantiaca	TRUE	FALSE	FALSE	uncultured	NA	FALSE	FALSE
+q737	uncultured bacterium		uncultured Prosthecobacter sp.	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q738	Bradyrhizobium		Bradyrhizobium	NA	TRUE	FALSE	FALSE	Bradyrhizobium	Bradyrhizobium sp.	TRUE	FALSE
+q739	Nonomuraea		Nonomuraea	NA	TRUE	FALSE	FALSE	Nonomuraea	NA	TRUE	FALSE
+q740	Paeniglutamicibacter	sulfureus	Paeniglutamicibacter	Paeniglutamicibacter gangotriensis	TRUE	FALSE	FALSE	Paeniglutamicibacter	Paeniglutamicibacter gangotriensis	TRUE	FALSE
+q741	UCG-005		UCG-005	uncultured prokaryote	TRUE	FALSE	FALSE	UCG-005	uncultured bacterium	TRUE	FALSE
+q742	Stenotrophomonas		Stenotrophomonas	NA	TRUE	FALSE	FALSE	Stenotrophomonas	Stenotrophomonas maltophilia	TRUE	FALSE
+q743	Methanocorpusculum	archaeon	Methanocorpusculum	Methanocorpusculum labreanum	TRUE	FALSE	FALSE	Methanocorpusculum	Methanocorpusculum aggregans	TRUE	FALSE
+q744	uncultured		uncultured	Scytonema hyalinum	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q745	CL500-29 marine group		uncultured	Desertimonas flava	FALSE	TRUE	FALSE	CL500-29 marine group	uncultured bacterium	TRUE	FALSE
+q746	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	Bacillus clausii	TRUE	FALSE
+q747	Virgisporangium	aurantiacum	Virgisporangium	uncultured actinobacterium	TRUE	FALSE	FALSE	uncultured	uncultured bacterium	FALSE	FALSE
+q748	Xanthomonas		Xanthomonas	NA	TRUE	FALSE	FALSE	Xanthomonas	NA	TRUE	FALSE
+q749	Pantoea		NA	NA	FALSE	FALSE	FALSE	Klebsiella	Klebsiella pneumoniae	FALSE	FALSE
+q750	Escherichia-Shigella	oxytoca	NA	NA	FALSE	FALSE	FALSE	Enterobacter	Enterobacter cloacae	FALSE	FALSE
+q751	uncultured Chloroflexi bacterium		uncultured sediment bacterium	NA	FALSE	TRUE	FALSE	metagenome	NA	FALSE	FALSE
+q752	uncultured archaeon		uncultured sediment archaeon	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q753	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q754	uncultured		Ellin6055	uncultured bacterium	FALSE	TRUE	FALSE	Ellin6055	uncultured bacterium	FALSE	FALSE
+q755	Burkholderia-Caballeronia-Paraburkholderia		Burkholderia-Caballeronia-Paraburkholderia	NA	TRUE	FALSE	FALSE	Burkholderia-Caballeronia-Paraburkholderia	Burkholderia sp.	TRUE	FALSE
+q756	Lentibacter		NA	NA	FALSE	FALSE	FALSE	uncultured	NA	FALSE	FALSE
+q757	Photorhabdus	laumondii	NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q758	Clostridium sensu stricto 1	vitkhrb	Clostridium sensu stricto 1	Clostridium chromiireducens	TRUE	FALSE	FALSE	Clostridium sensu stricto 1	NA	TRUE	FALSE
+q759	uncultured Desulfuromonas sp.		NA	NA	FALSE	FALSE	FALSE	Desulfuromonas	uncultured bacterium	FALSE	FALSE
+q760	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q761	Bauldia		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q762	Microvirga		Microvirga	NA	TRUE	FALSE	FALSE	Microvirga	NA	TRUE	FALSE
+q763	Desulfonema		Desulfonema	uncultured bacterium	TRUE	FALSE	FALSE	Desulfonema	uncultured organism	TRUE	FALSE
+q764	Acidiphilium		Acidisphaera	NA	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	FALSE	FALSE
+q765	Lactococcus		Lactococcus	NA	TRUE	FALSE	FALSE	Lactococcus	uncultured Lactococcus sp.	TRUE	FALSE
+q766	Streptomyces		Streptomyces	NA	TRUE	FALSE	FALSE	Streptomyces	Streptomyces sp.	TRUE	FALSE
+q767	Haliangium		Haliangium	uncultured delta proteobacterium	TRUE	FALSE	FALSE	Haliangium	uncultured bacterium	TRUE	FALSE
+q768	Gluconobacter	albidus	Neokomagataea	Swingsia samuiensis	FALSE	TRUE	FALSE	Gluconobacter	NA	TRUE	FALSE
+q769	Methanocella	archaeon	Methanocella	NA	TRUE	FALSE	FALSE	Methanocella	Methanocella conradii HZ254	TRUE	FALSE
+q770	Diaphorobacter		Diaphorobacter	NA	TRUE	FALSE	FALSE	Diaphorobacter	NA	TRUE	FALSE
+q771	Candidatus Electronema		Candidatus Electronema	uncultured Desulfobulbaceae bacterium	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q772	Acidothermus		Acidothermus	uncultured bacterium	TRUE	FALSE	FALSE	Actinoallomurus	NA	FALSE	FALSE
+q773	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q774	uncultured		Thioalkalivibrio	Thioalkalivibrio halophilus	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q775	Paenibacillus		Paenibacillus	NA	TRUE	FALSE	FALSE	Paenibacillus	Paenibacillus marchantiophytorum	TRUE	FALSE
+q776	Fermentimonas		Petrimonas	Petrimonas mucosa	FALSE	TRUE	FALSE	Fermentimonas	uncultured bacterium	TRUE	FALSE
+q777	Lachnoclostridium		NA	NA	FALSE	FALSE	FALSE		NA	FALSE	FALSE
+q778	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	NA	TRUE	FALSE
+q779	Cutibacterium		Cutibacterium	NA	TRUE	FALSE	FALSE	Cutibacterium	uncultured organism	TRUE	FALSE
+q780	Clostridioides	difficile	Asaccharospora	Asaccharospora irregularis	FALSE	TRUE	FALSE	Romboutsia	NA	FALSE	FALSE
+q781	Campylobacter		Campylobacter	NA	TRUE	FALSE	FALSE	Campylobacter	NA	TRUE	FALSE
+q782	Salinibacter		Salinibacter	uncultured bacterium	TRUE	FALSE	FALSE	Salinibacter	uncultured bacterium	TRUE	FALSE
+q783	Prevotella		Prevotella	NA	TRUE	FALSE	FALSE	Prevotella	NA	TRUE	FALSE
+q784	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q785	Anaerococcus		Anaerococcus	Anaerococcus nagyae	TRUE	FALSE	FALSE	Anaerococcus	uncultured bacterium	TRUE	FALSE
+q786	Pelolinea		Pelolinea	Pelolinea submarina	TRUE	FALSE	FALSE	Leptolinea	uncultured bacterium	FALSE	FALSE
+q787	Erwinia	tracheiphila	Erwinia	NA	TRUE	FALSE	FALSE	Pantoea	NA	FALSE	FALSE
+q788	Thermovirga		Thermovirga	uncultured bacterium	TRUE	FALSE	FALSE	Thermovirga	uncultured bacterium	TRUE	FALSE
+q789	Leuconostoc		Leuconostoc	Leuconostoc pseudomesenteroides	TRUE	FALSE	FALSE	Leuconostoc	NA	TRUE	FALSE
+q790	Bacillus	subtilis	Bacillus	Pseudomonas aeruginosa	TRUE	FALSE	FALSE	Bacillus	Bacillus halotolerans	TRUE	FALSE
+q791	Faecalibacterium		Faecalibacterium	NA	TRUE	FALSE	FALSE	Faecalibacterium	uncultured organism	TRUE	FALSE
+q792	Desulfopila		SEEP-SRB4	NA	FALSE	TRUE	FALSE	SEEP-SRB4	uncultured delta proteobacterium	FALSE	FALSE
+q793	Halostagnicola		Halostagnicola	Halostagnicola larsenii	TRUE	FALSE	FALSE	Halostagnicola	Halostagnicola larsenii	TRUE	FALSE
+q794	Lachnospiraceae UCG-008		[Ruminococcus] gauvreauii group	uncultured bacterium	FALSE	TRUE	FALSE	[Ruminococcus] gauvreauii group	uncultured bacterium	FALSE	FALSE
+q795	Acinetobacter	schindleri	Acinetobacter	NA	TRUE	FALSE	FALSE	Acinetobacter	uncultured bacterium	TRUE	FALSE
+q796	uncultured		Kouleothrix	NA	FALSE	TRUE	FALSE	uncultured	uncultured Chloroflexi bacterium	TRUE	FALSE
+q797	uncultured Bacteroidetes bacterium		uncultured Bacteroidales bacterium	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	FALSE	FALSE
+q798	Nannocystis		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q799	Turicibacter		Turicibacter	NA	TRUE	FALSE	FALSE	Turicibacter	uncultured bacterium	TRUE	FALSE
+q800	uncultured		Virgisporangium	NA	FALSE	TRUE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q801	Eoetvoesia	caeni	Candidimonas	NA	FALSE	TRUE	FALSE	Pusillimonas	NA	FALSE	FALSE
+q802	uncultured		Pseudoflavonifractor	Pseudoflavonifractor capillosus	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q803	Gayadomonas		Catenovulum	Catenovulum agarivorans YM01	FALSE	TRUE	FALSE	Catenovulum	uncultured marine microorganism	FALSE	FALSE
+q804	Kordia		Kordia	NA	TRUE	FALSE	FALSE	Kordia	Kordia aquimaris	TRUE	FALSE
+q805	Faecalibacterium		Faecalibacterium	NA	TRUE	FALSE	FALSE	Faecalibacterium	uncultured bacterium	TRUE	FALSE
+q806	uncultured		uncultured	Scytonema hyalinum	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q807	Microbacterium		Microbacterium	NA	TRUE	FALSE	FALSE	Microbacterium	NA	TRUE	FALSE
+q808	uncultured marine crenarchaeote SAT1000-49-D2		NA	NA	FALSE	FALSE	FALSE	uncultured archaeon	NA	FALSE	FALSE
+q809	Mesorhizobium		Mesorhizobium	NA	TRUE	FALSE	FALSE	Mesorhizobium	NA	TRUE	FALSE
+q810	Actinomadura		Actinomadura	NA	TRUE	FALSE	FALSE	Actinomadura	uncultured bacterium	TRUE	FALSE
+q811	Catenibacterium		Phascolarctobacterium	NA	FALSE	TRUE	FALSE	Phascolarctobacterium	uncultured bacterium	FALSE	FALSE
+q812	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q813	uncultured bacterium		human gut metagenome	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q814	uncultured organism		NA	NA	FALSE	FALSE	FALSE	uncultured organism	NA	TRUE	FALSE
+q815	SEEP-SRB1		Desulfatibacillum	NA	FALSE	TRUE	FALSE	SEEP-SRB1	uncultured bacterium	TRUE	FALSE
+q816	F0058		F0058	uncultured bacterium	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q817	Pseudomonas		Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	Pseudomonas putida	TRUE	FALSE
+q818	FFCH7168		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q819	Marinobacter	algicola	Marinobacter	NA	TRUE	FALSE	FALSE	Marinobacter	uncultured bacterium	TRUE	FALSE
+q820	Micrococcus	luteus	Micrococcus	NA	TRUE	FALSE	FALSE	Micrococcus	NA	TRUE	FALSE
+q821	Gallibacterium		NA	NA	FALSE	FALSE	FALSE	Gallibacterium	Gallibacterium anatis	TRUE	FALSE
+q822	uncultured bacterium		uncultured sludge bacterium	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q823	Escherichia-Shigella		Escherichia-Shigella	Calanus glacialis	TRUE	FALSE	FALSE	Escherichia-Shigella	Shigella sonnei	TRUE	FALSE
+q824	Flavitalea		Flavitalea	NA	TRUE	FALSE	FALSE	Flavitalea	uncultured bacterium	TRUE	FALSE
+q825	Pseudomonas	palleroniana	Pseudomonas	NA	TRUE	FALSE	FALSE	Pseudomonas	NA	TRUE	FALSE
+q826	Planctopirus		Planctopirus	Planctopirus limnophila	TRUE	FALSE	FALSE	Planctopirus	uncultured planctomycete	TRUE	FALSE
+q827	Haloquadratum		Haloquadratum	NA	TRUE	FALSE	FALSE	Haloquadratum	uncultured archaeon	TRUE	FALSE
+q828	Treponema		Treponema	Treponema isoptericolens	TRUE	FALSE	FALSE	Treponema	NA	TRUE	FALSE
+q829	Ruminococcus		Ruminococcus	NA	TRUE	FALSE	FALSE	Ruminococcus	metagenome	TRUE	FALSE
+q830	uncultured		Phenylobacterium	NA	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q831	Staphylococcus	haemolyticus	Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q832	Christensenellaceae R-7 group		Christensenellaceae R-7 group	uncultured microorganism	TRUE	FALSE	FALSE	Christensenellaceae R-7 group	uncultured bacterium	TRUE	FALSE
+q833	Staphylococcus		Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	uncultured bacterium	TRUE	FALSE
+q834	Planococcus		Planomicrobium	NA	FALSE	TRUE	FALSE	Bacillus	NA	FALSE	FALSE
+q835	Succinivibrio		Succinivibrio	uncultured bacterium	TRUE	FALSE	FALSE	Succinivibrio	uncultured bacterium	TRUE	FALSE
+q836	Faecalibaculum		Faecalibaculum	Faecalibaculum rodentium	TRUE	FALSE	FALSE	Faecalibaculum	uncultured bacterium	TRUE	FALSE
+q837	Lachnospiraceae NK4A136 group		GCA-900066575	uncultured bacterium	FALSE	TRUE	FALSE	GCA-900066575	uncultured bacterium	FALSE	FALSE
+q838	Corynebacterium		Corynebacterium	NA	TRUE	FALSE	FALSE	Corynebacterium	Corynebacterium glutamicum	TRUE	FALSE
+q839	Flavitalea		Flavitalea	Flavitalea gansuensis	TRUE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q840	Psychrobacter	celer	Psychrobacter	NA	TRUE	FALSE	FALSE	Psychrobacter	NA	TRUE	FALSE
+q841	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured	NA	FALSE	FALSE
+q842	Methanobacterium		Methanobacterium	Methanobacterium formicicum	TRUE	FALSE	FALSE	Methanobacterium	uncultured bacterium	TRUE	FALSE
+q843	Incertae Sedis		Incertae Sedis	NA	TRUE	FALSE	FALSE	Incertae Sedis	uncultured bacterium	TRUE	FALSE
+q844	Buchnera		Buchnera	Dendrocerus carpenteri	TRUE	FALSE	FALSE	Buchnera	Buchnera aphidicola str. Ua (Uroleucon ambrosiae)	TRUE	FALSE
+q845	Xenococcus PCC-7305		Xenococcus PCC-7305	Xenococcus sp. PCC 7305	TRUE	FALSE	FALSE	Xenococcus PCC-7305	uncultured bacterium	TRUE	FALSE
+q846	Lachnoclostridium		Lachnoclostridium	[Clostridium] scindens	TRUE	FALSE	FALSE	Lachnoclostridium	uncultured bacterium	TRUE	FALSE
+q847	P3OB-42		Aggregicoccus	Aggregicoccus edonensis	FALSE	TRUE	FALSE	NA	NA	FALSE	FALSE
+q848	Halochromatium		Halochromatium	Halochromatium roseum	TRUE	FALSE	FALSE	Halochromatium	uncultured organism	TRUE	FALSE
+q849	Bacillus		Bacillus	NA	TRUE	FALSE	FALSE	Bacillus	Bacillus halotolerans	TRUE	FALSE
+q850	Lachnospiraceae NK4A136 group	coccoides	NA	NA	FALSE	FALSE	FALSE	Lachnospiraceae NK4A136 group	uncultured bacterium	TRUE	FALSE
+q851	Clostridium sensu stricto 1		Clostridium sensu stricto 1	NA	TRUE	FALSE	FALSE	Clostridium sensu stricto 1	Clostridium baratii str. Sullivan	TRUE	FALSE
+q852	metagenome		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q853	Nocardioides		Nocardioides	Nocardioides zeicaulis	TRUE	FALSE	FALSE	Nocardioides	Nocardioides sp. THG-a18	TRUE	FALSE
+q854	uncultured bacterium		uncultured Candidatus Koribacter sp.	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q855	Citrifermentans		Citrifermentans	Geobacter bemidjiensis	TRUE	FALSE	FALSE	Citrifermentans	uncultured bacterium	TRUE	FALSE
+q856	Enterococcus		NA	NA	FALSE	FALSE	FALSE	Enterococcus	Enterococcus faecium	TRUE	FALSE
+q857	Shewanella		Shewanella	NA	TRUE	FALSE	FALSE	Shewanella	Shewanella sp. UDC395	TRUE	FALSE
+q858	Ferruginibacter		Ferruginibacter	NA	TRUE	FALSE	FALSE	Ferruginibacter	NA	TRUE	FALSE
+q859	Shewanella		Shewanella	NA	TRUE	FALSE	FALSE	Shewanella	Shewanella sp. E505-6	TRUE	FALSE
+q860	Rikenellaceae RC9 gut group		NA	NA	FALSE	FALSE	FALSE	Rikenellaceae RC9 gut group	uncultured bacterium	TRUE	FALSE
+q861	Clade Ia		Clade Ia	Candidatus Pelagibacter ubique HTCC1062	TRUE	FALSE	FALSE	Clade Ia	uncultured bacterium	TRUE	FALSE
+q862	Geobacillus		Geobacillus	NA	TRUE	FALSE	FALSE	Geobacillus	[Bacillus] caldolyticus	TRUE	FALSE
+q863	Chryseobacterium		Chryseobacterium	NA	TRUE	FALSE	FALSE	Chryseobacterium	NA	TRUE	FALSE
+q864	Sumerlaea		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q865	uncultured		Rhodoferax	Albidiferax ferrireducens	FALSE	TRUE	FALSE	Rhodoferax	uncultured bacterium	FALSE	FALSE
+q866	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q867	uncultured bacterium		NA	NA	FALSE	FALSE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q868	Geobacter		Citrifermentans	Geobacter bemidjiensis	FALSE	TRUE	FALSE	Citrifermentans	uncultured bacterium	FALSE	FALSE
+q869	Aeromonas	hydrophila	Aeromonas	NA	TRUE	FALSE	FALSE	Aeromonas	uncultured bacterium	TRUE	FALSE
+q870	uncultured bacterium		uncultured Derxia sp.	NA	FALSE	TRUE	FALSE	uncultured bacterium	NA	TRUE	FALSE
+q871	Devosia		Devosia	Devosia geojensis	TRUE	FALSE	FALSE	Devosia	uncultured bacterium	TRUE	FALSE
+q872	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium	leguminosarum	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium	Rhizobium ecuadorense	TRUE	FALSE	FALSE	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium	Rhizobium leguminosarum	TRUE	TRUE
+q873	uncultured		NA	NA	FALSE	FALSE	FALSE	uncultured	uncultured bacterium	TRUE	FALSE
+q874	Anaerostipes		Coprococcus	uncultured prokaryote	FALSE	TRUE	FALSE	Coprococcus	uncultured bacterium	FALSE	FALSE
+q875	Millettia pinnata		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q876	uncultured		NA	NA	FALSE	FALSE	FALSE	NA	NA	FALSE	FALSE
+q877	Staphylococcus	cohnii	Staphylococcus	NA	TRUE	FALSE	FALSE	Staphylococcus	Staphylococcus caprae	TRUE	FALSE

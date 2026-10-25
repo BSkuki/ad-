@@ -1,0 +1,32 @@
+[PRJNA1471705] 清单 35 个 run, 分组: AD=12 CTRL=11 MCI=12
+        细分: AD=12 MCI=12 normal_control=11
+模式: paired-end | 线程 6
+[cache] ft 命中, 跳过该步
+
+过滤保留 reads:
+            reads.in reads.out
+SRR38883034    66586     56114
+SRR38883035    80159     67748
+SRR38883036    95424     82249
+SRR38883037    41231     35033
+SRR38883038    73608     62149
+中位保留率: 85.3%
+质量分: 30 个取值, 最常见占 82.5% -> 有质量信息, USE_QUALS=TRUE
+[cache] errF 命中, 跳过该步
+[cache] errR 命中, 跳过该步
+[cache] seqtab 命中, 跳过该步
+
+ASV 表: 35 样本 x 123988 ASV
+[cache] seqtab_nochim 命中, 跳过该步
+去嵌合体: ASV 123988 -> 8646 | 保留 reads 31.5%
+assignTaxonomy — 参考库: silva_138.1_dada2_train_compressB.fa.gz:14667716:202610241855
+Finished processing reference fasta.注释成功 ASV: 8645/8646
+  属名补科前缀的 ASV: 208 条 (Oscillospiraceae UCG-002, Oscillospiraceae NK4A214 group, Oscillospiraceae UCG-005, Oscillospiraceae UCG-003 ...)
+
+属水平标签数: 235 | 未注释 ASV 占比: 1.4%
+  read_tracking 的 denoised 列来源: **NA —— 双端且无 denoised 缓存, 无法还原**
+  [警告] denoised 有 35/35 个样本为空
+
+完成 -> D:/AD_brain_gut_project/results/asv/PRJNA1471705
+  asv_table.tsv / taxonomy.tsv / genus_relab.tsv / read_tracking.tsv
+EXIT=0

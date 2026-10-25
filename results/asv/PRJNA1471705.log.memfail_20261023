@@ -1,0 +1,143 @@
+[PRJNA1471705] 清单 35 个 run, 分组: AD=12 CTRL=11 MCI=12
+        细分: AD=12 MCI=12 normal_control=11
+模式: paired-end | 线程 2
+[cache] ft 命中, 跳过该步
+
+过滤保留 reads:
+            reads.in reads.out
+SRR38883034    66586     56114
+SRR38883035    80159     67748
+SRR38883036    95424     82249
+SRR38883037    41231     35033
+SRR38883038    73608     62149
+中位保留率: 85.3%
+质量分: 30 个取值, 最常见占 82.5% -> 有质量信息, USE_QUALS=TRUE
+[cache] errF 命中, 跳过该步
+100844866 total bases in 403402 reads from 7 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 .......
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+   selfConsist step 6
+   selfConsist step 7
+   selfConsist step 8
+   selfConsist step 9
+   selfConsist step 10
+Self-consistency loop terminated before convergence.
+Sample 1 - 56114 reads in 18424 unique sequences.
+Sample 2 - 67748 reads in 24818 unique sequences.
+Sample 3 - 82249 reads in 31436 unique sequences.
+Sample 4 - 35033 reads in 18154 unique sequences.
+Sample 5 - 62149 reads in 18108 unique sequences.
+Sample 6 - 35479 reads in 15446 unique sequences.
+Sample 7 - 64630 reads in 25971 unique sequences.
+Sample 8 - 34332 reads in 14901 unique sequences.
+Sample 9 - 40267 reads in 15428 unique sequences.
+Sample 10 - 55539 reads in 23873 unique sequences.
+Sample 11 - 34976 reads in 14916 unique sequences.
+Sample 12 - 58096 reads in 23735 unique sequences.
+Sample 13 - 71069 reads in 28551 unique sequences.
+Sample 14 - 69088 reads in 23533 unique sequences.
+Sample 15 - 81552 reads in 25058 unique sequences.
+Sample 16 - 70725 reads in 27983 unique sequences.
+Sample 17 - 69558 reads in 19336 unique sequences.
+Sample 18 - 59371 reads in 23091 unique sequences.
+Sample 19 - 35912 reads in 18497 unique sequences.
+Sample 20 - 93782 reads in 30394 unique sequences.
+Sample 21 - 34641 reads in 12228 unique sequences.
+Sample 22 - 93040 reads in 30604 unique sequences.
+Sample 23 - 74334 reads in 20822 unique sequences.
+Sample 24 - 77934 reads in 17919 unique sequences.
+Sample 25 - 62828 reads in 24252 unique sequences.
+Sample 26 - 44897 reads in 22395 unique sequences.
+Sample 27 - 41090 reads in 16063 unique sequences.
+Sample 28 - 43051 reads in 14852 unique sequences.
+Sample 29 - 68646 reads in 18630 unique sequences.
+Sample 30 - 40565 reads in 18682 unique sequences.
+Sample 31 - 52427 reads in 20111 unique sequences.
+Sample 32 - 56024 reads in 18365 unique sequences.
+Sample 33 - 33456 reads in 13647 unique sequences.
+Sample 34 - 57037 reads in 15898 unique sequences.
+Sample 35 - 79110 reads in 28315 unique sequences.
+
+   selfConsist step 2Sample 1 - 56114 reads in 30054 unique sequences.
+Sample 2 - 67748 reads in 38286 unique sequences.
+Sample 3 - 82249 reads in 46359 unique sequences.
+Sample 4 - 35033 reads in 24750 unique sequences.
+Sample 5 - 62149 reads in 31607 unique sequences.
+Sample 6 - 35479 reads in 22194 unique sequences.
+Sample 7 - 64630 reads in 38179 unique sequences.
+Sample 8 - 34332 reads in 21057 unique sequences.
+Sample 9 - 40267 reads in 23636 unique sequences.
+Sample 10 - 55539 reads in 33904 unique sequences.
+Sample 11 - 34976 reads in 21971 unique sequences.
+Sample 12 - 58096 reads in 34284 unique sequences.
+Sample 13 - 71069 reads in 40461 unique sequences.
+Sample 14 - 69088 reads in 36316 unique sequences.
+Sample 15 - 81552 reads in 41083 unique sequences.
+Sample 16 - 70725 reads in 41467 unique sequences.
+Sample 17 - 69558 reads in 34385 unique sequences.
+Sample 18 - 59371 reads in 34198 unique sequences.
+Sample 19 - 35912 reads in 25629 unique sequences.
+Sample 20 - 93782 reads in 49774 unique sequences.
+Sample 21 - 34641 reads in 18867 unique sequences.
+Sample 22 - 93040 reads in 47513 unique sequences.
+Sample 23 - 74334 reads in 37112 unique sequences.
+Sample 24 - 77934 reads in 33535 unique sequences.
+Sample 25 - 62828 reads in 36035 unique sequences.
+Sample 26 - 44897 reads in 29354 unique sequences.
+Sample 27 - 41090 reads in 22753 unique sequences.
+Sample 28 - 43051 reads in 22749 unique sequences.
+Sample 29 - 68646 reads in 32979 unique sequences.
+Sample 30 - 40565 reads in 25756 unique sequences.
+Sample 31 - 52427 reads in 30916 unique sequences.
+Sample 32 - 56024 reads in 29272 unique sequences.
+Sample 33 - 33456 reads in 21180 unique sequences.
+Sample 34 - 57037 reads in 27424 unique sequences.
+Sample 35 - 79110 reads in 41976 unique sequences.
+
+   selfConsist step 248807 paired-reads (in 7338 unique pairings) successfully merged out of 54230 (in 11527 pairings) input.
+54758 paired-reads (in 7817 unique pairings) successfully merged out of 64202 (in 14448 pairings) input.
+63905 paired-reads (in 8988 unique pairings) successfully merged out of 77006 (in 18473 pairings) input.
+27173 paired-reads (in 4799 unique pairings) successfully merged out of 33313 (in 9590 pairings) input.
+57021 paired-reads (in 4935 unique pairings) successfully merged out of 60466 (in 7225 pairings) input.
+29492 paired-reads (in 5478 unique pairings) successfully merged out of 34144 (in 8779 pairings) input.
+54736 paired-reads (in 7984 unique pairings) successfully merged out of 62189 (in 13321 pairings) input.
+29453 paired-reads (in 5604 unique pairings) successfully merged out of 32991 (in 8467 pairings) input.
+37533 paired-reads (in 3544 unique pairings) successfully merged out of 39045 (in 4817 pairings) input.
+43889 paired-reads (in 7524 unique pairings) successfully merged out of 52299 (in 13505 pairings) input.
+31126 paired-reads (in 4125 unique pairings) successfully merged out of 33861 (in 6101 pairings) input.
+46248 paired-reads (in 7098 unique pairings) successfully merged out of 54988 (in 13533 pairings) input.
+59915 paired-reads (in 9628 unique pairings) successfully merged out of 68240 (in 15743 pairings) input.
+60648 paired-reads (in 8256 unique pairings) successfully merged out of 67295 (in 12843 pairings) input.
+68542 paired-reads (in 7563 unique pairings) successfully merged out of 77917 (in 14134 pairings) input.
+57595 paired-reads (in 8094 unique pairings) successfully merged out of 67007 (in 14955 pairings) input.
+64553 paired-reads (in 5673 unique pairings) successfully merged out of 67910 (in 7604 pairings) input.
+49684 paired-reads (in 7027 unique pairings) successfully merged out of 57135 (in 11942 pairings) input.
+26798 paired-reads (in 4776 unique pairings) successfully merged out of 34075 (in 10112 pairings) input.
+80681 paired-reads (in 11410 unique pairings) successfully merged out of 90986 (in 18196 pairings) input.
+32097 paired-reads (in 3337 unique pairings) successfully merged out of 34016 (in 4736 pairings) input.
+79941 paired-reads (in 11022 unique pairings) successfully merged out of 90148 (in 18032 pairings) input.
+64539 paired-reads (in 9318 unique pairings) successfully merged out of 72303 (in 14689 pairings) input.
+71948 paired-reads (in 5509 unique pairings) successfully merged out of 76420 (in 8344 pairings) input.
+50511 paired-reads (in 7075 unique pairings) successfully merged out of 59177 (in 13562 pairings) input.
+34213 paired-reads (in 5337 unique pairings) successfully merged out of 42124 (in 11628 pairings) input.
+37447 paired-reads (in 5544 unique pairings) successfully merged out of 39833 (in 7568 pairings) input.
+38903 paired-reads (in 4150 unique pairings) successfully merged out of 41694 (in 6213 pairings) input.
+61456 paired-reads (in 6695 unique pairings) successfully merged out of 67028 (in 10441 pairings) input.
+32669 paired-reads (in 5616 unique pairings) successfully merged out of 38900 (in 10181 pairings) input.
+41437 paired-reads (in 5557 unique pairings) successfully merged out of 48590 (in 10918 pairings) input.
+47561 paired-reads (in 8990 unique pairings) successfully merged out of 53793 (in 13360 pairings) input.
+29293 paired-reads (in 4519 unique pairings) successfully merged out of 32473 (in 6965 pairings) input.
+50228 paired-reads (in 7746 unique pairings) successfully merged out of 55181 (in 11511 pairings) input.
+64251 paired-reads (in 11462 unique pairings) successfully merged out of 75352 (in 19240 pairings) input.
+
+ASV 表: 35 样本 x 123988 ASV
+Identified 115342 bimeras out of 123988 input sequences.
+去嵌合体: ASV 123988 -> 8646 | 保留 reads 31.5%
+assignTaxonomy (SILVA 138.1) — 大库, 可能需要较长时间...
+Error: Memory allocation failed.
+Execution halted
+EXIT=1

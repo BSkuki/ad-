@@ -1,0 +1,40 @@
+D:\AD_brain_gut_project\scripts\python\15_gmlp_species_prepare.py:335: FutureWarning: DataFrame.groupby with axis=1 is deprecated. Do `frame.T.groupby(...)` without axis instead.
+  sp_mat = mat.T.groupby(np.asarray(species_labels), axis=1).sum().T   # �� x ����
+D:\AD_brain_gut_project\scripts\python\15_gmlp_species_prepare.py:354: FutureWarning: DataFrame.groupby with axis=1 is deprecated. Do `frame.T.groupby(...)` without axis instead.
+  agg = mat.T.groupby(np.asarray(genus_labels), axis=1).sum().T
+输入: D:\AD_brain_gut_project\data\gmlp\paper_lefse\level7_20-44_100-117vs66-85-subclass.txt
+原始 shape (特征 x 样本): (1640, 997)
+剔除 LEfSe 标签行: ['class', 'subclass']
+特征数: 1638 | 样本数: 997
+样本能在元数据中匹配上: 997 / 997
+年龄组分布:
+Group
+66-85      386
+20-44      314
+100-117    297
+属名清单来源: level-6.txt (746 个)
+
+GMLP 属名清单: 746 个 (合并数字后缀后 737 个)
+
+特征类型分布 (species_type):
+species_type
+genus_only      1133
+binomial         395
+unclassified      73
+group             37
+-> 真双名 395 | group 名 37 | 仅到属 1133 | 未定 73
+归一化后唯一属: 604 | 唯一种名: 929
+
+[check] 占位短语已全部剥净, 无残留假种名
+[check] 属名不在 GMLP 清单内的特征: 125/1638 (多为科级名/RDP 分支名, 见 name_map 的 genus_in_vocab 列; 另有 73 条完全未定)
+        最常见的前 10 个: Ruminococcaceae(34), Lachnospiraceae(14), Clostridium(13), Erysipelotrichaceae(6), Prevotellaceae(4), W5053(4), Rikenellaceae(2), Chroococcidiopsis(2), F0332(2), Coriobacteriaceae(2)
+
+每样本原始总和: 中位 0.4601 | 最小 0.0227 | 最大 0.8549
+种水平相对丰度表: 997 样本 x 928 种
+-> D:\AD_brain_gut_project\data\gmlp\gmlp_species_relab.tsv (997 样本 x 928 种)
+-> D:\AD_brain_gut_project\data\gmlp\gmlp_species_relab_genusagg.tsv (属水平聚合, 与 level-6.txt 对照用; 同样是 样本 x 属)
+
+校验: 种水平聚合 vs 官方属表 (harmonized) 重叠 552 属 x 997 样本, Pearson r = 0.6452
+  逐属相关: 中位 0.967 | >0.8 的属 426/552 (77%)
+  [warn] 相关性偏低 — 检查 level7 与 level6 是否同一批样本/同一归一化
+  [note] 逐属相关很高 -> 整体 r 低是少数极端属造成的, 数据本身可用

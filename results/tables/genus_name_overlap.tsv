@@ -1,0 +1,757 @@
+cohort	genus	canon	in_gmlp	gmlp_name
+PRJEB86129	Blautia	blautia	True	Blautia
+PRJEB86129	Ruminococcus	ruminococcus	True	Ruminococcus
+PRJEB86129	Faecalibacterium	faecalibacterium	True	Faecalibacterium
+PRJEB86129	Bifidobacterium	bifidobacterium	True	Bifidobacterium
+PRJEB86129	Bacteroides	bacteroides	True	Bacteroides
+PRJEB86129	Anaerostipes	anaerostipes	True	Anaerostipes
+PRJEB86129	Fusicatenibacter	fusicatenibacter	True	Fusicatenibacter
+PRJEB86129	Streptococcus	streptococcus	True	Streptococcus
+PRJEB86129	Dorea	dorea	True	Dorea
+PRJEB86129	[Ruminococcus] gnavus group	ruminococcus gnavus	True	[Ruminococcus] gnavus group
+PRJEB86129	Subdoligranulum	subdoligranulum	True	Subdoligranulum
+PRJEB86129	Akkermansia	akkermansia	True	Akkermansia
+PRJEB86129	Methanobrevibacter	methanobrevibacter	True	Methanobrevibacter
+PRJEB86129	[Ruminococcus] torques group	ruminococcus torques	True	[Ruminococcus] torques group
+PRJEB86129	Romboutsia	romboutsia	True	Romboutsia
+PRJEB86129	[Eubacterium] hallii group	eubacterium hallii	True	[Eubacterium] hallii group
+PRJEB86129	Escherichia-Shigella	escherichia-shigella	True	Escherichia-Shigella
+PRJEB86129	Catenibacterium	catenibacterium	True	Catenibacterium
+PRJEB86129	Collinsella	collinsella	True	Collinsella
+PRJEB86129	Alistipes	alistipes	True	Alistipes
+PRJEB86129	Megasphaera	megasphaera	True	Megasphaera
+PRJEB86129	Holdemanella	holdemanella	True	Holdemanella
+PRJEB86129	Erysipelotrichaceae UCG-003	erysipelotrichaceae ucg-003	True	Erysipelotrichaceae UCG-003
+PRJEB86129	DTU089	dtu089	False	
+PRJEB86129	[Ruminococcus] gauvreauii group	ruminococcus gauvreauii	True	[Ruminococcus] gauvreauii group
+PRJEB86129	Roseburia	roseburia	True	Roseburia
+PRJEB86129	Coprococcus	coprococcus	True	Coprococcus
+PRJEB86129	Erysipelatoclostridium	erysipelatoclostridium	True	Erysipelatoclostridium
+PRJEB86129	Parabacteroides	parabacteroides	True	Parabacteroides
+PRJEB86129	Weissella	weissella	True	Weissella
+PRJEB86129	unidentified	unidentified	False	
+PRJEB86129	Lachnoclostridium	lachnoclostridium	True	Lachnoclostridium
+PRJEB86129	Incertae Sedis	incertae sedis	True	Incertae Sedis
+PRJEB86129	Acidaminococcus	acidaminococcus	True	Acidaminococcus
+PRJEB86129	Clostridium sensu stricto 1	clostridium sensu stricto 1	True	Clostridium sensu stricto 1
+PRJEB86129	Faecalitalea	faecalitalea	True	Faecalitalea
+PRJEB86129	Dialister	dialister	True	Dialister
+PRJEB86129	Phascolarctobacterium	phascolarctobacterium	True	Phascolarctobacterium
+PRJEB86129	Intestinibacter	intestinibacter	True	Intestinibacter
+PRJEB86129	Lactobacillus	lactobacillus	True	Lactobacillus
+PRJEB86129	Agathobacter	agathobacter	True	Agathobacter
+PRJEB86129	Monoglobus	monoglobus	False	
+PRJEB86129	gut metagenome	gut metagenome	False	
+PRJEB86129	CAG-352	cag-352	True	CAG-352
+PRJEB86129	Tyzzerella	tyzzerella	True	Tyzzerella
+PRJEB86129	Enterococcus	enterococcus	True	Enterococcus
+PRJEB86129	UBA1819	uba1819	False	
+PRJEB86129	Negativibacillus	negativibacillus	True	Negativibacillus
+PRJEB86129	Frisingicoccus	frisingicoccus	False	
+PRJEB86129	Christensenellaceae R-7 group	christensenellaceae r-7	True	Christensenellaceae R-7 group
+PRJEB86129	Bilophila	bilophila	True	Bilophila
+PRJEB86129	[Clostridium] innocuum group	clostridium innocuum	True	[Clostridium] innocuum group
+PRJEB86129	Butyricicoccus	butyricicoccus	True	Butyricicoccus
+PRJEB86129	CAG-56	cag-56	True	CAG-56
+PRJEB86129	Gemella	gemella	True	Gemella
+PRJEB86129	Intestinimonas	intestinimonas	True	Intestinimonas
+PRJEB86129	Sellimonas	sellimonas	True	Sellimonas
+PRJEB86129	Rothia	rothia	True	Rothia
+PRJEB86129	uncultured	uncultured	False	
+PRJEB86129	Prevotella_9	prevotella 9	False	
+PRJEB86129	[Eubacterium] siraeum group	eubacterium siraeum	False	
+PRJEB86129	Oscillospiraceae UCG-002	oscillospiraceae ucg-002	False	
+PRJEB86129	Flavonifractor	flavonifractor	True	Flavonifractor
+PRJEB86129	Peptoclostridium	peptoclostridium	True	Peptoclostridium
+PRJEB86129	Lachnospiraceae ND3007 group	lachnospiraceae nd3007	True	Lachnospiraceae ND3007 group
+PRJEB86129	Lachnospiraceae NC2004 group	lachnospiraceae nc2004	True	Lachnospiraceae NC2004 group
+PRJEB86129	Turicibacter	turicibacter	True	Turicibacter
+PRJEB86129	Lactococcus	lactococcus	True	Lactococcus
+PRJEB86129	Oscillibacter	oscillibacter	True	Oscillibacter
+PRJEB86129	Parasutterella	parasutterella	True	Parasutterella
+PRJEB86129	Lachnospiraceae NK4A136 group	lachnospiraceae nk4a136	True	Lachnospiraceae NK4A136 group
+PRJEB86129	Lacticaseibacillus	lacticaseibacillus	False	
+PRJEB86129	Terrisporobacter	terrisporobacter	True	Terrisporobacter
+PRJEB86129	Paraprevotella	paraprevotella	True	Paraprevotella
+PRJEB86129	Ligilactobacillus	ligilactobacillus	False	
+PRJEB86129	[Eubacterium] eligens group	eubacterium eligens	True	[Eubacterium] eligens group
+PRJEB86129	Candidatus Stoquefichus	candidatus stoquefichus	True	Candidatus Stoquefichus
+PRJEB86129	Family XIII AD3011 group	family xiii ad3011	True	Family XIII AD3011 group
+PRJEB86129	Hungatella	hungatella	True	Hungatella
+PRJEB86129	Haemophilus	haemophilus	True	Haemophilus
+PRJEB86129	Catenisphaera	catenisphaera	True	Catenisphaera
+PRJEB86129	Mogibacterium	mogibacterium	True	Mogibacterium
+PRJEB86129	Barnesiella	barnesiella	True	Barnesiella
+PRJEB86129	[Eubacterium] ruminantium group	eubacterium ruminantium	True	[Eubacterium] ruminantium group
+PRJEB86129	Colidextribacter	colidextribacter	False	
+PRJEB86129	Oscillospiraceae UCG-005	oscillospiraceae ucg-005	False	
+PRJEB86129	[Eubacterium] ventriosum group	eubacterium ventriosum	True	[Eubacterium] ventriosum group
+PRJEB86129	Lachnospiraceae FCS020 group	lachnospiraceae fcs020	True	Lachnospiraceae FCS020 group
+PRJEB86129	Eggerthella	eggerthella	True	Eggerthella
+PRJEB86129	Megamonas	megamonas	True	Megamonas
+PRJEB86129	Latilactobacillus	latilactobacillus	False	
+PRJEB86129	Peptococcus	peptococcus	True	Peptococcus
+PRJEB86129	Oscillospiraceae NK4A214 group	oscillospiraceae nk4a214	False	
+PRJEB86129	Eubacterium	eubacterium	True	Eubacterium
+PRJEB86129	Odoribacter	odoribacter	True	Odoribacter
+PRJEB86129	Lachnospira	lachnospira	True	Lachnospira
+PRJEB86129	[Eubacterium] xylanophilum group	eubacterium xylanophilum	True	[Eubacterium] xylanophilum group
+PRJEB86129	Eisenbergiella	eisenbergiella	True	Eisenbergiella
+PRJEB86129	Actinomyces	actinomyces	True	Actinomyces
+PRJEB86129	Granulicatella	granulicatella	True	Granulicatella
+PRJEB86129	Cloacibacillus	cloacibacillus	True	Cloacibacillus
+PRJEB86129	Alloprevotella	alloprevotella	True	Alloprevotella
+PRJEB86129	Coprobacillus	coprobacillus	True	Coprobacillus
+PRJEB86129	Limosilactobacillus	limosilactobacillus	False	
+PRJEB86129	Methanosphaera	methanosphaera	True	Methanosphaera
+PRJEB86129	Sutterella	sutterella	True	Sutterella
+PRJEB86129	Fusobacterium	fusobacterium	True	Fusobacterium
+PRJEB86129	Adlercreutzia	adlercreutzia	True	Adlercreutzia
+PRJEB86129	[Eubacterium] brachy group	eubacterium brachy	True	[Eubacterium] brachy group
+PRJEB86129	Marvinbryantia	marvinbryantia	True	Marvinbryantia
+PRJEB86129	Veillonella	veillonella	True	Veillonella
+PRJEB86129	Epulopiscium	epulopiscium	True	Epulopiscium
+PRJEB86129	Lachnospiraceae UCG-009	lachnospiraceae ucg-009	False	
+PRJEB86129	[Eubacterium] fissicatena group	eubacterium fissicatena	True	[Eubacterium] fissicatena group
+PRJEB86129	[Eubacterium] nodatum group	eubacterium nodatum	True	[Eubacterium] nodatum group
+PRJEB86129	Senegalimassilia	senegalimassilia	True	Senegalimassilia
+PRJEB86129	Family XIII UCG-001	family xiii ucg-001	True	Family XIII UCG-001
+PRJEB86129	Holdemania	holdemania	True	Holdemania
+PRJEB86129	Prevotella_7	prevotella 7	False	
+PRJEB86129	Pygmaiobacter	pygmaiobacter	True	Pygmaiobacter
+PRJEB86129	Faecalibaculum	faecalibaculum	False	
+PRJEB86129	Dielma	dielma	True	Dielma
+PRJEB86129	Lactonifactor	lactonifactor	True	Lactonifactor
+PRJEB86129	Desulfovibrio	desulfovibrio	True	Desulfovibrio
+PRJEB86129	Pseudomonas	pseudomonas	True	Pseudomonas
+PRJEB86129	Lachnospiraceae UCG-010	lachnospiraceae ucg-010	True	Lachnospiraceae UCG-010
+PRJEB86129	Citrobacter	citrobacter	True	Citrobacter
+PRJEB86129	Solobacterium	solobacterium	True	Solobacterium
+PRJEB86129	Oribacterium	oribacterium	True	Oribacterium
+PRJEB86129	Butyricimonas	butyricimonas	True	Butyricimonas
+PRJEB86129	Oscillospiraceae UCG-003	oscillospiraceae ucg-003	False	
+PRJEB86129	uncultured Muribaculaceae bacterium	uncultured muribaculaceae bacterium	False	
+PRJEB86129	Olsenella	olsenella	True	Olsenella
+PRJEB86129	Anaerotruncus	anaerotruncus	True	Anaerotruncus
+PRJEB86129	Corynebacterium	corynebacterium	True	Corynebacterium
+PRJEB86129	Catenibacillus	catenibacillus	False	
+PRJEB86129	Klebsiella	klebsiella	True	Klebsiella
+PRJEB86129	Leuconostoc	leuconostoc	True	Leuconostoc
+PRJEB86129	Stomatobaculum	stomatobaculum	True	Stomatobaculum
+PRJEB86129	Gordonibacter	gordonibacter	True	Gordonibacter
+PRJEB86129	GCA-900066575	gca-900066575	True	GCA-900066575
+PRJEB86129	Lachnospiraceae UCG-002	lachnospiraceae ucg-002	True	Lachnospiraceae UCG-002
+PRJEB86129	Lachnospiraceae UCG-008	lachnospiraceae ucg-008	True	Lachnospiraceae UCG-008
+PRJEB86129	Clostridiales bacterium 42_27	clostridiales bacterium 42 27	False	
+PRJEB86129	Selenomonadales bacterium Marseille-P2399	selenomonadales bacterium marseille-p2399	False	
+PRJEB86129	Slackia	slackia	True	Slackia
+PRJEB86129	UC5-1-2E3	uc5-1-2e3	False	
+PRJEB86129	Sporobacter	sporobacter	False	
+PRJEB86129	GCA-900066755	gca-900066755	True	GCA-900066755
+PRJEB86129	uncultured Clostridiales bacterium	uncultured clostridiales bacterium	False	
+PRJEB86129	Lachnospiraceae UCG-004	lachnospiraceae ucg-004	True	Lachnospiraceae UCG-004
+PRJEB86129	Sarcina	sarcina	True	Sarcina
+PRJEB86129	Allobaculum	allobaculum	True	Allobaculum
+PRJEB86129	Anaerofustis	anaerofustis	True	Anaerofustis
+PRJEB86129	Peptostreptococcus	peptostreptococcus	True	Peptostreptococcus
+PRJEB86129	uncultured eubacterium WCHB1-54	uncultured eubacterium wchb1-54	False	
+PRJEB86129	Ruminococcus sp. Marseille-P2976	ruminococcus sp. marseille-p2976	False	
+PRJEB86129	Parvimonas	parvimonas	True	Parvimonas
+PRJEB86129	Allisonella	allisonella	True	Allisonella
+PRJEB86129	uncultured Coriobacteriaceae bacterium	uncultured coriobacteriaceae bacterium	False	
+PRJEB86129	Eubacteriaceae bacterium CHKCI005	eubacteriaceae bacterium chkci005	False	
+PRJEB86129	Prevotellaceae NK3B31 group	prevotellaceae nk3b31	True	Prevotellaceae NK3B31 group
+PRJEB86129	Kluyvera	kluyvera	True	Kluyvera
+PRJEB86129	Raoultella	raoultella	True	Raoultella
+PRJEB86129	Paeniclostridium	paeniclostridium	True	Paeniclostridium
+PRJEB86129	Howardella	howardella	True	Howardella
+PRJEB86129	Prevotellaceae UCG-001	prevotellaceae ucg-001	True	Prevotellaceae UCG-001
+PRJEB86129	Raoultibacter	raoultibacter	True	Raoultibacter
+PRJEB86129	Butyricicoccaceae UCG-008	butyricicoccaceae ucg-008	False	
+PRJEB86129	Lachnospiraceae NK3A20 group	lachnospiraceae nk3a20	True	Lachnospiraceae NK3A20 group
+PRJEB86129	Angelakisella	angelakisella	True	Angelakisella
+PRJEB86129	Clostridioides	clostridioides	True	Clostridioides
+PRJEB86129	Catabacter	catabacter	True	Catabacter
+PRJEB86129	Christensenella	christensenella	False	
+PRJEB86129	Anaerococcus	anaerococcus	True	Anaerococcus
+PRJEB86129	Ruminiclostridium	ruminiclostridium	True	Ruminiclostridium
+PRJEB86129	uncultured bacterium	uncultured bacterium	False	
+PRJEB86129	Lachnoanaerobaculum	lachnoanaerobaculum	True	Lachnoanaerobaculum
+PRJEB86129	Merdibacter	merdibacter	True	Merdibacter
+PRJEB86129	Dubosiella	dubosiella	True	Dubosiella
+PRJEB86129	Atopobium	atopobium	True	Atopobium
+PRJEB86129	Lachnospiraceae XPB1014 group	lachnospiraceae xpb1014	False	
+PRJEB86129	Azospirillum sp. 47_25	azospirillum sp. 47 25	False	
+PRJEB86129	Leptotrichia	leptotrichia	True	Leptotrichia
+PRJEB86129	Alloscardovia	alloscardovia	True	Alloscardovia
+PRJEB86129	SP3-e08	sp3-e08	False	
+PRJEB86129	Pyramidobacter	pyramidobacter	True	Pyramidobacter
+PRJEB86129	Porphyromonas	porphyromonas	True	Porphyromonas
+PRJEB86129	Clostridium sensu stricto 13	clostridium sensu stricto 13	True	Clostridium sensu stricto 13
+PRJEB86129	Oxalobacter	oxalobacter	True	Oxalobacter
+PRJEB86129	Fournierella	fournierella	True	Fournierella
+PRJEB86129	CHKCI002	chkci002	False	
+PRJEB86129	Faecalicoccus	faecalicoccus	True	Faecalicoccus
+PRJEB86129	Christensenella sp. AF73-05CM02	christensenella sp. af73-05cm02	False	
+PRJEB86129	Oscillospiraceae UCG-007	oscillospiraceae ucg-007	False	
+PRJEB86129	Varibaculum	varibaculum	True	Varibaculum
+PRJEB86129	Clostridium sensu stricto 6	clostridium sensu stricto 6	True	Clostridium sensu stricto 6
+PRJEB86129	Pseudoflavonifractor	pseudoflavonifractor	True	Pseudoflavonifractor
+PRJEB86129	Finegoldia	finegoldia	True	Finegoldia
+PRJEB86129	S5-A14a	s5-a14a	False	
+PRJEB86129	Lactiplantibacillus	lactiplantibacillus	False	
+PRJEB86129	uncultured Clostridium sp.	uncultured clostridium sp.	False	
+PRJEB86129	Enterorhabdus	enterorhabdus	True	Enterorhabdus
+PRJEB86129	Coprobacter	coprobacter	True	Coprobacter
+PRJEB86129	Capnocytophaga	capnocytophaga	True	Capnocytophaga
+PRJEB86129	Oscillospira	oscillospira	True	Oscillospira
+PRJEB86129	Campylobacter	campylobacter	True	Campylobacter
+PRJEB86129	Neisseria	neisseria	True	Neisseria
+PRJEB86129	Gardnerella	gardnerella	True	Gardnerella
+PRJEB86129	Paludicola	paludicola	False	
+PRJEB86129	Staphylococcus	staphylococcus	True	Staphylococcus
+PRJEB86129	Butyricicoccaceae UCG-009	butyricicoccaceae ucg-009	False	
+PRJEB86129	Conchiformibius	conchiformibius	False	
+PRJEB86129	Prevotella	prevotella	True	Prevotella
+PRJEB86129	Kingella	kingella	True	Kingella
+PRJEB86129	Murimonas	murimonas	True	Murimonas
+PRJEB86129	Rodentibacter	rodentibacter	False	
+PRJEB86129	Bacillus	bacillus	True	Bacillus
+PRJEB86129	Mailhella	mailhella	True	Mailhella
+PRJEB86129	Phocea	phocea	True	Phocea
+PRJEB86129	Anaerofilum	anaerofilum	True	Anaerofilum
+PRJEB86129	Anaeroglobus	anaeroglobus	True	Anaeroglobus
+PRJEB86129	Filifactor	filifactor	True	Filifactor
+PRJEB86129	Herbinix	herbinix	True	Herbinix
+PRJEB86129	F0332	f0332	False	
+PRJEB86129	Asaccharobacter	asaccharobacter	True	Asaccharobacter
+PRJEB86129	CHKCI001	chkci001	False	
+PRJEB86129	Christensenella sp. Marseille-P2437	christensenella sp. marseille-p2437	False	
+PRJEB86129	Lachnospiraceae NK4B4 group	lachnospiraceae nk4b4	True	Lachnospiraceae NK4B4 group
+PRJEB86129	Lachnospiraceae FE2018 group	lachnospiraceae fe2018	True	Lachnospiraceae FE2018 group
+PRJEB86129	F0058	f0058	False	
+PRJEB86129	Peptoanaerobacter	peptoanaerobacter	False	
+PRJEB86129	Anaerosporobacter	anaerosporobacter	True	Anaerosporobacter
+PRJEB86129	uncultured rumen bacterium 4C0d-9	uncultured rumen bacterium 4c0d-9	False	
+PRJEB86129	Scardovia	scardovia	True	Scardovia
+PRJEB86129	Shuttleworthia	shuttleworthia	True	Shuttleworthia
+PRJEB86129	uncultured Clostridia bacterium	uncultured clostridia bacterium	False	
+PRJEB86129	Victivallis	victivallis	True	Victivallis
+PRJEB86129	Bergeyella	bergeyella	True	Bergeyella
+PRJEB86129	Prevotellaceae Ga6A1 group	prevotellaceae ga6a1	True	Prevotellaceae Ga6A1 group
+PRJEB86129	Succiniclasticum	succiniclasticum	True	Succiniclasticum
+PRJEB86129	Peptoniphilus	peptoniphilus	True	Peptoniphilus
+PRJEB86129	Mitsuokella	mitsuokella	True	Mitsuokella
+PRJEB86129	[Eubacterium] yurii group	eubacterium yurii	False	
+PRJEB86129	Aggregatibacter	aggregatibacter	True	Aggregatibacter
+PRJEB86129	Erysipelotrichaceae UCG-006	erysipelotrichaceae ucg-006	True	Erysipelotrichaceae UCG-006
+PRJEB86129	Sanguibacteroides	sanguibacteroides	True	Sanguibacteroides
+PRJEB86129	Selenomonas	selenomonas	True	Selenomonas
+PRJEB86129	Cardiobacterium	cardiobacterium	True	Cardiobacterium
+PRJEB86129	Acetanaerobacterium	acetanaerobacterium	True	Acetanaerobacterium
+PRJEB86129	uncultured Ruminococcaceae bacterium	uncultured ruminococcaceae bacterium	False	
+PRJEB86129	Phocaeicola	phocaeicola	True	Phocaeicola
+PRJEB86129	Ezakiella	ezakiella	True	Ezakiella
+PRJEB86129	Fenollaria	fenollaria	False	
+PRJEB86129	Lentilactobacillus	lentilactobacillus	False	
+PRJEB86129	Levilactobacillus	levilactobacillus	False	
+PRJEB86129	Coriobacteriaceae UCG-002	coriobacteriaceae ucg-002	True	Coriobacteriaceae UCG-002
+PRJEB86129	Harryflintia	harryflintia	True	Harryflintia
+PRJEB86129	Tannerella	tannerella	True	Tannerella
+PRJEB86129	Caproiciproducens	caproiciproducens	True	Caproiciproducens
+PRJEB86129	Faecalitalea sp. Marseille-P3755	faecalitalea sp. marseille-p3755	False	
+PRJEB86129	[Eubacterium] saphenum group	eubacterium saphenum	True	[Eubacterium] saphenum group
+PRJEB86129	Candidatus Soleaferrea	candidatus soleaferrea	True	Candidatus Soleaferrea
+PRJEB86129	Mycoplasma	mycoplasma	True	Mycoplasma
+PRJEB86129	Elusimicrobium	elusimicrobium	True	Elusimicrobium
+PRJEB86129	Methanomassiliicoccus	methanomassiliicoccus	False	
+PRJEB86129	Sneathia	sneathia	True	Sneathia
+PRJEB86129	uncultured rumen bacterium	uncultured rumen bacterium	False	
+PRJEB86129	Anaerostignum	anaerostignum	False	
+PRJEB86129	Treponema	treponema	False	
+PRJEB86129	Arcobacter	arcobacter	True	Arcobacter
+PRJEB86129	Denitrobacterium	denitrobacterium	True	Denitrobacterium
+PRJEB86129	Fretibacterium	fretibacterium	True	Fretibacterium
+PRJEB86129	Aeromonas	aeromonas	True	Aeromonas
+PRJEB86129	Herbaspirillum	herbaspirillum	True	Herbaspirillum
+PRJEB86129	Murdochiella	murdochiella	True	Murdochiella
+PRJEB86129	Cuneatibacter	cuneatibacter	True	Cuneatibacter
+PRJEB86129	Hydrogenoanaerobacterium saccharovorans	hydrogenoanaerobacterium saccharovorans	False	
+PRJEB86129	Kurthia	kurthia	True	Kurthia
+PRJEB86129	V9D2013 group	v9d2013	False	
+PRJEB86129	Lautropia	lautropia	True	Lautropia
+PRJEB86129	Synergistes	synergistes	True	Synergistes
+PRJEB86129	Mobiluncus	mobiluncus	True	Mobiluncus
+PRJEB86129	Sedimentibacter	sedimentibacter	True	Sedimentibacter
+PRJEB86129	Pediococcus	pediococcus	True	Pediococcus
+PRJEB86129	uncultured eubacterium WCHB1-49	uncultured eubacterium wchb1-49	False	
+PRJEB86129	Pseudoramibacter	pseudoramibacter	True	Pseudoramibacter
+PRJEB86129	Robinsoniella	robinsoniella	True	Robinsoniella
+PRJEB86129	Cellulosilyticum	cellulosilyticum	True	Cellulosilyticum
+PRJEB86129	[Eubacterium] oxidoreducens group	eubacterium oxidoreducens	True	[Eubacterium] oxidoreducens group
+PRJEB86129	mouse gut metagenome	mouse gut metagenome	True	mouse gut metagenome
+PRJEB86129	Dehalobacterium	dehalobacterium	False	
+PRJEB86129	Nosocomiicoccus	nosocomiicoccus	True	Nosocomiicoccus
+PRJEB86129	Moryella	moryella	True	Moryella
+PRJEB86129	Hyphomicrobium	hyphomicrobium	True	Hyphomicrobium
+PRJEB86129	Rikenella	rikenella	True	Rikenella
+PRJEB86129	Abiotrophia	abiotrophia	True	Abiotrophia
+PRJEB86129	Silene noctiflora (night-flowering catchfly)	silene noctiflora (night-flowering catchfly)	False	
+PRJEB86129	Acinetobacter	acinetobacter	True	Acinetobacter
+PRJEB86129	Desulfurispora	desulfurispora	False	
+PRJEB86129	Negativicoccus	negativicoccus	True	Negativicoccus
+PRJEB86129	Actinotignum	actinotignum	False	
+PRJEB86129	Succinatimonas	succinatimonas	True	Succinatimonas
+PRJEB86129	MD3-55	md3-55	False	
+PRJEB86129	Amnipila	amnipila	False	
+PRJEB86129	Proteus	proteus	True	Proteus
+PRJEB86129	Pseudoxanthomonas	pseudoxanthomonas	True	Pseudoxanthomonas
+PRJEB86129	Chitinophaga	chitinophaga	False	
+PRJEB86129	A2	a2	False	
+PRJEB86129	bacterium enrichment culture clone BBMC-9	bacterium enrichment culture clone bbmc-9	False	
+PRJEB86129	Ochrobactrum	ochrobactrum	True	Ochrobactrum
+PRJEB86129	Bulleidia	bulleidia	True	Bulleidia
+PRJEB86129	Butyrivibrio	butyrivibrio	True	Butyrivibrio
+PRJEB86129	Fluviicola	fluviicola	True	Fluviicola
+PRJNA1090543	Escherichia-Shigella	escherichia-shigella	True	Escherichia-Shigella
+PRJNA1090543	Subdoligranulum	subdoligranulum	True	Subdoligranulum
+PRJNA1090543	Faecalibacterium	faecalibacterium	True	Faecalibacterium
+PRJNA1090543	Bifidobacterium	bifidobacterium	True	Bifidobacterium
+PRJNA1090543	Agathobacter	agathobacter	True	Agathobacter
+PRJNA1090543	CAG-56	cag-56	True	CAG-56
+PRJNA1090543	Collinsella	collinsella	True	Collinsella
+PRJNA1090543	Akkermansia	akkermansia	True	Akkermansia
+PRJNA1090543	Blautia	blautia	True	Blautia
+PRJNA1090543	Lachnospiraceae NK4A136 group	lachnospiraceae nk4a136	True	Lachnospiraceae NK4A136 group
+PRJNA1090543	Ruminococcus	ruminococcus	True	Ruminococcus
+PRJNA1090543	Enterobacter	enterobacter	True	Enterobacter
+PRJNA1090543	gut metagenome	gut metagenome	False	
+PRJNA1090543	Roseburia	roseburia	True	Roseburia
+PRJNA1090543	Dorea	dorea	True	Dorea
+PRJNA1090543	Klebsiella	klebsiella	True	Klebsiella
+PRJNA1090543	Bacteroides	bacteroides	True	Bacteroides
+PRJNA1090543	Lachnospiraceae NC2004 group	lachnospiraceae nc2004	True	Lachnospiraceae NC2004 group
+PRJNA1090543	[Ruminococcus] torques group	ruminococcus torques	True	[Ruminococcus] torques group
+PRJNA1090543	Coprococcus	coprococcus	True	Coprococcus
+PRJNA1090543	Intestinibacter	intestinibacter	True	Intestinibacter
+PRJNA1090543	Streptococcus	streptococcus	True	Streptococcus
+PRJNA1090543	[Eubacterium] ruminantium group	eubacterium ruminantium	True	[Eubacterium] ruminantium group
+PRJNA1090543	Monoglobus	monoglobus	False	
+PRJNA1090543	Clostridium sensu stricto 1	clostridium sensu stricto 1	True	Clostridium sensu stricto 1
+PRJNA1090543	Christensenellaceae R-7 group	christensenellaceae r-7	True	Christensenellaceae R-7 group
+PRJNA1090543	Lachnoclostridium	lachnoclostridium	True	Lachnoclostridium
+PRJNA1090543	Fusicatenibacter	fusicatenibacter	True	Fusicatenibacter
+PRJNA1090543	[Ruminococcus] gnavus group	ruminococcus gnavus	True	[Ruminococcus] gnavus group
+PRJNA1090543	Parabacteroides	parabacteroides	True	Parabacteroides
+PRJNA1090543	Oscillospiraceae UCG-005	oscillospiraceae ucg-005	False	
+PRJNA1090543	Acidaminococcus	acidaminococcus	True	Acidaminococcus
+PRJNA1090543	Erysipelotrichaceae UCG-003	erysipelotrichaceae ucg-003	True	Erysipelotrichaceae UCG-003
+PRJNA1090543	UBA1819	uba1819	False	
+PRJNA1090543	Butyricicoccus	butyricicoccus	True	Butyricicoccus
+PRJNA1090543	Ligilactobacillus	ligilactobacillus	False	
+PRJNA1090543	Intestinimonas	intestinimonas	True	Intestinimonas
+PRJNA1090543	Hungatella	hungatella	True	Hungatella
+PRJNA1090543	Oscillospiraceae UCG-002	oscillospiraceae ucg-002	False	
+PRJNA1090543	Tyzzerella	tyzzerella	True	Tyzzerella
+PRJNA1090543	Flavonifractor	flavonifractor	True	Flavonifractor
+PRJNA1090543	Methanobrevibacter	methanobrevibacter	True	Methanobrevibacter
+PRJNA1090543	Lactobacillus	lactobacillus	True	Lactobacillus
+PRJNA1090543	uncultured	uncultured	False	
+PRJNA1090543	Incertae Sedis	incertae sedis	True	Incertae Sedis
+PRJNA1090543	Romboutsia	romboutsia	True	Romboutsia
+PRJNA1090543	Limosilactobacillus	limosilactobacillus	False	
+PRJNA1090543	Enorma	enorma	True	Enorma
+PRJNA1090543	Veillonella	veillonella	True	Veillonella
+PRJNA1090543	Anaerostipes	anaerostipes	True	Anaerostipes
+PRJNA1090543	Phascolarctobacterium	phascolarctobacterium	True	Phascolarctobacterium
+PRJNA1090543	Megasphaera	megasphaera	True	Megasphaera
+PRJNA1090543	Cetobacterium	cetobacterium	True	Cetobacterium
+PRJNA1090543	[Eubacterium] eligens group	eubacterium eligens	True	[Eubacterium] eligens group
+PRJNA1090543	Erysipelatoclostridium	erysipelatoclostridium	True	Erysipelatoclostridium
+PRJNA1090543	Oscillibacter	oscillibacter	True	Oscillibacter
+PRJNA1090543	Desulfovibrio	desulfovibrio	True	Desulfovibrio
+PRJNA1090543	Dialister	dialister	True	Dialister
+PRJNA1090543	Eggerthella	eggerthella	True	Eggerthella
+PRJNA1090543	Pelagibacterium	pelagibacterium	True	Pelagibacterium
+PRJNA1090543	Senegalimassilia	senegalimassilia	True	Senegalimassilia
+PRJNA1090543	Prevotella_9	prevotella 9	False	
+PRJNA1090543	Eisenbergiella	eisenbergiella	True	Eisenbergiella
+PRJNA1090543	Alistipes	alistipes	True	Alistipes
+PRJNA1090543	Oscillospiraceae NK4A214 group	oscillospiraceae nk4a214	False	
+PRJNA1090543	human gut metagenome	human gut metagenome	False	
+PRJNA1090543	[Ruminococcus] gauvreauii group	ruminococcus gauvreauii	True	[Ruminococcus] gauvreauii group
+PRJNA1090543	Lachnospira	lachnospira	True	Lachnospira
+PRJNA1090543	Lachnospiraceae ND3007 group	lachnospiraceae nd3007	True	Lachnospiraceae ND3007 group
+PRJNA1090543	Raoultella	raoultella	True	Raoultella
+PRJNA1090543	uncultured rumen bacterium	uncultured rumen bacterium	False	
+PRJNA1090543	Lachnospiraceae UCG-003	lachnospiraceae ucg-003	True	Lachnospiraceae UCG-003
+PRJNA1090543	Parasutterella	parasutterella	True	Parasutterella
+PRJNA1090543	SP3-e08	sp3-e08	False	
+PRJNA1090543	Catenibacterium	catenibacterium	True	Catenibacterium
+PRJNA1090543	Adlercreutzia	adlercreutzia	True	Adlercreutzia
+PRJNA1090543	Holdemanella	holdemanella	True	Holdemanella
+PRJNA1090543	unidentified	unidentified	False	
+PRJNA1090543	[Eubacterium] hallii group	eubacterium hallii	True	[Eubacterium] hallii group
+PRJNA1090543	Lacticaseibacillus	lacticaseibacillus	False	
+PRJNA1090543	uncultured bacterium	uncultured bacterium	False	
+PRJNA1090543	Lachnospiraceae UCG-004	lachnospiraceae ucg-004	True	Lachnospiraceae UCG-004
+PRJNA1090543	Gordonibacter	gordonibacter	True	Gordonibacter
+PRJNA1090543	Rothia	rothia	True	Rothia
+PRJNA1090543	Prevotellaceae NK3B31 group	prevotellaceae nk3b31	True	Prevotellaceae NK3B31 group
+PRJNA1090543	Eubacterium	eubacterium	True	Eubacterium
+PRJNA1090543	Weissella	weissella	True	Weissella
+PRJNA1090543	Citrobacter	citrobacter	True	Citrobacter
+PRJNA1090543	uncultured Coriobacteriaceae bacterium	uncultured coriobacteriaceae bacterium	False	
+PRJNA1090543	DTU089	dtu089	False	
+PRJNA1090543	Butyricimonas	butyricimonas	True	Butyricimonas
+PRJNA1090543	Prevotella	prevotella	True	Prevotella
+PRJNA1090543	Mesorhizobium	mesorhizobium	True	Mesorhizobium
+PRJNA1090543	Olsenella	olsenella	True	Olsenella
+PRJNA1090543	Paludicola	paludicola	False	
+PRJNA1090543	Actinomyces	actinomyces	True	Actinomyces
+PRJNA1090543	Pyramidobacter	pyramidobacter	True	Pyramidobacter
+PRJNA1090543	Haemophilus	haemophilus	True	Haemophilus
+PRJNA1090543	Cloacibacillus	cloacibacillus	True	Cloacibacillus
+PRJNA1090543	Peptoniphilus	peptoniphilus	True	Peptoniphilus
+PRJNA1090543	Terrisporobacter	terrisporobacter	True	Terrisporobacter
+PRJNA1090543	Asaccharobacter	asaccharobacter	True	Asaccharobacter
+PRJNA1090543	Prevotella_7	prevotella 7	False	
+PRJNA1090543	Paraprevotella	paraprevotella	True	Paraprevotella
+PRJNA1090543	Odoribacter	odoribacter	True	Odoribacter
+PRJNA1090543	[Eubacterium] fissicatena group	eubacterium fissicatena	True	[Eubacterium] fissicatena group
+PRJNA1090543	Raoultibacter	raoultibacter	True	Raoultibacter
+PRJNA1090543	Leuconostoc	leuconostoc	True	Leuconostoc
+PRJNA1090543	Colidextribacter	colidextribacter	False	
+PRJNA1090543	Barnesiella	barnesiella	True	Barnesiella
+PRJNA1090543	[Eubacterium] siraeum group	eubacterium siraeum	False	
+PRJNA1090543	Enterococcus	enterococcus	True	Enterococcus
+PRJNA1090543	Family XIII AD3011 group	family xiii ad3011	True	Family XIII AD3011 group
+PRJNA1090543	Howardella	howardella	True	Howardella
+PRJNA1090543	Christensenella	christensenella	False	
+PRJNA1090543	Negativibacillus	negativibacillus	True	Negativibacillus
+PRJNA1090543	Companilactobacillus	companilactobacillus	False	
+PRJNA1090543	HT002	ht002	False	
+PRJNA1090543	Pseudomonas	pseudomonas	True	Pseudomonas
+PRJNA1090543	Oceanicaulis	oceanicaulis	False	
+PRJNA1090543	Enterorhabdus	enterorhabdus	True	Enterorhabdus
+PRJNA1090543	Halomonas	halomonas	True	Halomonas
+PRJNA1090543	Allisonella	allisonella	True	Allisonella
+PRJNA1090543	Lachnobacterium sp. wal 14165	lachnobacterium sp. wal 14165	False	
+PRJNA1090543	[Clostridium] innocuum group	clostridium innocuum	True	[Clostridium] innocuum group
+PRJNA1090543	Anaerotruncus	anaerotruncus	True	Anaerotruncus
+PRJNA1090543	Granulicatella	granulicatella	True	Granulicatella
+PRJNA1090543	Hafnia-Obesumbacterium	hafnia-obesumbacterium	False	
+PRJNA1090543	Ezakiella	ezakiella	True	Ezakiella
+PRJNA1090543	Xanthomonadaceae bacterium	xanthomonadaceae bacterium	False	
+PRJNA1090543	Tuzzerella	tuzzerella	False	
+PRJNA1090543	Butyricicoccaceae UCG-008	butyricicoccaceae ucg-008	False	
+PRJNA1090543	Turicibacter	turicibacter	True	Turicibacter
+PRJNA1090543	[Eubacterium] xylanophilum group	eubacterium xylanophilum	True	[Eubacterium] xylanophilum group
+PRJNA1090543	uncultured Clostridium sp.	uncultured clostridium sp.	False	
+PRJNA1090543	Lachnospiraceae UCG-008	lachnospiraceae ucg-008	True	Lachnospiraceae UCG-008
+PRJNA1090543	Caproiciproducens	caproiciproducens	True	Caproiciproducens
+PRJNA1090543	Holdemania	holdemania	True	Holdemania
+PRJNA1090543	Mitsuokella	mitsuokella	True	Mitsuokella
+PRJNA1090543	Nesterenkonia sp.	nesterenkonia sp.	False	
+PRJNA1090543	Slackia	slackia	True	Slackia
+PRJNA1090543	Fournierella	fournierella	True	Fournierella
+PRJNA1090543	Coprobacillus	coprobacillus	True	Coprobacillus
+PRJNA1090543	[Eubacterium] ventriosum group	eubacterium ventriosum	True	[Eubacterium] ventriosum group
+PRJNA1090543	Christensenella sp. AF73-05CM02	christensenella sp. af73-05cm02	False	
+PRJNA1090543	Fusobacterium	fusobacterium	True	Fusobacterium
+PRJNA1090543	Faecalitalea	faecalitalea	True	Faecalitalea
+PRJNA1090543	Faecalitalea sp. Marseille-P3755	faecalitalea sp. marseille-p3755	False	
+PRJNA1090543	Lachnospiraceae FCS020 group	lachnospiraceae fcs020	True	Lachnospiraceae FCS020 group
+PRJNA1090543	Lachnospiraceae UCG-010	lachnospiraceae ucg-010	True	Lachnospiraceae UCG-010
+PRJNA1090543	Megamonas	megamonas	True	Megamonas
+PRJNA1090543	Comamonas	comamonas	True	Comamonas
+PRJNA1090543	Anaeroglobus	anaeroglobus	True	Anaeroglobus
+PRJNA1090543	Kluyvera	kluyvera	True	Kluyvera
+PRJNA1090543	uncultured Porphyromonadaceae bacterium	uncultured porphyromonadaceae bacterium	False	
+PRJNA1090543	Bilophila	bilophila	True	Bilophila
+PRJNA1090543	Oscillospiraceae UCG-003	oscillospiraceae ucg-003	False	
+PRJNA1090543	Kurthia	kurthia	True	Kurthia
+PRJNA1090543	Coriobacteriaceae UCG-002	coriobacteriaceae ucg-002	True	Coriobacteriaceae UCG-002
+PRJNA1090543	Lactococcus	lactococcus	True	Lactococcus
+PRJNA1090543	Stomatobaculum	stomatobaculum	True	Stomatobaculum
+PRJNA1090543	Salmonella	salmonella	True	Salmonella
+PRJNA1090543	Porphyromonas	porphyromonas	True	Porphyromonas
+PRJNA1090543	uncultured Bacillus sp.	uncultured bacillus sp.	False	
+PRJNA1090543	Alloprevotella	alloprevotella	True	Alloprevotella
+PRJNA1090543	Marvinbryantia	marvinbryantia	True	Marvinbryantia
+PRJNA1090543	Rikenellaceae RC9 gut group	rikenellaceae rc9 gut	False	
+PRJNA1090543	Tepidimicrobium	tepidimicrobium	False	
+PRJNA1090543	Cellulosilyticum	cellulosilyticum	True	Cellulosilyticum
+PRJNA1090543	Christensenella sp. Marseille-P2437	christensenella sp. marseille-p2437	False	
+PRJNA1090543	uncultured Muribaculaceae bacterium	uncultured muribaculaceae bacterium	False	
+PRJNA1090543	CAG-352	cag-352	True	CAG-352
+PRJNA1090543	mouse gut metagenome	mouse gut metagenome	True	mouse gut metagenome
+PRJNA1090543	Sellimonas	sellimonas	True	Sellimonas
+PRJNA1090543	Lactiplantibacillus	lactiplantibacillus	False	
+PRJNA1090543	[Eubacterium] nodatum group	eubacterium nodatum	True	[Eubacterium] nodatum group
+PRJNA1090543	Gemella	gemella	True	Gemella
+PRJNA1090543	Oxalobacter	oxalobacter	True	Oxalobacter
+PRJNA1090543	Coprobacter	coprobacter	True	Coprobacter
+PRJNA1090543	Atopobium	atopobium	True	Atopobium
+PRJNA1090543	Prevotellaceae UCG-003	prevotellaceae ucg-003	True	Prevotellaceae UCG-003
+PRJNA1090543	Pygmaiobacter	pygmaiobacter	True	Pygmaiobacter
+PRJNA1090543	Sutterella	sutterella	True	Sutterella
+PRJNA1090543	TM7x	tm7x	False	
+PRJNA1090543	uncultured Clostridiales bacterium	uncultured clostridiales bacterium	False	
+PRJNA1090543	CAG-873	cag-873	True	CAG-873
+PRJNA1090543	Finegoldia	finegoldia	True	Finegoldia
+PRJNA1090543	Phocea	phocea	True	Phocea
+PRJNA1090543	Lactonifactor	lactonifactor	True	Lactonifactor
+PRJNA1090543	[Eubacterium] brachy group	eubacterium brachy	True	[Eubacterium] brachy group
+PRJNA1090543	Catabacter	catabacter	True	Catabacter
+PRJNA1090543	Candidatus Stoquefichus	candidatus stoquefichus	True	Candidatus Stoquefichus
+PRJNA1090543	TM7 phylum sp. canine oral taxon 308	tm7 phylum sp. canine oral taxon 308	False	
+PRJNA1090543	Sphingomonas	sphingomonas	True	Sphingomonas
+PRJNA1090543	GCA-900066755	gca-900066755	True	GCA-900066755
+PRJNA1090543	Family XIII UCG-001	family xiii ucg-001	True	Family XIII UCG-001
+PRJNA1090543	Cronobacter	cronobacter	True	Cronobacter
+PRJNA1090543	Malaciobacter	malaciobacter	False	
+PRJNA1090543	Dehalobacterium	dehalobacterium	False	
+PRJNA1090543	Mailhella	mailhella	True	Mailhella
+PRJNA1090543	Merdibacter	merdibacter	True	Merdibacter
+PRJNA1090543	Bacillus	bacillus	True	Bacillus
+PRJNA1090543	Butyricicoccaceae UCG-009	butyricicoccaceae ucg-009	False	
+PRJNA1090543	Angelakisella	angelakisella	True	Angelakisella
+PRJNA1090543	uncultured Candidatus Saccharibacteria bacterium	uncultured candidatus saccharibacteria bacterium	False	
+PRJNA1090543	Ruminococcus sp. Marseille-P2976	ruminococcus sp. marseille-p2976	False	
+PRJNA1090543	Curvibacter	curvibacter	True	Curvibacter
+PRJNA1090543	Buttiauxella	buttiauxella	False	
+PRJNA1090543	UC5-1-2E3	uc5-1-2e3	False	
+PRJNA1090543	Candidatus Soleaferrea	candidatus soleaferrea	True	Candidatus Soleaferrea
+PRJNA1090543	uncultured rumen bacterium 4C0d-9	uncultured rumen bacterium 4c0d-9	False	
+PRJNA1090543	TM7a	tm7a	False	
+PRJNA1090543	Mogibacterium	mogibacterium	True	Mogibacterium
+PRJNA1090543	Acetanaerobacterium	acetanaerobacterium	True	Acetanaerobacterium
+PRJNA1090543	Dysgonomonas	dysgonomonas	True	Dysgonomonas
+PRJNA1090543	Solobacterium	solobacterium	True	Solobacterium
+PRJNA1090543	Candidatus Hepatoplasma	candidatus hepatoplasma	False	
+PRJNA1090543	Neisseria	neisseria	True	Neisseria
+PRJNA1090543	Actinobacillus	actinobacillus	True	Actinobacillus
+PRJNA1090543	Sanguibacteroides	sanguibacteroides	True	Sanguibacteroides
+PRJNA1090543	Erwinia	erwinia	False	
+PRJNA1090543	FD2005	fd2005	False	
+PRJNA1090543	[Eubacterium] oxidoreducens group	eubacterium oxidoreducens	True	[Eubacterium] oxidoreducens group
+PRJNA1090543	Streptococcus sp. oral clone ASCB12	streptococcus sp. oral clone ascb12	False	
+PRJNA1090543	Sediminibacterium	sediminibacterium	True	Sediminibacterium
+PRJNA1090543	Aliihoeflea	aliihoeflea	True	Aliihoeflea
+PRJNA1090543	Lachnospiraceae UCG-006	lachnospiraceae ucg-006	True	Lachnospiraceae UCG-006
+PRJNA1471705	Escherichia-Shigella	escherichia-shigella	True	Escherichia-Shigella
+PRJNA1471705	Faecalibacterium	faecalibacterium	True	Faecalibacterium
+PRJNA1471705	Lachnoclostridium	lachnoclostridium	True	Lachnoclostridium
+PRJNA1471705	Agathobacter	agathobacter	True	Agathobacter
+PRJNA1471705	[Ruminococcus] torques group	ruminococcus torques	True	[Ruminococcus] torques group
+PRJNA1471705	Lachnospiraceae ND3007 group	lachnospiraceae nd3007	True	Lachnospiraceae ND3007 group
+PRJNA1471705	Lachnospiraceae NK4A136 group	lachnospiraceae nk4a136	True	Lachnospiraceae NK4A136 group
+PRJNA1471705	Bacteroides	bacteroides	True	Bacteroides
+PRJNA1471705	Phascolarctobacterium	phascolarctobacterium	True	Phascolarctobacterium
+PRJNA1471705	Roseburia	roseburia	True	Roseburia
+PRJNA1471705	Tyzzerella	tyzzerella	True	Tyzzerella
+PRJNA1471705	[Eubacterium] ventriosum group	eubacterium ventriosum	True	[Eubacterium] ventriosum group
+PRJNA1471705	Blautia	blautia	True	Blautia
+PRJNA1471705	Dorea	dorea	True	Dorea
+PRJNA1471705	Parabacteroides	parabacteroides	True	Parabacteroides
+PRJNA1471705	Lachnospira	lachnospira	True	Lachnospira
+PRJNA1471705	Ruminococcus	ruminococcus	True	Ruminococcus
+PRJNA1471705	Subdoligranulum	subdoligranulum	True	Subdoligranulum
+PRJNA1471705	uncultured	uncultured	False	
+PRJNA1471705	Coprococcus	coprococcus	True	Coprococcus
+PRJNA1471705	Intestinibacter	intestinibacter	True	Intestinibacter
+PRJNA1471705	Romboutsia	romboutsia	True	Romboutsia
+PRJNA1471705	Monoglobus	monoglobus	False	
+PRJNA1471705	Erysipelotrichaceae UCG-003	erysipelotrichaceae ucg-003	True	Erysipelotrichaceae UCG-003
+PRJNA1471705	Akkermansia	akkermansia	True	Akkermansia
+PRJNA1471705	Fusicatenibacter	fusicatenibacter	True	Fusicatenibacter
+PRJNA1471705	Alistipes	alistipes	True	Alistipes
+PRJNA1471705	Incertae Sedis	incertae sedis	True	Incertae Sedis
+PRJNA1471705	unidentified	unidentified	False	
+PRJNA1471705	[Eubacterium] eligens group	eubacterium eligens	True	[Eubacterium] eligens group
+PRJNA1471705	Hungatella	hungatella	True	Hungatella
+PRJNA1471705	Lachnospiraceae UCG-004	lachnospiraceae ucg-004	True	Lachnospiraceae UCG-004
+PRJNA1471705	Desulfovibrio	desulfovibrio	True	Desulfovibrio
+PRJNA1471705	UBA1819	uba1819	False	
+PRJNA1471705	[Ruminococcus] gnavus group	ruminococcus gnavus	True	[Ruminococcus] gnavus group
+PRJNA1471705	Erysipelatoclostridium	erysipelatoclostridium	True	Erysipelatoclostridium
+PRJNA1471705	Negativibacillus	negativibacillus	True	Negativibacillus
+PRJNA1471705	Oscillospiraceae UCG-002	oscillospiraceae ucg-002	False	
+PRJNA1471705	Streptococcus	streptococcus	True	Streptococcus
+PRJNA1471705	Prevotella_9	prevotella 9	False	
+PRJNA1471705	Flavonifractor	flavonifractor	True	Flavonifractor
+PRJNA1471705	Bifidobacterium	bifidobacterium	True	Bifidobacterium
+PRJNA1471705	Collinsella	collinsella	True	Collinsella
+PRJNA1471705	CAG-56	cag-56	True	CAG-56
+PRJNA1471705	Clostridium sensu stricto 1	clostridium sensu stricto 1	True	Clostridium sensu stricto 1
+PRJNA1471705	Paraprevotella	paraprevotella	True	Paraprevotella
+PRJNA1471705	Butyricicoccus	butyricicoccus	True	Butyricicoccus
+PRJNA1471705	Lachnospiraceae UCG-010	lachnospiraceae ucg-010	True	Lachnospiraceae UCG-010
+PRJNA1471705	Anaerostipes	anaerostipes	True	Anaerostipes
+PRJNA1471705	Prevotellaceae NK3B31 group	prevotellaceae nk3b31	True	Prevotellaceae NK3B31 group
+PRJNA1471705	Ligilactobacillus	ligilactobacillus	False	
+PRJNA1471705	Oscillospiraceae NK4A214 group	oscillospiraceae nk4a214	False	
+PRJNA1471705	[Eubacterium] ruminantium group	eubacterium ruminantium	True	[Eubacterium] ruminantium group
+PRJNA1471705	gut metagenome	gut metagenome	False	
+PRJNA1471705	Oscillospiraceae UCG-005	oscillospiraceae ucg-005	False	
+PRJNA1471705	Megasphaera	megasphaera	True	Megasphaera
+PRJNA1471705	Intestinimonas	intestinimonas	True	Intestinimonas
+PRJNA1471705	Bilophila	bilophila	True	Bilophila
+PRJNA1471705	Dialister	dialister	True	Dialister
+PRJNA1471705	Acidaminococcus	acidaminococcus	True	Acidaminococcus
+PRJNA1471705	Oscillibacter	oscillibacter	True	Oscillibacter
+PRJNA1471705	Klebsiella	klebsiella	True	Klebsiella
+PRJNA1471705	Haemophilus	haemophilus	True	Haemophilus
+PRJNA1471705	Limosilactobacillus	limosilactobacillus	False	
+PRJNA1471705	[Eubacterium] hallii group	eubacterium hallii	True	[Eubacterium] hallii group
+PRJNA1471705	Veillonella	veillonella	True	Veillonella
+PRJNA1471705	Oscillospiraceae UCG-003	oscillospiraceae ucg-003	False	
+PRJNA1471705	Citrobacter	citrobacter	True	Citrobacter
+PRJNA1471705	[Clostridium] innocuum group	clostridium innocuum	True	[Clostridium] innocuum group
+PRJNA1471705	uncultured rumen bacterium	uncultured rumen bacterium	False	
+PRJNA1471705	Megamonas	megamonas	True	Megamonas
+PRJNA1471705	Fusobacterium	fusobacterium	True	Fusobacterium
+PRJNA1471705	[Eubacterium] siraeum group	eubacterium siraeum	False	
+PRJNA1471705	Lachnospiraceae FCS020 group	lachnospiraceae fcs020	True	Lachnospiraceae FCS020 group
+PRJNA1471705	[Eubacterium] xylanophilum group	eubacterium xylanophilum	True	[Eubacterium] xylanophilum group
+PRJNA1471705	Epulopiscium	epulopiscium	True	Epulopiscium
+PRJNA1471705	Prevotella	prevotella	True	Prevotella
+PRJNA1471705	Lactobacillus	lactobacillus	True	Lactobacillus
+PRJNA1471705	Faecalitalea	faecalitalea	True	Faecalitalea
+PRJNA1471705	Barnesiella	barnesiella	True	Barnesiella
+PRJNA1471705	Allisonella	allisonella	True	Allisonella
+PRJNA1471705	uncultured bacterium	uncultured bacterium	False	
+PRJNA1471705	Parasutterella	parasutterella	True	Parasutterella
+PRJNA1471705	[Ruminococcus] gauvreauii group	ruminococcus gauvreauii	True	[Ruminococcus] gauvreauii group
+PRJNA1471705	Enterococcus	enterococcus	True	Enterococcus
+PRJNA1471705	Sellimonas	sellimonas	True	Sellimonas
+PRJNA1471705	Clostridium sensu stricto 2	clostridium sensu stricto 2	True	Clostridium sensu stricto 2
+PRJNA1471705	Raoultibacter	raoultibacter	True	Raoultibacter
+PRJNA1471705	Eisenbergiella	eisenbergiella	True	Eisenbergiella
+PRJNA1471705	[Eubacterium] oxidoreducens group	eubacterium oxidoreducens	True	[Eubacterium] oxidoreducens group
+PRJNA1471705	Alloprevotella	alloprevotella	True	Alloprevotella
+PRJNA1471705	Kosakonia	kosakonia	True	Kosakonia
+PRJNA1471705	Christensenellaceae R-7 group	christensenellaceae r-7	True	Christensenellaceae R-7 group
+PRJNA1471705	Colidextribacter	colidextribacter	False	
+PRJNA1471705	Holdemanella	holdemanella	True	Holdemanella
+PRJNA1471705	Family XIII AD3011 group	family xiii ad3011	True	Family XIII AD3011 group
+PRJNA1471705	Robinsoniella	robinsoniella	True	Robinsoniella
+PRJNA1471705	Aggregatibacter	aggregatibacter	True	Aggregatibacter
+PRJNA1471705	Coprobacillus	coprobacillus	True	Coprobacillus
+PRJNA1471705	Enterobacter	enterobacter	True	Enterobacter
+PRJNA1471705	Prevotella_7	prevotella 7	False	
+PRJNA1471705	Allobaculum	allobaculum	True	Allobaculum
+PRJNA1471705	Finegoldia	finegoldia	True	Finegoldia
+PRJNA1471705	Pyramidobacter	pyramidobacter	True	Pyramidobacter
+PRJNA1471705	Peptoniphilus	peptoniphilus	True	Peptoniphilus
+PRJNA1471705	Turicibacter	turicibacter	True	Turicibacter
+PRJNA1471705	Terrisporobacter	terrisporobacter	True	Terrisporobacter
+PRJNA1471705	Clostridioides	clostridioides	True	Clostridioides
+PRJNA1471705	Fenollaria	fenollaria	False	
+PRJNA1471705	Lachnospiraceae UCG-008	lachnospiraceae ucg-008	True	Lachnospiraceae UCG-008
+PRJNA1471705	Frisingicoccus	frisingicoccus	False	
+PRJNA1471705	Family XIII UCG-001	family xiii ucg-001	True	Family XIII UCG-001
+PRJNA1471705	GCA-900066755	gca-900066755	True	GCA-900066755
+PRJNA1471705	CAG-352	cag-352	True	CAG-352
+PRJNA1471705	Corynebacterium	corynebacterium	True	Corynebacterium
+PRJNA1471705	Eubacterium	eubacterium	True	Eubacterium
+PRJNA1471705	Anaeroglobus	anaeroglobus	True	Anaeroglobus
+PRJNA1471705	Slackia	slackia	True	Slackia
+PRJNA1471705	Sutterella	sutterella	True	Sutterella
+PRJNA1471705	Clostridiales bacterium 42_27	clostridiales bacterium 42 27	False	
+PRJNA1471705	Fournierella	fournierella	True	Fournierella
+PRJNA1471705	[Eubacterium] nodatum group	eubacterium nodatum	True	[Eubacterium] nodatum group
+PRJNA1471705	Odoribacter	odoribacter	True	Odoribacter
+PRJNA1471705	Candidatus Stoquefichus	candidatus stoquefichus	True	Candidatus Stoquefichus
+PRJNA1471705	Ezakiella	ezakiella	True	Ezakiella
+PRJNA1471705	Marvinbryantia	marvinbryantia	True	Marvinbryantia
+PRJNA1471705	Murdochiella	murdochiella	True	Murdochiella
+PRJNA1471705	uncultured Muribaculaceae bacterium	uncultured muribaculaceae bacterium	False	
+PRJNA1471705	Lachnospiraceae UCG-009	lachnospiraceae ucg-009	False	
+PRJNA1471705	Butyricimonas	butyricimonas	True	Butyricimonas
+PRJNA1471705	Lachnospiraceae UCG-006	lachnospiraceae ucg-006	True	Lachnospiraceae UCG-006
+PRJNA1471705	Paludicola	paludicola	False	
+PRJNA1471705	Asaccharobacter	asaccharobacter	True	Asaccharobacter
+PRJNA1471705	Butyricicoccaceae UCG-009	butyricicoccaceae ucg-009	False	
+PRJNA1471705	Erysipelotrichaceae UCG-006	erysipelotrichaceae ucg-006	True	Erysipelotrichaceae UCG-006
+PRJNA1471705	Rothia	rothia	True	Rothia
+PRJNA1471705	Senegalimassilia	senegalimassilia	True	Senegalimassilia
+PRJNA1471705	Howardella	howardella	True	Howardella
+PRJNA1471705	Paeniclostridium	paeniclostridium	True	Paeniclostridium
+PRJNA1471705	Lachnospiraceae NC2004 group	lachnospiraceae nc2004	True	Lachnospiraceae NC2004 group
+PRJNA1471705	Neisseria	neisseria	True	Neisseria
+PRJNA1471705	Angelakisella	angelakisella	True	Angelakisella
+PRJNA1471705	Porphyromonas	porphyromonas	True	Porphyromonas
+PRJNA1471705	Coprobacter	coprobacter	True	Coprobacter
+PRJNA1471705	Holdemania	holdemania	True	Holdemania
+PRJNA1471705	Tuzzerella	tuzzerella	False	
+PRJNA1471705	Pygmaiobacter	pygmaiobacter	True	Pygmaiobacter
+PRJNA1471705	Anaerotruncus	anaerotruncus	True	Anaerotruncus
+PRJNA1471705	Lawsonella	lawsonella	True	Lawsonella
+PRJNA1471705	Anaerococcus	anaerococcus	True	Anaerococcus
+PRJNA1471705	Peptococcus	peptococcus	True	Peptococcus
+PRJNA1471705	GCA-900066575	gca-900066575	True	GCA-900066575
+PRJNA1471705	Morganella	morganella	True	Morganella
+PRJNA1471705	Breznakia	breznakia	True	Breznakia
+PRJNA1471705	Adlercreutzia	adlercreutzia	True	Adlercreutzia
+PRJNA1471705	Oxalobacter	oxalobacter	True	Oxalobacter
+PRJNA1471705	Oscillospira	oscillospira	True	Oscillospira
+PRJNA1471705	CHKCI002	chkci002	False	
+PRJNA1471705	Solobacterium	solobacterium	True	Solobacterium
+PRJNA1471705	Eggerthella	eggerthella	True	Eggerthella
+PRJNA1471705	Merdibacter	merdibacter	True	Merdibacter
+PRJNA1471705	DTU089	dtu089	False	
+PRJNA1471705	uncultured Ruminococcaceae bacterium	uncultured ruminococcaceae bacterium	False	
+PRJNA1471705	Faecalicoccus	faecalicoccus	True	Faecalicoccus
+PRJNA1471705	Prevotellaceae UCG-001	prevotellaceae ucg-001	True	Prevotellaceae UCG-001
+PRJNA1471705	UC5-1-2E3	uc5-1-2e3	False	
+PRJNA1471705	Caproiciproducens	caproiciproducens	True	Caproiciproducens
+PRJNA1471705	Anaerostignum	anaerostignum	False	
+PRJNA1471705	Pseudomonas	pseudomonas	True	Pseudomonas
+PRJNA1471705	Atopobium	atopobium	True	Atopobium
+PRJNA1471705	Leuconostoc	leuconostoc	True	Leuconostoc
+PRJNA1471705	Mogibacterium	mogibacterium	True	Mogibacterium
+PRJNA1471705	TM7x	tm7x	False	
+PRJNA1471705	Anaerofilum	anaerofilum	True	Anaerofilum
+PRJNA1471705	Latilactobacillus	latilactobacillus	False	
+PRJNA1471705	Acetanaerobacterium	acetanaerobacterium	True	Acetanaerobacterium
+PRJNA1471705	Butyricicoccaceae UCG-008	butyricicoccaceae ucg-008	False	
+PRJNA1471705	Negativicoccus	negativicoccus	True	Negativicoccus
+PRJNA1471705	Cloacibacillus	cloacibacillus	True	Cloacibacillus
+PRJNA1471705	Methanobrevibacter	methanobrevibacter	True	Methanobrevibacter
+PRJNA1471705	Gemella	gemella	True	Gemella
+PRJNA1471705	[Eubacterium] brachy group	eubacterium brachy	True	[Eubacterium] brachy group
+PRJNA1471705	uncultured Candidatus Saccharibacteria bacterium	uncultured candidatus saccharibacteria bacterium	False	
+PRJNA1471705	S5-A14a	s5-a14a	False	
+PRJNA1471705	Fructilactobacillus	fructilactobacillus	False	
+PRJNA1471705	[Eubacterium] fissicatena group	eubacterium fissicatena	True	[Eubacterium] fissicatena group
+PRJNA1471705	Candidatus Soleaferrea	candidatus soleaferrea	True	Candidatus Soleaferrea
+PRJNA1471705	Lachnobacterium sp. wal 14165	lachnobacterium sp. wal 14165	False	
+PRJNA1471705	Acinetobacter	acinetobacter	True	Acinetobacter
+PRJNA1471705	Actinomyces	actinomyces	True	Actinomyces
+PRJNA1471705	Oscillospiraceae UCG-007	oscillospiraceae ucg-007	False	
+PRJNA1471705	Gordonibacter	gordonibacter	True	Gordonibacter
+PRJNA1471705	Phocea	phocea	True	Phocea
+PRJNA1471705	Rikenella	rikenella	True	Rikenella
+PRJNA1471705	Lachnospiraceae NK4B4 group	lachnospiraceae nk4b4	True	Lachnospiraceae NK4B4 group
+PRJNA1471705	Catabacter	catabacter	True	Catabacter
+PRJNA1471705	Ruminococcus sp. Marseille-P2976	ruminococcus sp. marseille-p2976	False	
+PRJNA1471705	Actinobacillus	actinobacillus	True	Actinobacillus
+PRJNA1471705	Dielma	dielma	True	Dielma
+PRJNA1471705	human gut metagenome	human gut metagenome	False	
+PRJNA1471705	uncultured Clostridium sp.	uncultured clostridium sp.	False	
+PRJNA1471705	Harryflintia	harryflintia	True	Harryflintia
+PRJNA1471705	TM7 phylum sp. canine oral taxon 308	tm7 phylum sp. canine oral taxon 308	False	
+PRJNA1471705	Dehalobacterium	dehalobacterium	False	
+PRJNA1471705	Christensenella	christensenella	False	
+PRJNA1471705	Parvimonas	parvimonas	True	Parvimonas
+PRJNA1471705	Lachnoanaerobaculum	lachnoanaerobaculum	True	Lachnoanaerobaculum
+PRJNA1471705	Weissella	weissella	True	Weissella
+PRJNA1471705	FD2005	fd2005	False	
+PRJNA1471705	Cardiobacterium	cardiobacterium	True	Cardiobacterium
+PRJNA1471705	Lachnospiraceae UCG-001	lachnospiraceae ucg-001	True	Lachnospiraceae UCG-001
+PRJNA1471705	Sporobacter	sporobacter	False	
+PRJNA1471705	Fretibacterium	fretibacterium	True	Fretibacterium
+PRJNA1471705	Lacticaseibacillus	lacticaseibacillus	False	
+PRJNA1471705	Granulicatella sp. BB-11	granulicatella sp. bb-11	False	

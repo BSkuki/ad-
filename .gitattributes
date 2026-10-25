@@ -1,0 +1,25 @@
+# 行尾统一：文本文件在仓库里一律用 LF，检出时按平台自动转换。
+# 不加这条的话，Windows 上每次 checkout 都会把 LF 换成 CRLF，
+# 导致 git status 永远显示一片"已修改"，diff 全是噪音。
+* text=auto
+
+# 二进制：明确声明为 binary，避免 git 试图做行尾转换或生成无意义的 text diff。
+*.rds   binary
+*.RData binary
+*.png   binary
+*.pdf   binary
+*.jpg   binary
+*.docx  binary
+*.gz    binary
+*.fa    binary
+*.fastq binary
+*.exe   binary
+
+# 结果表按 TSV 处理，diff 有意义
+*.tsv   text eol=lf
+
+# 脚本与文档：强制 LF，避免跨平台协作时整文件 diff
+*.R     text eol=lf
+*.py    text eol=lf
+*.sh    text eol=lf
+*.md    text eol=lf

@@ -1,0 +1,56 @@
+--- Y01: gut microbiota AND Alzheimer AND (meta-analysis OR systematic review)  (5 hits)
+    42390364 | Gut microbiota alterations in Alzheimer's disease and mild cognitive impairment: A systema | Journal of Alzheimer's disease : JAD 2026;113(1):49-64 | doi:10.1177/13872877261465913 | Liu Y, Wang X, Huang W, Li R, Zhang H, J
+    42647328 | Physical Exercise and Gut Microbiota: Implications for Alzheimer's Disease in Experimental | Journal of functional morphology and kinesiology 2026;11(3):287 | doi:10.3390/jfmk11030287 | Merino-País M, López-Ortiz S, Emanuele E
+    42614395 | Do microbiota rhythms influence cognitive performance? - A narrative review. | Frontiers in molecular neuroscience 2026;19():1903770 | doi:10.3389/fnmol.2026.1903770 | Kapela M, Barszcz E, Michno K, Zielińska
+    42451045 | Ultra-Processed Foods, MASLD, and Cognitive Aging: A Processing-Centered Gut-Liver-Brain A | Nutrients 2026;18(13):2041 | doi:10.3390/nu18132041 | Chen Y, Gui H, Zhao T, Liu C, Zhang Y, W
+    42661181 | Nutritional modulation of neuroinflammation in Alzheimer's disease and mild cognitive impa | BMC geriatrics 2026;26(1):1100 | doi:10.1186/s12877-026-08126-x | Sayed MA, Said A, Meselhy M.
+--- Y02: Bama AND longevity AND gut microbiome  (5 hits)
+    42775698 | Transplantation of Elderly Human Gut Microbiota Into Pigs Reprograms Intestinal Barrier Fu | Aging cell 2026;25(10):e70725 | doi:10.1111/acel.70725 | Wang J, Li L, Mei L, Tang Z, Liao B, Zha
+    40196043 | Factors affecting dysbiosis of the gut microbiota in the elderly and the progress of inter | Frontiers in cellular and infection microbiology 2025;15():1529347 | doi:10.3389/fcimb.2025.1529347 | Zhang ZJ, Gao R, Lu YT, Zuo ZL, Li YH, L
+    40586386 | Regulatory and Influencing Factors of Digestive Function in Elderly People: Roles of the G | Aging and disease 2025;17(4):2003-2020 | doi:10.14336/ad.2025.0565 | Li K, Arbab S, Du Q, Zhou J, Chen Y, Tia
+    39130652 | The role of <i>Bifidobacterium</i> in longevity and the future of probiotics. | Food science and biotechnology 2024;33(9):2097-2110 | doi:10.1007/s10068-024-01631-y | Ku S, Haque MA, Jang MJ, Ahn J, Choe D, 
+    42079435 | Bacterial Extracellular Vesicles in Aging: Mechanisms and Therapeutic Prospects. | International journal of nanomedicine 2026;21():597419 | doi:10.2147/ijn.s597419 | Tan J, Zubair M, Zhang L, Liu L, Li K, W
+--- Y03: Mendelian randomization AND gut microbiota AND Alzheimer  (5 hits)
+    42152315 | Associations of gut bacterial classes Clostridia and Deltaproteobacteria with type 2 diabe | Medicine 2026;105(20):e48685 | doi:10.1097/md.0000000000048685 | Gao X, Wang L.
+    41961648 | Mendelian randomization study of genetic interactions between Alzheimer disease and celiac | Medicine 2026;105(15):e48320 | doi:10.1097/md.0000000000048320 | Yu Z, Hao L, Zhang H.
+    42499064 | Causal effects of gut microbiota on physical growth and cognitive performance via plasma m | Medicine 2026;105(30):e49865 | doi:10.1097/md.0000000000049865 | Yang FF, Luo KP, Liang ZJ, Ou ZX, Li SL,
+    42332442 | A two-sample bidirectional Mendelian randomization study on gut microbiota, dental caries, | Medicine 2026;105(25):e48944 | doi:10.1097/md.0000000000048944 | Zhang L, Zheng X, Xia J, Guo L, Yang S.
+    42015080 | A systematic review of risk factors for vascular dementia using Mendelian randomization: a | BMC neurology 2026;26(1):359 | doi:10.1186/s12883-026-04907-4 | Zuo M, Gagliano Taliun SA.
+--- Y04: centenarian AND gut microbiota AND (China OR Chinese)  (5 hits)
+    42491419 | Microbial keystone taxa and metabolic signatures in centenarians regulate intestinal homeo | iMeta 2026;5(3):e70134 | doi:10.1002/imt2.70134 | Lin WC, Zhang C, Lei HH, Cao Z, Gao X, Y
+    42610035 | Hainan Longevity Model, Senile Degeneration, Cognitive Disability and Healthy Longevity. | Aging medicine (Milton (N.S.W)) 2026;9(1):67-81 | doi:10.1002/agm2.70054 | Fu S, Lin J, Liu Q, Gao L, Li Z, Lin F, 
+    41907847 | Examination of shared gut microbiome signatures in aging and Parkinson's disease. | Frontiers in aging neuroscience 2026;18():1745455 | doi:10.3389/fnagi.2026.1745455 | Tng TJW, Vanan S, Tan EK, Zeng L, Goh WW
+    41883793 | Culture-based studies of intestinal lactobacilli in young people and centenarians. | Frontiers in microbiology 2026;17():1746411 | doi:10.3389/fmicb.2026.1746411 | Smidt I, Roop T, Mandar R, Stsepetova J,
+    40830109 | Mesaconic acid as a key metabolite with anti-inflammatory and anti-aging properties produc | NPJ biofilms and microbiomes 2025;11(1):165 | doi:10.1038/s41522-025-00812-9 | Wu L, He H, Liang T, Du G, Li L, Zhong H
+--- Y05: 16S rRNA AND hypervariable region AND V3-V4 AND V4 AND comparability  (5 hits)
+    42387381 | Comparison of library preparation protocols and bioinformatic pipelines in high-throughput | BMC microbiology 2026;26(1):580 | doi:10.1186/s12866-026-05344-6 | Andersson O, Fagerström A, Dannenberg K,
+     | The mosquito gut microbiome and Plasmodium development: a scoping review of molecular appr | Frontiers in cellular and infection microbiology None;16(): | doi: | Cleanclay W, Kernyuy F, Kintung I, Yensi
+    42730242 | Mapping the oral microbiome in children with oral diseases using next-generation sequencin | Journal of oral microbiology 2026;18(1):2723644 | doi:10.1080/20002297.2026.2723644 | Alsaid M, Ekambaram M, Heng NCK, Hasmun 
+    42524945 | Gut microbiome changes in critically ill adults: a systematic review of longitudinal seque | Critical care science 2026;38():e20260392 | doi:10.62675/2965-2774.20260392 | Theocharidou CC, Tsinaris Z, Peristeri A
+    42625391 | Effects of GLP-1 agonists on the gut microbiota in type 2 diabetes mellitus: a systematic  | The FEBS journal 2026;293(20):5971-5995 | doi:10.1111/febs.70656 | Santos Dantas R, Souza Santos LV, Carval
+--- Y06: Mediterranean AND ketogenic AND diet AND gut microbiota AND cognitive  (5 hits)
+     | Bibliometric analysis of dietary patterns in Parkinson’s disease: from Mediterranean diet  | Frontiers in aging neuroscience None;18(): | doi: | Yu T, Nie T, Mai Q, Wang L, Hu Z, Wu M, 
+     | Dietary Patterns and Nutritional Factors in Multiple Sclerosis: A Narrative Review | Cureus None;18(8): | doi: | Mufti A, Almarhabi R, Bajandouh W, Alhas
+    42846143 | Bibliometric analysis of dietary patterns in Parkinson's disease: from Mediterranean diet  | Frontiers in aging neuroscience 2026;18():1954819 | doi:10.3389/fnagi.2026.1954819 | Yu T, Nie T, Mai Q, Wang L, Hu Z, Wu M, 
+    42787718 | The gut microbiota-short-chain fatty acid-inflammation axis in Parkinson's disease motor d | Frontiers in neurology 2026;17():1889517 | doi:10.3389/fneur.2026.1889517 | Wang W, Sun W, Ma L, Xu M, Dong X.
+    42745506 | Diet, the Gut Microbiome, and Mental Health: Mechanistic Perspectives. | Molecular nutrition & food research 2026;70(18):e70592 | doi:10.1002/mnfr.70592 | Hetta HF, Hassan RAA, Alanazi FE, Alqifa
+--- Y07: probiotics AND Alzheimer AND randomized controlled trial  (5 hits)
+    42068795 | Probiotics combat sarcopenia by restoring gut integrity in Alzheimer's disease. | Explore (New York, N.Y.) 2026;22(4):103428 | doi:10.1016/j.explore.2026.103428 | Qaisar R, Iqbal MS, Ahmad F, Karim A.
+    42661181 | Nutritional modulation of neuroinflammation in Alzheimer's disease and mild cognitive impa | BMC geriatrics 2026;26(1):1100 | doi:10.1186/s12877-026-08126-x | Sayed MA, Said A, Meselhy M.
+    42794037 | Lactic Acid Bacteria-Fermented Natural Products: Mechanisms and Evidence for Ageing- and S | Foods (Basel, Switzerland) 2026;15(18):3252 | doi:10.3390/foods15183252 | Wang L, Kang SO, Liu R, Sun B.
+    42621019 | Neurogenesis and neuroplasticity activities of natural products: therapeutic potential in  | Frontiers in pharmacology 2026;17():1863841 | doi:10.3389/fphar.2026.1863841 | Shaheen AM, Mousa MHA, Hindam MO, El-Des
+    40583505 | Efficacy and Safety of MT104, A Dietary Supplement Based on &lt;i&gt;Cuscuta&lt;/i&gt; See | Journal of medicinal food 2025;28(8):812-823 | doi:10.1089/jmf.2024.k.0267 | Kim BH, Kwon M, Yim SV, Park JW, Lee CN,
+--- Y08: short-chain fatty acids AND blood-brain barrier AND neuroinflammation  (5 hits)
+    42843795 | Microbiota-Brain Interactions in Dementia: Role of Diet in Neuroinflammation. | Annals of geriatric medicine and research 2026;(): | doi:10.4235/agmr.26.0122 | Chakraborty A, Desai N, Kaxon-Rupp A, La
+    42787718 | The gut microbiota-short-chain fatty acid-inflammation axis in Parkinson's disease motor d | Frontiers in neurology 2026;17():1889517 | doi:10.3389/fneur.2026.1889517 | Wang W, Sun W, Ma L, Xu M, Dong X.
+    42791513 | Short-chain fatty acids as key mediators of the microbiota-gut-brain axis in chronic cereb | Molecular medicine (Cambridge, Mass.) 2026;32(1):161 | doi:10.1186/s10020-026-01616-z | Si J, Wang P, Li Z, Hao J, Wang J, Zhang
+    42764315 | From Dysbiosis to Blood-Brain Barrier Disruption: The Metabolite-Mediated Gut-Brain Axis i | Molecular neurobiology 2026;63(1):910 | doi:10.1007/s12035-026-06213-z | Shao Y, Zhang RF, Wang Z, Gan J, Jiang X
+     | Gut Microbiome-Mediated Neuroprotective Effect of the Mediterranean Diet: A Narrative Revi | Nutrients 2026;18(19): | doi: | Kamalakar K, Akerele C, Lafont E, Koraln
+--- Y09 (crossref): Controlling the false discovery rate: a practical and powerful approach to multiple testing  (3 hits)
+    Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testin | Journal of the Royal Statistical Society Series B: Statistical Methodology [1995, 1, 1] ;57(1):289-300 | doi:10.1111/j.2517-6161.1995.tb02031.x | Benjamini Yoav; Hochberg Yosef
+    The control of the false discovery rate in multiple testing under dependency | The Annals of Statistics [2001, 8, 1] ;29(4):1165-1188 | doi:10.1214/aos/1013699998 | Benjamini Yoav; Yekutieli Daniel
+    Resampling-based false discovery rate controlling multiple test procedures for correlated  | Journal of Statistical Planning and Inference [1999, 12] ;82(1-2):171-196 | doi:10.1016/s0378-3758(99)00041-5 | Yekutieli Daniel; Benjamini Yoav
+--- Y10 (crossref): Quantifying heterogeneity in a meta-analysis  (3 hits)
+    Quantifying heterogeneity in a meta‐analysis | Statistics in Medicine [2002, 5, 21] ;21(11):1539-1558 | doi:10.1002/sim.1186 | Higgins Julian P. T.; Thompson Simon G.
+    Exploring Heterogeneity | Systematic Reviews in Health Research [2022, 4, 22] ;():185-203 | doi:10.1002/9781119099369.ch10 | Higgins Julian P.T.; Li Tianjing
+    Commentary: Heterogeneity in meta-analysis should be expected and appropriately quantified | International Journal of Epidemiology [2008, 10, 1] ;37(5):1158-1160 | doi:10.1093/ije/dyn204 | Higgins J. P T

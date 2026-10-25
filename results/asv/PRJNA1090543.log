@@ -1,0 +1,174 @@
+[PRJNA1090543] 清单 156 个 run, 分组: AD=78 CTRL=78
+模式: paired-end | 线程 2
+Multithreading has been DISABLED, as forking is not supported on .Platform$OS.type 'windows'
+Read in 48401 paired-sequences, output 47784 (98.7%) filtered paired-sequences.
+Read in 52581 paired-sequences, output 51827 (98.6%) filtered paired-sequences.
+Read in 57276 paired-sequences, output 56371 (98.4%) filtered paired-sequences.
+Read in 55451 paired-sequences, output 54681 (98.6%) filtered paired-sequences.
+Read in 65566 paired-sequences, output 64643 (98.6%) filtered paired-sequences.
+Read in 67442 paired-sequences, output 66484 (98.6%) filtered paired-sequences.
+Read in 93226 paired-sequences, output 91944 (98.6%) filtered paired-sequences.
+Read in 48454 paired-sequences, output 47757 (98.6%) filtered paired-sequences.
+Read in 48472 paired-sequences, output 47756 (98.5%) filtered paired-sequences.
+Read in 40473 paired-sequences, output 37491 (92.6%) filtered paired-sequences.
+Read in 52818 paired-sequences, output 52017 (98.5%) filtered paired-sequences.
+Read in 59494 paired-sequences, output 58642 (98.6%) filtered paired-sequences.
+Read in 36925 paired-sequences, output 35770 (96.9%) filtered paired-sequences.
+Read in 49663 paired-sequences, output 45777 (92.2%) filtered paired-sequences.
+Read in 45835 paired-sequences, output 42654 (93.1%) filtered paired-sequences.
+Read in 44976 paired-sequences, output 43675 (97.1%) filtered paired-sequences.
+Read in 54060 paired-sequences, output 49792 (92.1%) filtered paired-sequences.
+Read in 59561 paired-sequences, output 55502 (93.2%) filtered paired-sequences.
+Read in 45585 paired-sequences, output 44073 (96.7%) filtered paired-sequences.
+Read in 67511 paired-sequences, output 62078 (92%) filtered paired-sequences.
+Read in 59650 paired-sequences, output 55396 (92.9%) filtered paired-sequences.
+Read in 65291 paired-sequences, output 60581 (92.8%) filtered paired-sequences.
+Read in 50394 paired-sequences, output 48823 (96.9%) filtered paired-sequences.
+Read in 50934 paired-sequences, output 47344 (93%) filtered paired-sequences.
+Read in 51725 paired-sequences, output 47997 (92.8%) filtered paired-sequences.
+Read in 73633 paired-sequences, output 67906 (92.2%) filtered paired-sequences.
+Read in 48372 paired-sequences, output 46836 (96.8%) filtered paired-sequences.
+Read in 61671 paired-sequences, output 56668 (91.9%) filtered paired-sequences.
+Read in 63632 paired-sequences, output 59192 (93%) filtered paired-sequences.
+Read in 55114 paired-sequences, output 51208 (92.9%) filtered paired-sequences.
+Read in 53928 paired-sequences, output 52235 (96.9%) filtered paired-sequences.
+Read in 59843 paired-sequences, output 55722 (93.1%) filtered paired-sequences.
+Read in 61968 paired-sequences, output 57294 (92.5%) filtered paired-sequences.
+Read in 53001 paired-sequences, output 51210 (96.6%) filtered paired-sequences.
+Read in 75478 paired-sequences, output 69449 (92%) filtered paired-sequences.
+Read in 38380 paired-sequences, output 35667 (92.9%) filtered paired-sequences.
+Read in 42351 paired-sequences, output 39532 (93.3%) filtered paired-sequences.
+Read in 28061 paired-sequences, output 27252 (97.1%) filtered paired-sequences.
+Read in 37384 paired-sequences, output 34410 (92%) filtered paired-sequences.
+Read in 37866 paired-sequences, output 35242 (93.1%) filtered paired-sequences.
+Read in 36561 paired-sequences, output 34058 (93.2%) filtered paired-sequences.
+Read in 31940 paired-sequences, output 31007 (97.1%) filtered paired-sequences.
+Read in 38215 paired-sequences, output 35175 (92%) filtered paired-sequences.
+Read in 51779 paired-sequences, output 51043 (98.6%) filtered paired-sequences.
+Read in 48299 paired-sequences, output 47562 (98.5%) filtered paired-sequences.
+Read in 49340 paired-sequences, output 48647 (98.6%) filtered paired-sequences.
+Read in 46601 paired-sequences, output 46029 (98.8%) filtered paired-sequences.
+Read in 47503 paired-sequences, output 46860 (98.6%) filtered paired-sequences.
+Read in 53565 paired-sequences, output 52776 (98.5%) filtered paired-sequences.
+Read in 52771 paired-sequences, output 52005 (98.5%) filtered paired-sequences.
+Read in 47684 paired-sequences, output 47034 (98.6%) filtered paired-sequences.
+Read in 50822 paired-sequences, output 50098 (98.6%) filtered paired-sequences.
+Read in 58556 paired-sequences, output 57613 (98.4%) filtered paired-sequences.
+Read in 46898 paired-sequences, output 43752 (93.3%) filtered paired-sequences.
+Read in 50029 paired-sequences, output 49391 (98.7%) filtered paired-sequences.
+Read in 43923 paired-sequences, output 40935 (93.2%) filtered paired-sequences.
+Read in 40157 paired-sequences, output 37396 (93.1%) filtered paired-sequences.
+Read in 30394 paired-sequences, output 30051 (98.9%) filtered paired-sequences.
+Read in 35703 paired-sequences, output 35363 (99%) filtered paired-sequences.
+Read in 53278 paired-sequences, output 52689 (98.9%) filtered paired-sequences.
+Read in 42433 paired-sequences, output 42011 (99%) filtered paired-sequences.
+Read in 53766 paired-sequences, output 53251 (99%) filtered paired-sequences.
+Read in 50952 paired-sequences, output 50384 (98.9%) filtered paired-sequences.
+Read in 36583 paired-sequences, output 36239 (99.1%) filtered paired-sequences.
+Read in 30343 paired-sequences, output 29387 (96.8%) filtered paired-sequences.
+Read in 45177 paired-sequences, output 44711 (99%) filtered paired-sequences.
+Read in 34469 paired-sequences, output 34044 (98.8%) filtered paired-sequences.
+Read in 50511 paired-sequences, output 49962 (98.9%) filtered paired-sequences.
+Read in 53284 paired-sequences, output 52786 (99.1%) filtered paired-sequences.
+Read in 42970 paired-sequences, output 42555 (99%) filtered paired-sequences.
+Read in 28214 paired-sequences, output 27872 (98.8%) filtered paired-sequences.
+Read in 57619 paired-sequences, output 57141 (99.2%) filtered paired-sequences.
+Read in 57178 paired-sequences, output 56648 (99.1%) filtered paired-sequences.
+Read in 62395 paired-sequences, output 61616 (98.8%) filtered paired-sequences.
+Read in 48907 paired-sequences, output 48253 (98.7%) filtered paired-sequences.
+Read in 44537 paired-sequences, output 41114 (92.3%) filtered paired-sequences.
+Read in 36979 paired-sequences, output 34450 (93.2%) filtered paired-sequences.
+Read in 38658 paired-sequences, output 37548 (97.1%) filtered paired-sequences.
+Read in 50443 paired-sequences, output 46879 (92.9%) filtered paired-sequences.
+Read in 43904 paired-sequences, output 40769 (92.9%) filtered paired-sequences.
+Read in 43084 paired-sequences, output 41734 (96.9%) filtered paired-sequences.
+Read in 53841 paired-sequences, output 50195 (93.2%) filtered paired-sequences.
+Read in 44185 paired-sequences, output 41013 (92.8%) filtered paired-sequences.
+Read in 45005 paired-sequences, output 43685 (97.1%) filtered paired-sequences.
+Read in 60564 paired-sequences, output 55609 (91.8%) filtered paired-sequences.
+Read in 53521 paired-sequences, output 49700 (92.9%) filtered paired-sequences.
+Read in 48612 paired-sequences, output 45075 (92.7%) filtered paired-sequences.
+Read in 47578 paired-sequences, output 46150 (97%) filtered paired-sequences.
+Read in 67466 paired-sequences, output 62132 (92.1%) filtered paired-sequences.
+Read in 47613 paired-sequences, output 44282 (93%) filtered paired-sequences.
+Read in 44551 paired-sequences, output 41307 (92.7%) filtered paired-sequences.
+Read in 42257 paired-sequences, output 40971 (97%) filtered paired-sequences.
+Read in 57967 paired-sequences, output 53359 (92.1%) filtered paired-sequences.
+Read in 44916 paired-sequences, output 41716 (92.9%) filtered paired-sequences.
+Read in 53923 paired-sequences, output 49652 (92.1%) filtered paired-sequences.
+Read in 55596 paired-sequences, output 51667 (92.9%) filtered paired-sequences.
+Read in 59158 paired-sequences, output 54841 (92.7%) filtered paired-sequences.
+Read in 45036 paired-sequences, output 43606 (96.8%) filtered paired-sequences.
+Read in 69264 paired-sequences, output 63811 (92.1%) filtered paired-sequences.
+Read in 55988 paired-sequences, output 52106 (93.1%) filtered paired-sequences.
+Read in 55814 paired-sequences, output 51738 (92.7%) filtered paired-sequences.
+Read in 56805 paired-sequences, output 54981 (96.8%) filtered paired-sequences.
+Read in 71073 paired-sequences, output 65436 (92.1%) filtered paired-sequences.
+Read in 58072 paired-sequences, output 53989 (93%) filtered paired-sequences.
+Read in 50630 paired-sequences, output 47033 (92.9%) filtered paired-sequences.
+Read in 52120 paired-sequences, output 50412 (96.7%) filtered paired-sequences.
+Read in 69854 paired-sequences, output 64465 (92.3%) filtered paired-sequences.
+Read in 55441 paired-sequences, output 51457 (92.8%) filtered paired-sequences.
+Read in 51424 paired-sequences, output 47683 (92.7%) filtered paired-sequences.
+Read in 49662 paired-sequences, output 48008 (96.7%) filtered paired-sequences.
+Read in 67049 paired-sequences, output 61690 (92%) filtered paired-sequences.
+Read in 63484 paired-sequences, output 59029 (93%) filtered paired-sequences.
+Read in 56000 paired-sequences, output 51837 (92.6%) filtered paired-sequences.
+Read in 42276 paired-sequences, output 40921 (96.8%) filtered paired-sequences.
+Read in 75994 paired-sequences, output 69930 (92%) filtered paired-sequences.
+Read in 58391 paired-sequences, output 54272 (92.9%) filtered paired-sequences.
+Read in 57881 paired-sequences, output 53658 (92.7%) filtered paired-sequences.
+Read in 48880 paired-sequences, output 48250 (98.7%) filtered paired-sequences.
+Read in 50023 paired-sequences, output 49337 (98.6%) filtered paired-sequences.
+Read in 59624 paired-sequences, output 58910 (98.8%) filtered paired-sequences.
+Read in 54215 paired-sequences, output 53536 (98.7%) filtered paired-sequences.
+Read in 57720 paired-sequences, output 56918 (98.6%) filtered paired-sequences.
+Read in 59450 paired-sequences, output 58644 (98.6%) filtered paired-sequences.
+Read in 43238 paired-sequences, output 42741 (98.9%) filtered paired-sequences.
+Read in 56193 paired-sequences, output 55536 (98.8%) filtered paired-sequences.
+Read in 62884 paired-sequences, output 62043 (98.7%) filtered paired-sequences.
+Read in 46318 paired-sequences, output 45715 (98.7%) filtered paired-sequences.
+Read in 48048 paired-sequences, output 47472 (98.8%) filtered paired-sequences.
+Read in 50823 paired-sequences, output 50187 (98.7%) filtered paired-sequences.
+Read in 45184 paired-sequences, output 44500 (98.5%) filtered paired-sequences.
+Read in 45907 paired-sequences, output 45265 (98.6%) filtered paired-sequences.
+Read in 48565 paired-sequences, output 47858 (98.5%) filtered paired-sequences.
+Read in 47505 paired-sequences, output 46871 (98.7%) filtered paired-sequences.
+Read in 42236 paired-sequences, output 41605 (98.5%) filtered paired-sequences.
+Read in 42015 paired-sequences, output 41440 (98.6%) filtered paired-sequences.
+Read in 53168 paired-sequences, output 52396 (98.5%) filtered paired-sequences.
+Read in 48789 paired-sequences, output 48053 (98.5%) filtered paired-sequences.
+Read in 43287 paired-sequences, output 42645 (98.5%) filtered paired-sequences.
+Read in 43705 paired-sequences, output 43136 (98.7%) filtered paired-sequences.
+Read in 43187 paired-sequences, output 42570 (98.6%) filtered paired-sequences.
+Read in 52946 paired-sequences, output 52231 (98.6%) filtered paired-sequences.
+Read in 58895 paired-sequences, output 58028 (98.5%) filtered paired-sequences.
+Read in 59436 paired-sequences, output 58592 (98.6%) filtered paired-sequences.
+Read in 63367 paired-sequences, output 62407 (98.5%) filtered paired-sequences.
+Read in 45842 paired-sequences, output 45192 (98.6%) filtered paired-sequences.
+Read in 47980 paired-sequences, output 47292 (98.6%) filtered paired-sequences.
+Read in 53374 paired-sequences, output 52651 (98.6%) filtered paired-sequences.
+Read in 52243 paired-sequences, output 51496 (98.6%) filtered paired-sequences.
+Read in 47579 paired-sequences, output 46913 (98.6%) filtered paired-sequences.
+Read in 59721 paired-sequences, output 58882 (98.6%) filtered paired-sequences.
+Read in 60004 paired-sequences, output 59180 (98.6%) filtered paired-sequences.
+Read in 63524 paired-sequences, output 62570 (98.5%) filtered paired-sequences.
+Read in 60690 paired-sequences, output 59888 (98.7%) filtered paired-sequences.
+Read in 60024 paired-sequences, output 59210 (98.6%) filtered paired-sequences.
+Read in 64420 paired-sequences, output 63547 (98.6%) filtered paired-sequences.
+Read in 57378 paired-sequences, output 56560 (98.6%) filtered paired-sequences.
+
+过滤保留 reads:
+            reads.in reads.out
+SRR28435899    48401     47784
+SRR28435900    52581     51827
+SRR28435901    57276     56371
+SRR28435902    55451     54681
+SRR28435903    65566     64643
+中位保留率: 97.8%
+106349258 total bases in 433734 reads from 7 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+Error rates could not be estimated (this is usually because of very few reads).
+Error in getErrors(err, enforce = TRUE) : Error matrix is NULL.
+Calls: learnErrors -> dada -> getErrors
+Execution halted

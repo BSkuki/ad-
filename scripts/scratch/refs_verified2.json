@@ -1,0 +1,4407 @@
+[
+ {
+  "id": "31460832",
+  "source": "MED",
+  "pmid": "31460832",
+  "doi": "10.1152/physrev.00018.2018",
+  "title": "The Microbiota-Gut-Brain Axis.",
+  "authorString": "Cryan JF, O'Riordan KJ, Cowan CSM, Sandhu KV, Bastiaanssen TFS, Boehme M, Codagnone MG, Cussotto S, Fulling C, Golubeva AV, Guzzetta KE, Jaggar M, Long-Smith CM, Lyte JM, Martin JA, Molinero-Perez A, Moloney G, Morelli E, Morillas E, O'Connor R, Cruz-Pereira JS, Peterson VL, Rea K, Ritz NL, Sherwin E, Spichak S, Teichman EM, van de Wouw M, Ventura-Silva AP, Wallace-Fitzsimons SE, Hyland N, Clarke G, Dinan TG.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Cryan JF",
+     "lastName": "Cryan",
+     "firstName": "John F",
+     "initials": "JF",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-5887-2723"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "O'Riordan KJ",
+     "lastName": "O'Riordan",
+     "firstName": "Kenneth J",
+     "initials": "KJ",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0081-6010"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Cowan CSM",
+     "lastName": "Cowan",
+     "firstName": "Caitlin S M",
+     "initials": "CSM",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-2959-1380"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Sandhu KV",
+     "lastName": "Sandhu",
+     "firstName": "Kiran V",
+     "initials": "KV",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Bastiaanssen TFS",
+     "lastName": "Bastiaanssen",
+     "firstName": "Thomaz F S",
+     "initials": "TFS",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Boehme M",
+     "lastName": "Boehme",
+     "firstName": "Marcus",
+     "initials": "M",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-5678-8226"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Codagnone MG",
+     "lastName": "Codagnone",
+     "firstName": "Martin G",
+     "initials": "MG",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-8266-940X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Cussotto S",
+     "lastName": "Cussotto",
+     "firstName": "Sofia",
+     "initials": "S",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-2479-6985"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Fulling C",
+     "lastName": "Fulling",
+     "firstName": "Christine",
+     "initials": "C",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Golubeva AV",
+     "lastName": "Golubeva",
+     "firstName": "Anna V",
+     "initials": "AV",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0112-6951"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Guzzetta KE",
+     "lastName": "Guzzetta",
+     "firstName": "Katherine E",
+     "initials": "KE",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-2142-2902"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Jaggar M",
+     "lastName": "Jaggar",
+     "firstName": "Minal",
+     "initials": "M",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Long-Smith CM",
+     "lastName": "Long-Smith",
+     "firstName": "Caitriona M",
+     "initials": "CM",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lyte JM",
+     "lastName": "Lyte",
+     "firstName": "Joshua M",
+     "initials": "JM",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-1679-6854"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Martin JA",
+     "lastName": "Martin",
+     "firstName": "Jason A",
+     "initials": "JA",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-8194-4297"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Molinero-Perez A",
+     "lastName": "Molinero-Perez",
+     "firstName": "Alicia",
+     "initials": "A",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Moloney G",
+     "lastName": "Moloney",
+     "firstName": "Gerard",
+     "initials": "G",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-3672-1390"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Morelli E",
+     "lastName": "Morelli",
+     "firstName": "Emanuela",
+     "initials": "E",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Morillas E",
+     "lastName": "Morillas",
+     "firstName": "Enrique",
+     "initials": "E",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "O'Connor R",
+     "lastName": "O'Connor",
+     "firstName": "Rory",
+     "initials": "R",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Cruz-Pereira JS",
+     "lastName": "Cruz-Pereira",
+     "firstName": "Joana S",
+     "initials": "JS",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Peterson VL",
+     "lastName": "Peterson",
+     "firstName": "Veronica L",
+     "initials": "VL",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-7011-1775"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Rea K",
+     "lastName": "Rea",
+     "firstName": "Kieran",
+     "initials": "K",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-7631-1305"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Ritz NL",
+     "lastName": "Ritz",
+     "firstName": "Nathaniel L",
+     "initials": "NL",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Sherwin E",
+     "lastName": "Sherwin",
+     "firstName": "Eoin",
+     "initials": "E",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Spichak S",
+     "lastName": "Spichak",
+     "firstName": "Simon",
+     "initials": "S",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-1226-5527"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Teichman EM",
+     "lastName": "Teichman",
+     "firstName": "Emily M",
+     "initials": "EM",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-1336-0999"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "van de Wouw M",
+     "lastName": "van de Wouw",
+     "firstName": "Marcel",
+     "initials": "M",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-2607-314X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Ventura-Silva AP",
+     "lastName": "Ventura-Silva",
+     "firstName": "Ana Paula",
+     "initials": "AP",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Wallace-Fitzsimons SE",
+     "lastName": "Wallace-Fitzsimons",
+     "firstName": "Shauna E",
+     "initials": "SE",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Hyland N",
+     "lastName": "Hyland",
+     "firstName": "Niall",
+     "initials": "N",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0060-7390"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Clarke G",
+     "lastName": "Clarke",
+     "firstName": "Gerard",
+     "initials": "G",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-9771-3979"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Dinan TG",
+     "lastName": "Dinan",
+     "firstName": "Timothy G",
+     "initials": "TG",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0001-5887-2723"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-7011-1775"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-7631-1305"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-8194-4297"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-8266-940X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-9771-3979"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-1679-6854"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-2142-2902"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-2479-6985"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-2607-314X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-2959-1380"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-3672-1390"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-5678-8226"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0060-7390"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0081-6010"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0112-6951"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-1226-5527"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-1336-0999"
+    }
+   ]
+  },
+  "journalInfo": {
+   "issue": "4",
+   "volume": "99",
+   "journalIssueId": 2839583,
+   "dateOfPublication": "2019 Oct",
+   "monthOfPublication": 10,
+   "yearOfPublication": 2019,
+   "journal": {
+    "medlineAbbreviation": "Physiol Rev",
+    "title": "Physiological reviews",
+    "essn": "1522-1210",
+    "issn": "0031-9333",
+    "isoabbreviation": "Physiol Rev",
+    "nlmid": "0231714"
+   },
+   "printPublicationDate": "2019-10-01"
+  },
+  "pubYear": "2019",
+  "pageInfo": "1877-2013",
+  "abstractText": "The importance of the gut-brain axis in maintaining homeostasis has long been appreciated. However, the past 15 yr have seen the emergence of the microbiota (the trillions of microorganisms within and on our bodies) as one of the key regulators of gut-brain function and has led to the appreciation of the importance of a distinct microbiota-gut-brain axis. This axis is gaining ever more traction in fields investigating the biological and physiological basis of psychiatric, neurodevelopmental, age-related, and neurodegenerative disorders. The microbiota and the brain communicate with each other via various routes including the immune system, tryptophan metabolism, the vagus nerve and the enteric nervous system, involving microbial metabolites such as short-chain fatty acids, branched chain amino acids, and peptidoglycans. Many factors can influence microbiota composition in early life, including infection, mode of birth delivery, use of antibiotic medications, the nature of nutritional provision, environmental stressors, and host genetics. At the other extreme of life, microbial diversity diminishes with aging. Stress, in particular, can significantly impact the microbiota-gut-brain axis at all stages of life. Much recent work has implicated the gut microbiota in many conditions including autism, anxiety, obesity, schizophrenia, Parkinson's disease, and Alzheimer's disease. Animal models have been paramount in linking the regulation of fundamental neural processes, such as neurogenesis and myelination, to microbiome activation of microglia. Moreover, translational human studies are ongoing and will greatly enhance the field. Future studies will focus on understanding the mechanisms underlying the microbiota-gut-brain axis and attempt to elucidate microbial-based intervention and therapeutic strategies for neuropsychiatric disorders.",
+  "affiliation": "APC Microbiome Ireland, University College Cork, Cork, Ireland; Department of Anatomy and Neuroscience, University College Cork, Cork, Ireland; Department of Psychiatry and Neurobehavioural Science, University College Cork, Cork, Ireland; and Department of Physiology, University College Cork, Cork, Ireland.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+   "pubType": [
+    "Research Support, Non-U.S. Gov't",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "Science Foundation Ireland (SFI)",
+     "grantId": "SFI/12/RC/2273",
+     "orderIn": 0
+    }
+   ]
+  },
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Intestines",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "IM",
+        "qualifierName": "immunology"
+       },
+       {
+        "majorTopic_YN": "Y",
+        "abbreviation": "MI",
+        "qualifierName": "microbiology"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Brain",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "IM",
+        "qualifierName": "immunology"
+       },
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "ME",
+        "qualifierName": "metabolism"
+       },
+       {
+        "majorTopic_YN": "Y",
+        "abbreviation": "MI",
+        "qualifierName": "microbiology"
+       },
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "PP",
+        "qualifierName": "physiopathology"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Enteric Nervous System",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "ME",
+        "qualifierName": "metabolism"
+       },
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "MI",
+        "qualifierName": "microbiology"
+       },
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "PP",
+        "qualifierName": "physiopathology"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Animals"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Humans"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Bacteria",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "IM",
+        "qualifierName": "immunology"
+       },
+       {
+        "majorTopic_YN": "Y",
+        "abbreviation": "ME",
+        "qualifierName": "metabolism"
+       },
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "PY",
+        "qualifierName": "pathogenicity"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Brain Diseases",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "ME",
+        "qualifierName": "metabolism"
+       },
+       {
+        "majorTopic_YN": "Y",
+        "abbreviation": "MI",
+        "qualifierName": "microbiology"
+       },
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "PP",
+        "qualifierName": "physiopathology"
+       },
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "PX",
+        "qualifierName": "psychology"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Risk Factors"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Behavior"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Age Factors"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Neuroimmunomodulation"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Aging"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Neuronal Plasticity"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Host-Pathogen Interactions"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Dysbiosis"
+    },
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "Gastrointestinal Microbiome"
+    }
+   ]
+  },
+  "keywordList": {
+   "keyword": [
+    "Stress",
+    "Microbiome",
+    "Neurogastroenterology",
+    "Brain-gut",
+    "Second Brain"
+   ]
+  },
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1152/physrev.00018.2018"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 3982,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "N",
+  "hasData": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-10-28",
+  "dateOfCreation": "2019-08-29",
+  "dateOfRevision": "2022-01-12",
+  "firstPublicationDate": "2019-10-01",
+  "firstIndexDate": "2019-08-29",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "33731896",
+  "source": "MED",
+  "pmid": "33731896",
+  "pmcid": "PMC8366577",
+  "fullTextIdList": {
+   "fullTextId": [
+    "PMC8366577"
+   ]
+  },
+  "doi": "10.1038/s42255-021-00377-9",
+  "title": "Author Correction: Gut microbiome pattern reflects healthy ageing and predicts survival in humans.",
+  "authorString": "Wilmanski T, Diener C, Rappaport N, Patwardhan S, Wiedrick J, Lapidus J, Earls JC, Zimmer A, Glusman G, Robinson M, Yurkovich JT, Kado DM, Cauley JA, Zmuda J, Lane NE, Magis AT, Lovejoy JC, Hood L, Gibbons SM, Orwoll ES, Price ND.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Wilmanski T",
+     "lastName": "Wilmanski",
+     "firstName": "Tomasz",
+     "initials": "T",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-1059-073X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Diener C",
+     "lastName": "Diener",
+     "firstName": "Christian",
+     "initials": "C",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-7476-0868"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Rappaport N",
+     "lastName": "Rappaport",
+     "firstName": "Noa",
+     "initials": "N",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-8643-2055"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Patwardhan S",
+     "lastName": "Patwardhan",
+     "firstName": "Sushmita",
+     "initials": "S",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Wiedrick J",
+     "lastName": "Wiedrick",
+     "firstName": "Jack",
+     "initials": "J",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Oregon Health and Science University, Portland, OR, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lapidus J",
+     "lastName": "Lapidus",
+     "firstName": "Jodi",
+     "initials": "J",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Oregon Health and Science University, Portland, OR, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Earls JC",
+     "lastName": "Earls",
+     "firstName": "John C",
+     "initials": "JC",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       },
+       {
+        "affiliation": "Onegevity Health, New York, NY, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Zimmer A",
+     "lastName": "Zimmer",
+     "firstName": "Anat",
+     "initials": "A",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Glusman G",
+     "lastName": "Glusman",
+     "firstName": "Gustavo",
+     "initials": "G",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-8060-5955"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Robinson M",
+     "lastName": "Robinson",
+     "firstName": "Max",
+     "initials": "M",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0878-114X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Yurkovich JT",
+     "lastName": "Yurkovich",
+     "firstName": "James T",
+     "initials": "JT",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-9403-509X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Kado DM",
+     "lastName": "Kado",
+     "firstName": "Deborah M",
+     "initials": "DM",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Herbert Wertheim School of Public Health and Human Longevity Science at UCSD and Department of Medicine, University of California, San Diego School of Medicine, La Jolla, CA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Cauley JA",
+     "lastName": "Cauley",
+     "firstName": "Jane A",
+     "initials": "JA",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Epidemiology, University of Pittsburgh, Pittsburgh, PA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Zmuda J",
+     "lastName": "Zmuda",
+     "firstName": "Joseph",
+     "initials": "J",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Epidemiology, University of Pittsburgh, Pittsburgh, PA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lane NE",
+     "lastName": "Lane",
+     "firstName": "Nancy E",
+     "initials": "NE",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Center for Musculoskeletal Health, Department of Internal Medicine, University of California Davis Medical Center, Sacramento, CA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Magis AT",
+     "lastName": "Magis",
+     "firstName": "Andrew T",
+     "initials": "AT",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0576-677X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lovejoy JC",
+     "lastName": "Lovejoy",
+     "firstName": "Jennifer C",
+     "initials": "JC",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       },
+       {
+        "affiliation": "Lifestyle Medicine Institute, Redlands, CA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Hood L",
+     "lastName": "Hood",
+     "firstName": "Leroy",
+     "initials": "L",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Gibbons SM",
+     "lastName": "Gibbons",
+     "firstName": "Sean M",
+     "initials": "SM",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-8724-7916"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA. sgibbons@isbscience.org."
+       },
+       {
+        "affiliation": "eScience Institute, University of Washington, Seattle, WA, USA. sgibbons@isbscience.org."
+       },
+       {
+        "affiliation": "Department of Bioengineering, University of Washington, Seattle, WA, USA. sgibbons@isbscience.org."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Orwoll ES",
+     "lastName": "Orwoll",
+     "firstName": "Eric S",
+     "initials": "ES",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-8520-7355"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Oregon Health and Science University, Portland, OR, USA. orwoll@ohsu.edu."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Price ND",
+     "lastName": "Price",
+     "firstName": "Nathan D",
+     "initials": "ND",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-4157-0267"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA. nprice@isbscience.org."
+       },
+       {
+        "affiliation": "Onegevity Health, New York, NY, USA. nprice@isbscience.org."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0001-8060-5955"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-8643-2055"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-4157-0267"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-7476-0868"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-8520-7355"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-8724-7916"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-9403-509X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0576-677X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0878-114X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-1059-073X"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics"
+   ]
+  },
+  "journalInfo": {
+   "issue": "4",
+   "volume": "3",
+   "journalIssueId": 3155209,
+   "dateOfPublication": "2021 Apr",
+   "monthOfPublication": 4,
+   "yearOfPublication": 2021,
+   "journal": {
+    "medlineAbbreviation": "Nat Metab",
+    "title": "Nature metabolism",
+    "essn": "2522-5812",
+    "issn": "2522-5812",
+    "isoabbreviation": "Nat Metab",
+    "nlmid": "101736592"
+   },
+   "printPublicationDate": "2021-04-01"
+  },
+  "pubYear": "2021",
+  "pageInfo": "586",
+  "affiliation": "Institute for Systems Biology, Seattle, WA, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+   "pubType": [
+    "Published Erratum",
+    "correction"
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "UH3 AG064706",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042143",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042145",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042124",
+     "orderIn": 0
+    },
+    {
+     "agency": "NCATS NIH HHS",
+     "acronym": "TR",
+     "grantId": "UL1 TR002369",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "R01 AG066671",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIAMS NIH HHS",
+     "acronym": "AR",
+     "grantId": "R01 AR061445",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG027810",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042139",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U19 AG023122",
+     "orderIn": 0
+    },
+    {
+     "agency": "NCATS NIH HHS",
+     "acronym": "TR",
+     "grantId": "UL1 TR000128",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042140",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042168",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "R56 AG061085",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIAMS NIH HHS",
+     "acronym": "AR",
+     "grantId": "U01 AR066160",
+     "orderIn": 0
+    }
+   ]
+  },
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1038/s42255-021-00377-9"
+    },
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "html",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC8366577"
+    },
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "pdf",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC8366577?pdf=render"
+    },
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1038/s42255-021-00377-9"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "MED",
+     "id": "33619379",
+     "reference": "Nat Metab. 2021 Feb;3(2):274-286. doi: 10.1038/s42255-021-00348-0.",
+     "type": "Erratum for",
+     "orderIn": 1
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "citedByCount": 7,
+  "hasReferences": "N",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "Y",
+  "hasData": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1727097",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-03-18",
+  "dateOfRevision": "2026-03-07",
+  "firstPublicationDate": "2021-04-01",
+  "firstIndexDate": "2021-03-19",
+  "fullTextReceivedDate": "2021-08-18",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "33619379",
+  "source": "MED",
+  "pmid": "33619379",
+  "pmcid": "PMC8169080",
+  "fullTextIdList": {
+   "fullTextId": [
+    "PMC8169080"
+   ]
+  },
+  "doi": "10.1038/s42255-021-00348-0",
+  "title": "Gut microbiome pattern reflects healthy ageing and predicts survival in humans.",
+  "authorString": "Wilmanski T, Diener C, Rappaport N, Patwardhan S, Wiedrick J, Lapidus J, Earls JC, Zimmer A, Glusman G, Robinson M, Yurkovich JT, Kado DM, Cauley JA, Zmuda J, Lane NE, Magis AT, Lovejoy JC, Hood L, Gibbons SM, Orwoll ES, Price ND.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Wilmanski T",
+     "lastName": "Wilmanski",
+     "firstName": "Tomasz",
+     "initials": "T",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-1059-073X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Diener C",
+     "lastName": "Diener",
+     "firstName": "Christian",
+     "initials": "C",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-7476-0868"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Rappaport N",
+     "lastName": "Rappaport",
+     "firstName": "Noa",
+     "initials": "N",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-8643-2055"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Patwardhan S",
+     "lastName": "Patwardhan",
+     "firstName": "Sushmita",
+     "initials": "S",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Wiedrick J",
+     "lastName": "Wiedrick",
+     "firstName": "Jack",
+     "initials": "J",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Oregon Health and Science University, Portland, OR, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lapidus J",
+     "lastName": "Lapidus",
+     "firstName": "Jodi",
+     "initials": "J",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Oregon Health and Science University, Portland, OR, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Earls JC",
+     "lastName": "Earls",
+     "firstName": "John C",
+     "initials": "JC",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       },
+       {
+        "affiliation": "Onegevity Health, New York, NY, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Zimmer A",
+     "lastName": "Zimmer",
+     "firstName": "Anat",
+     "initials": "A",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Glusman G",
+     "lastName": "Glusman",
+     "firstName": "Gustavo",
+     "initials": "G",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-8060-5955"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Robinson M",
+     "lastName": "Robinson",
+     "firstName": "Max",
+     "initials": "M",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0878-114X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Yurkovich JT",
+     "lastName": "Yurkovich",
+     "firstName": "James T",
+     "initials": "JT",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-9403-509X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Kado DM",
+     "lastName": "Kado",
+     "firstName": "Deborah M",
+     "initials": "DM",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-2582-5573"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Herbert Wertheim School of Public Health and Human Longevity Science at UCSD and Department of Medicine, University of California, San Diego School of Medicine, La Jolla, CA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Cauley JA",
+     "lastName": "Cauley",
+     "firstName": "Jane A",
+     "initials": "JA",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Epidemiology, University of Pittsburgh, Pittsburgh, PA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Zmuda J",
+     "lastName": "Zmuda",
+     "firstName": "Joseph",
+     "initials": "J",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Epidemiology, University of Pittsburgh, Pittsburgh, PA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lane NE",
+     "lastName": "Lane",
+     "firstName": "Nancy E",
+     "initials": "NE",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Center for Musculoskeletal Health, Department of Internal Medicine, University of California Davis Medical Center, Sacramento, CA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Magis AT",
+     "lastName": "Magis",
+     "firstName": "Andrew T",
+     "initials": "AT",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0576-677X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lovejoy JC",
+     "lastName": "Lovejoy",
+     "firstName": "Jennifer C",
+     "initials": "JC",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       },
+       {
+        "affiliation": "Lifestyle Medicine Institute, Redlands, CA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Hood L",
+     "lastName": "Hood",
+     "firstName": "Leroy",
+     "initials": "L",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Gibbons SM",
+     "lastName": "Gibbons",
+     "firstName": "Sean M",
+     "initials": "SM",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-8724-7916"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA. sgibbons@isbscience.org."
+       },
+       {
+        "affiliation": "eScience Institute, University of Washington, Seattle, WA, USA. sgibbons@isbscience.org."
+       },
+       {
+        "affiliation": "Department of Bioengineering, University of Washington, Seattle, WA, USA. sgibbons@isbscience.org."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Orwoll ES",
+     "lastName": "Orwoll",
+     "firstName": "Eric S",
+     "initials": "ES",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-8520-7355"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Oregon Health and Science University, Portland, OR, USA. orwoll@ohsu.edu."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Price ND",
+     "lastName": "Price",
+     "firstName": "Nathan D",
+     "initials": "ND",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-4157-0267"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute for Systems Biology, Seattle, WA, USA. nprice@isbscience.org."
+       },
+       {
+        "affiliation": "Onegevity Health, New York, NY, USA. nprice@isbscience.org."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0001-8060-5955"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-8643-2055"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-2582-5573"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-4157-0267"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-7476-0868"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-8520-7355"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-8724-7916"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-9403-509X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0576-677X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0878-114X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-1059-073X"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics",
+    "supporting_data",
+    "recommended_reviews"
+   ]
+  },
+  "journalInfo": {
+   "issue": "2",
+   "volume": "3",
+   "journalIssueId": 3117488,
+   "dateOfPublication": "2021 Feb",
+   "monthOfPublication": 2,
+   "yearOfPublication": 2021,
+   "journal": {
+    "medlineAbbreviation": "Nat Metab",
+    "title": "Nature metabolism",
+    "essn": "2522-5812",
+    "issn": "2522-5812",
+    "isoabbreviation": "Nat Metab",
+    "nlmid": "101736592"
+   },
+   "printPublicationDate": "2021-02-01"
+  },
+  "pubYear": "2021",
+  "pageInfo": "274-286",
+  "abstractText": "The gut microbiome has important effects on human health, yet its importance in human ageing remains unclear. In the present study, we demonstrate that, starting in mid-to-late adulthood, gut microbiomes become increasingly unique to individuals with age. We leverage three independent cohorts comprising over 9,000 individuals and find that compositional uniqueness is strongly associated with microbially produced amino acid derivatives circulating in the bloodstream. In older age (over ~80 years), healthy individuals show continued microbial drift towards a unique compositional state, whereas this drift is absent in less healthy individuals. The identified microbiome pattern of healthy ageing is characterized by a depletion of core genera found across most humans, primarily Bacteroides. Retaining a high Bacteroides dominance into older age, or having a low gut microbiome uniqueness measure, predicts decreased survival in a 4-year follow-up. Our analysis identifies increasing compositional uniqueness of the gut microbiome as a component of healthy ageing, which is characterized by distinct microbial metabolic outputs in the blood.",
+  "affiliation": "Institute for Systems Biology, Seattle, WA, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "NCATS NIH HHS",
+     "acronym": "TR",
+     "grantId": "UL1 TR002369",
+     "orderIn": 0
+    },
+    {
+     "agency": "U.S. Department of Health &amp; Human Services | NIH | National Institute on Aging",
+     "grantId": "AG042124",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U19 AG023122",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG027810",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042124",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042139",
+     "orderIn": 0
+    },
+    {
+     "agency": "Washington Research Foundation, Institute for Systems Biology",
+     "orderIn": 0
+    },
+    {
+     "agency": "U.S. Department of Health &amp; Human Services | NIH | National Institute on Aging",
+     "grantId": "5U19AG023122-13",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042143",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042145",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIAMS NIH HHS",
+     "acronym": "AR",
+     "grantId": "U01 AR066160",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042140",
+     "orderIn": 0
+    },
+    {
+     "agency": "NCATS NIH HHS",
+     "acronym": "TR",
+     "grantId": "UL1 TR000128",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIAMS NIH HHS",
+     "acronym": "AR",
+     "grantId": "R01 AR061445",
+     "orderIn": 0
+    },
+    {
+     "agency": "U.S. Department of Health &amp; Human Services | NIH | National Institute on Aging",
+     "grantId": "2U19AG023122-11A1",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "U01 AG042168",
+     "orderIn": 0
+    },
+    {
+     "agency": "NIA NIH HHS",
+     "acronym": "AG",
+     "grantId": "UH3 AG064706",
+     "orderIn": 0
+    },
+    {
+     "agency": "M.J. Murdock Charitable Trust",
+     "orderIn": 0
+    }
+   ]
+  },
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Humans"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Bacteroides",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "ME",
+        "qualifierName": "metabolism"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Amino Acids",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "BL",
+        "qualifierName": "blood"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Survival Analysis"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Cohort Studies"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Predictive Value of Tests"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Life Style"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Adolescent"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Adult"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Aged"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Aged, 80 and over"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Middle Aged"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Female"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Male"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Metabolomics"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Young Adult"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Gastrointestinal Microbiome",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "Y",
+        "abbreviation": "PH",
+        "qualifierName": "physiology"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Healthy Aging",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "Y",
+        "abbreviation": "PH",
+        "qualifierName": "physiology"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "chemicalList": {
+   "chemical": [
+    {
+     "name": "Amino Acids",
+     "registryNumber": "0"
+    }
+   ]
+  },
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "pdf",
+     "site": "Unpaywall",
+     "url": "https://escholarship.org/uc/item/1v17k86j"
+    },
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1038/s42255-021-00348-0"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "html",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC8169080"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "pdf",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC8169080?pdf=render"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "MED",
+     "id": "33731896",
+     "reference": "Nat Metab. 2021 Apr;3(4):586. doi: 10.1038/s42255-021-00377-9.",
+     "type": "Erratum in",
+     "orderIn": 1
+    },
+    {
+     "source": "PPR",
+     "id": "PPR115235",
+     "type": "Preprint in",
+     "note": "CrossRef Pre-print loader",
+     "orderIn": 10002
+    }
+   ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "citedByCount": 570,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "Y",
+  "hasData": "Y",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1664974",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+   "accessionType": [
+    "doi"
+   ]
+  },
+  "dateOfCompletion": "2021-03-15",
+  "dateOfCreation": "2021-02-23",
+  "dateOfRevision": "2026-03-07",
+  "electronicPublicationDate": "2021-02-18",
+  "firstPublicationDate": "2021-02-18",
+  "firstIndexDate": "2021-02-24",
+  "fullTextReceivedDate": "2025-02-04",
+  "embargoDate": "2021-08-18",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "42005823",
+  "source": "MED",
+  "pmid": "42005823",
+  "doi": "10.1177/00131644261433236",
+  "title": "Controlling the False Discovery Rate in DIF Detection With e-Values: Evidence From Multidimensional and Testlet Simulations.",
+  "authorString": "Huang S, Goretzko D.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Huang S",
+     "lastName": "Huang",
+     "firstName": "Shan",
+     "initials": "S",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0009-0008-8779-155X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Yew Chung Yew Wah Education Network, Hong Kong SAR, China."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Goretzko D",
+     "lastName": "Goretzko",
+     "firstName": "David",
+     "initials": "D",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Goethe University Frankfurt, Germany."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0009-0008-8779-155X"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics"
+   ]
+  },
+  "journalInfo": {
+   "journalIssueId": 4178753,
+   "dateOfPublication": "2026 Apr",
+   "monthOfPublication": 4,
+   "yearOfPublication": 2026,
+   "journal": {
+    "medlineAbbreviation": "Educ Psychol Meas",
+    "title": "Educational and psychological measurement",
+    "essn": "1552-3888",
+    "issn": "0013-1644",
+    "isoabbreviation": "Educ Psychol Meas",
+    "nlmid": "0372767"
+   },
+   "printPublicationDate": "2026-04-01"
+  },
+  "pubYear": "2026",
+  "pageInfo": "00131644261433236",
+  "abstractText": "This study presents the first application of e-value-based false discovery rate (FDR) control to Differential Item Functioning (DIF) detection, addressing long-standing limitations of <i>p</i>-value-based approaches when model assumptions are violated-for example, under multidimensionality, local item dependence, or extreme sample sizes. Two comprehensive simulation studies were conducted to evaluate e-BH (the e-value analogue of BH) procedures, using K-fold and Multisplit likelihood-ratio e-values, under (a) multidimensional contamination and (b) testlet-based local dependence. Across both scenarios, e-BH consistently provided stronger and more stable control of Type I error, FDR, and family-wise error rate (FWER) than classical procedures such as Benjamini-Hochberg (BH) and Holm. Even under severe model misspecification, e-BH maintained substantially lower false-positive rates while remaining relatively competitive in terms of Type II error. A key finding concerns sample size: classical <i>p</i>-value methods exhibited inflation of Type I error as N increased, whereas e-BH preserved stable error control due to its model-agnostic calibration. An empirical application using Progress in International Reading Literacy Study (PIRLS) data further demonstrated that e-BH produces a more defensible and operationally sustainable set of DIF flags than traditional approaches. Together, these results establish e-values as a powerful and robust evidential tool for DIF detection in modern assessment contexts.",
+  "affiliation": "Yew Chung Yew Wah Education Network, Hong Kong SAR, China.",
+  "publicationStatus": "aheadofprint",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "Journal Article"
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "JST SPRING",
+     "grantId": "JPMJSP2125",
+     "orderIn": 0
+    }
+   ]
+  },
+  "keywordList": {
+   "keyword": [
+    "Differential Item Functioning",
+    "False Discovery Rate",
+    "Multiple Testing",
+    "Model Misspecification",
+    "E-values"
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1177/00131644261433236"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "PPR",
+     "id": "PPR1167842",
+     "type": "Preprint in",
+     "note": "CrossRef Pre-print loader",
+     "orderIn": 10002
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "N",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "Y",
+  "hasData": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2026-04-20",
+  "dateOfRevision": "2026-04-21",
+  "electronicPublicationDate": "2026-04-16",
+  "firstPublicationDate": "2026-04-16",
+  "firstIndexDate": "2026-04-20",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "PPR1167842",
+  "source": "PPR",
+  "doi": "10.31234/osf.io/dfyp6_v1",
+  "title": "Controlling the False Discovery Rate in DIF Detection with e-Values: Evidence from Multidimensional and Testlet Simulations",
+  "authorString": "HUANG S, Goretzko D.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "HUANG S",
+     "lastName": "HUANG",
+     "firstName": "Shan",
+     "initials": "S",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0009-0008-8779-155X"
+     }
+    },
+    {
+     "fullName": "Goretzko D",
+     "lastName": "Goretzko",
+     "firstName": "David",
+     "initials": "D",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-2730-6347"
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-2730-6347"
+    },
+    {
+     "type": "ORCID",
+     "value": "0009-0008-8779-155X"
+    }
+   ]
+  },
+  "pubYear": "2026",
+  "abstractText": "<p>This study presents the first application of e-value–based false discovery rate (FDR) control to Differential Item Functioning (DIF) detection, addressing long-standing limitations of p-value–based approaches when model assumptions are violated—for example, under multidimensionality, local item dependence, or extreme sample sizes. Two comprehensive simulation studies were conducted to evaluate e-BH (the e-value analogue of BH) procedures, using K-fold and Multisplit likelihood-ratio e-values, under (a) multidimensional contamination and (b) testlet-based local dependence. Across both scenarios, e-BH consistently provided stronger and more stable control of Type I error, FDR, and family-wise error rate (FWER) than classical procedures such as Benjamini–Hochberg (BH) and Holm. Even under severe model misspecification, e-BH maintained substantially lower false-positive rates while remaining relatively competitive in terms of Type II error. A key finding concerns sample size: classical p-value methods exhibited inflation of Type I error as N increased, whereas e-BH preserved stable error control due to its model-agnostic calibration. An empirical application using Progress in International Reading Literacy Study (PIRLS) data further demonstrated that e-BH produces a more defensible and operationally sustainable set of DIF flags than traditional approaches. Together, these results establish e-values as a powerful and robust evidential tool for DIF detection in modern assessment contexts.</p>",
+  "pubTypeList": {
+   "pubType": [
+    "Preprint"
+   ]
+  },
+  "bookOrReportDetails": {
+   "publisher": "PsyArXiv",
+   "yearOfPublication": 2026
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.31234/osf.io/dfyp6_v1"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "MED",
+     "id": "42005823",
+     "reference": "Educational and psychological measurement. 2026 Apr;:00131644261433236",
+     "type": "Preprint of",
+     "note": "CrossRef Pre-print loader",
+     "orderIn": 10001
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "N",
+  "hasTextMinedTerms": "N",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "N",
+  "hasData": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2026-03-20",
+  "firstPublicationDate": "2026-03-18",
+  "firstIndexDate": "2026-03-20",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "PPR1085721",
+  "source": "PPR",
+  "doi": "10.1101/2025.09.12.675837",
+  "title": "A procedure for controlling the false discovery rate of  <i>de novo</i>  peptide sequencing",
+  "authorString": "Sanders J, Noble WS, Keich U.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Sanders J",
+     "lastName": "Sanders",
+     "firstName": "Justin",
+     "initials": "J"
+    },
+    {
+     "fullName": "Noble WS",
+     "lastName": "Noble",
+     "firstName": "William Stafford",
+     "initials": "WS",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-7283-4715"
+     }
+    },
+    {
+     "fullName": "Keich U",
+     "lastName": "Keich",
+     "firstName": "Uri",
+     "initials": "U",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-3209-5011"
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0001-7283-4715"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-3209-5011"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics"
+   ]
+  },
+  "pubYear": "2025",
+  "abstractText": "De novo sequencing is a powerful method for identifying peptides from mass spectrometry proteomics experiments without the use of a protein database. However, applications of  de novo sequencing are currently severely limited by the lack of a reliable procedure for controlling the false discovery rate (FDR). Here, we introduce an FDR control procedure for the  de novo setting which is at least as powerful as database search, give empirical evidence that it is statistically valid, and demonstrate its utility on a set of common  de novo applications.",
+  "pubTypeList": {
+   "pubType": [
+    "Preprint"
+   ]
+  },
+  "bookOrReportDetails": {
+   "publisher": "bioRxiv",
+   "yearOfPublication": 2025
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "U.S. National Science Foundation",
+     "grantId": "2245300",
+     "orderIn": 0
+    }
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1101/2025.09.12.675837"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "Y",
+  "hasData": "N",
+  "license": "cc by",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2025-09-19",
+  "firstPublicationDate": "2025-09-17",
+  "firstIndexDate": "2025-09-19",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "37122134",
+  "source": "MED",
+  "pmid": "37122134",
+  "doi": "10.1177/17407745231169300",
+  "title": "Controlling the false-discovery rate when identifying the subgroup benefiting from treatment.",
+  "authorString": "Schnell PM.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Schnell PM",
+     "lastName": "Schnell",
+     "firstName": "Patrick M",
+     "initials": "PM",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-2343-208X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "College of Public Health, The Ohio State University, Columbus, OH, USA."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-2343-208X"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics"
+   ]
+  },
+  "journalInfo": {
+   "issue": "4",
+   "volume": "20",
+   "journalIssueId": 3602809,
+   "dateOfPublication": "2023 Aug",
+   "monthOfPublication": 8,
+   "yearOfPublication": 2023,
+   "journal": {
+    "medlineAbbreviation": "Clin Trials",
+    "title": "Clinical trials (London, England)",
+    "essn": "1740-7753",
+    "issn": "1740-7745",
+    "isoabbreviation": "Clin Trials",
+    "nlmid": "101197451"
+   },
+   "printPublicationDate": "2023-08-01"
+  },
+  "pubYear": "2023",
+  "pageInfo": "394-404",
+  "abstractText": "One common goal of subgroup analyses is to determine which (if any) types of patients-sets of patients sharing a vector of baseline covariates-benefit from a particular treatment. Many approaches involve testing, implicitly or explicitly, hypotheses about many patient types which are nonexchangeable. Methods of controlling family-wise Type I error rate inflation in such approaches are available. Such methods are designed to control the rate of erroneously declaring at least one type of patient as benefiting and are, therefore, quite conservative. We present a method for instead controlling a weighted false discovery rate in the sense of controlling the expected proportion of patient types declared benefiting, weighted by their population prevalence, which do not in fact benefit from treatment. Such population-weighted false discovery rate control is analogous to maintaining the positive predictive value of a diagnostic test for expected benefit. We minimize power loss by using a resampling approach that accounts for correlation among test statistics corresponding to similar patient types. Simulation studies demonstrate successful control of the weighted false discovery rate by the proposed method, as well as anti-conservativeness in the absence of multiplicity corrections and conservativeness by methods controlling the false discovery rate without accounting for dependent test statistics or controlling the family-wise error rate. An analysis of a clinical trial of an Alzheimer's disease treatment illustrates the approach on real data. Resampling-based methods allow weighted false discovery rate control without unnecessarily sacrificing power when treatment effect estimates are correlated among patient types, and admit useful interpretations in terms of bounding sets and positive predictive value.",
+  "affiliation": "College of Public Health, The Ohio State University, Columbus, OH, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "Journal Article"
+   ]
+  },
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Humans"
+    },
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "Alzheimer Disease",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "DT",
+        "qualifierName": "drug therapy"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Data Interpretation, Statistical"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Computer Simulation"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Clinical Trials as Topic"
+    }
+   ]
+  },
+  "keywordList": {
+   "keyword": [
+    "Monte Carlo",
+    "Subgroup Analysis",
+    "False-discovery Rate",
+    "Nonexchangeability"
+   ]
+  },
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1177/17407745231169300"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 3,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "Y",
+  "hasData": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-07-13",
+  "dateOfCreation": "2023-05-01",
+  "dateOfRevision": "2023-07-18",
+  "electronicPublicationDate": "2023-04-25",
+  "firstPublicationDate": "2023-04-25",
+  "firstIndexDate": "2023-05-01",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "PPR228817",
+  "source": "PPR",
+  "doi": "10.1101/2020.10.20.347278",
+  "title": "Improving power while controlling the false discovery rate when only a subset of peptides are relevant",
+  "authorString": "Lin A, Plubell DL, Keich U, Noble WS.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Lin A",
+     "lastName": "Lin",
+     "firstName": "Andy",
+     "initials": "A",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0072-612X"
+     }
+    },
+    {
+     "fullName": "Plubell DL",
+     "lastName": "Plubell",
+     "firstName": "Deanna",
+     "initials": "DL",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-6580-8073"
+     }
+    },
+    {
+     "fullName": "Keich U",
+     "lastName": "Keich",
+     "firstName": "Uri",
+     "initials": "U",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-3209-5011"
+     }
+    },
+    {
+     "fullName": "Noble WS",
+     "lastName": "Noble",
+     "firstName": "William",
+     "initials": "WS",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-7283-4715"
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0001-7283-4715"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-3209-5011"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-6580-8073"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0072-612X"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics"
+   ]
+  },
+  "pubYear": "2020",
+  "abstractText": "The standard proteomics database search strategy involves searching spectra against a peptide database and estimating the false discovery rate (FDR) of the resulting set of peptide-spectrum matches. One assumption of this protocol is that all the peptides in the database are relevant to the hypothesis being investigated. However, in settings where researchers are interested in a subset of peptides, alternative search and FDR control strategies are needed. Recently, two methods were proposed to address this problem: subset-search and all-sub. We show that both methods fail to control the FDR. For subset-search, this failure is due to the presence of “neighbor” peptides, which are defined as irrelevant peptides with a similar precursor mass and fragmentation spectrum as a relevant peptide. Not considering neighbors compromises the FDR estimate because a spectrum generated by an irrelevant peptide can incorrectly match well to a relevant peptide. Therefore, we have developed a new method, “filter then subsetneighbor search” (FSNS), that accounts for neighbor peptides. We show evidence that FSNS properly controls the FDR when neighbors are present and that FSNS outperforms group-FDR, the only other method able to control the FDR relative to a subset of relevant peptides.",
+  "pubTypeList": {
+   "pubType": [
+    "Preprint"
+   ]
+  },
+  "bookOrReportDetails": {
+   "publisher": "bioRxiv",
+   "yearOfPublication": 2020
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "pdf",
+     "site": "Unpaywall",
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2020/10/21/2020.10.20.347278.full.pdf"
+    },
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1101/2020.10.20.347278"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "Y",
+  "hasData": "N",
+  "license": "cc by-nc",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-10-22",
+  "firstPublicationDate": "2020-10-21",
+  "firstIndexDate": "2020-10-22",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "PPR1281767",
+  "source": "PPR",
+  "doi": "10.64898/2026.07.13.738120",
+  "title": "From Hodgkin-Huxley to Pretrained Neural Inference AI",
+  "authorString": "Zhang Y, Han D, Lv Z, Ren F, Wang Y, Yang Y, Li D, Gu Y.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Zhang Y",
+     "lastName": "Zhang",
+     "firstName": "Yimu",
+     "initials": "Y"
+    },
+    {
+     "fullName": "Han D",
+     "lastName": "Han",
+     "firstName": "Dongqi",
+     "initials": "D"
+    },
+    {
+     "fullName": "Lv Z",
+     "lastName": "Lv",
+     "firstName": "Zhenning",
+     "initials": "Z"
+    },
+    {
+     "fullName": "Ren F",
+     "lastName": "Ren",
+     "firstName": "Fuqing",
+     "initials": "F"
+    },
+    {
+     "fullName": "Wang Y",
+     "lastName": "Wang",
+     "firstName": "Yansen",
+     "initials": "Y"
+    },
+    {
+     "fullName": "Yang Y",
+     "lastName": "Yang",
+     "firstName": "Yang",
+     "initials": "Y"
+    },
+    {
+     "fullName": "Li D",
+     "lastName": "Li",
+     "firstName": "Dongsheng",
+     "initials": "D"
+    },
+    {
+     "fullName": "Gu Y",
+     "lastName": "Gu",
+     "firstName": "Yu",
+     "initials": "Y"
+    }
+   ]
+  },
+  "pubYear": "2026",
+  "abstractText": "High-density probes record from thousands of neurons simultaneously, yet resolving single-neuron identity remains an ill-posed inverse problem. While detailed simulations precisely characterize the biophysical forward process, their utility for interpreting brain signal remains unclear. Here we show that biophysical simulations of population neuronal electrical signals serve as an effective bridge between theory and experiment. By pre-training artificial neural networks exclusively on large-scale synthetic data, we demonstrate robust zero-shot generalization across diverse brain regions, experimental paradigms and species, enabling the accurate inference of single-unit activities and cell-type properties without exposure to real data. Furthermore, uncovering a substantial population of functionally competent but weakly active neurons systematically obscured by conventional heuristics, our framework resolves a long-standing discrepancy regarding ocular dominance in mouse primary visual cortex. These findings establish biophysical simulations as a reference standard, bridging the gap between theoretical understanding and experimental observation through data-driven inference.",
+  "pubTypeList": {
+   "pubType": [
+    "Preprint"
+   ]
+  },
+  "bookOrReportDetails": {
+   "publisher": "bioRxiv",
+   "yearOfPublication": 2026
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.64898/2026.07.13.738120"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "N",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "N",
+  "hasData": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2026-07-21",
+  "firstPublicationDate": "2026-07-20",
+  "firstIndexDate": "2026-07-21",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "42571115",
+  "source": "MED",
+  "pmid": "42571115",
+  "pmcid": "PMC13451467",
+  "fullTextIdList": {
+   "fullTextId": [
+    "PMC13451467"
+   ]
+  },
+  "doi": "10.1007/s11571-026-10522-3",
+  "title": "Acetylcholine enhances deviance detection in Hodgkin-Huxley neuronal networks.",
+  "authorString": "Fang F, Huang ZG, Chao ZC.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Fang F",
+     "lastName": "Fang",
+     "firstName": "Fei",
+     "initials": "F",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Key Laboratory of Biomedical Information Engineering of Ministry of Education, Institute of Health and Rehabilitation Science, School of Life Science and Technology, Xi'an Jiaotong University, Xi'an, 710049 China."
+       },
+       {
+        "affiliation": "International Research Center for Neurointelligence (WPI-IRCN), UTIAS, The University of Tokyo, Tokyo, Japan."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Huang ZG",
+     "lastName": "Huang",
+     "firstName": "Zi-Gang",
+     "initials": "ZG",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-9648-3067"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Key Laboratory of Biomedical Information Engineering of Ministry of Education, Institute of Health and Rehabilitation Science, School of Life Science and Technology, Xi'an Jiaotong University, Xi'an, 710049 China."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Chao ZC",
+     "lastName": "Chao",
+     "firstName": "Zenas C",
+     "initials": "ZC",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-9402-0851"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "International Research Center for Neurointelligence (WPI-IRCN), UTIAS, The University of Tokyo, Tokyo, Japan."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0001-9402-0851"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-9648-3067"
+    }
+   ]
+  },
+  "journalInfo": {
+   "issue": "1",
+   "volume": "20",
+   "journalIssueId": 4047609,
+   "dateOfPublication": "2026 Dec",
+   "monthOfPublication": 12,
+   "yearOfPublication": 2026,
+   "journal": {
+    "medlineAbbreviation": "Cogn Neurodyn",
+    "title": "Cognitive neurodynamics",
+    "essn": "1871-4099",
+    "issn": "1871-4080",
+    "nlmid": "101306907",
+    "isoabbreviation": "Cogn Neurodyn"
+   },
+   "printPublicationDate": "2026-12-01"
+  },
+  "pubYear": "2026",
+  "pageInfo": "153",
+  "abstractText": "The brain's ability to detect unexpected events, deviance detection (DD), is critical for survival. While DD has been computationally explained by synaptic plasticity, the role of neuromodulators such as acetylcholine (ACh) remains less understood. Here, we examine how ACh modulates DD. Using a cholinergic-sensitive Hodgkin-Huxley network of 200 neurons arranged in 2D space and stimulated via five spatially distinct inputs (A-E), we implemented an oddball paradigm with three conditions: standard (80% A, 20% B), deviant (20% A, 80% B), and a multi-standard control (20% each of A-E). ACh levels were modeled by varying the conductance of a slow K⁺ current, reflecting cholinergic modulation of the M-current. In the absence of ACh, the network already exhibited DD, responding more strongly to deviant A compared to control A. Notably, introducing a small amount of ACh amplified DD, while further increases suppressed it. Maximal DD occurred when strong spike frequency adaptation to standard B reduced competition, and enhanced phase-locking synchronized the network's response to deviant A. These findings reveal how neuromodulation can shape context-sensitive neural computation, optimizing detection of salient events through a dynamic balance of suppression and synchronization.<h4>Supplementary information</h4>The online version contains supplementary material available at 10.1007/s11571-026-10522-3.",
+  "affiliation": "Key Laboratory of Biomedical Information Engineering of Ministry of Education, Institute of Health and Rehabilitation Science, School of Life Science and Technology, Xi'an Jiaotong University, Xi'an, 710049 China.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  "keywordList": {
+   "keyword": [
+    "Acetylcholine",
+    "Neuromodulator",
+    "Hodgkin-huxley",
+    "Deviance Detection"
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1007/s11571-026-10522-3"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "html",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC13451467"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "pdf",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC13451467?pdf=render"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "PPR",
+     "id": "PPR1064696",
+     "type": "Preprint in",
+     "note": "Link created based on a title-first author match",
+     "orderIn": 10002
+    }
+   ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "citedByCount": 0,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "hasLabsLinks": "N",
+  "hasData": "Y",
+  "license": "cc by",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2026-08-09",
+  "dateOfCreation": "2026-08-09",
+  "dateOfRevision": "2026-08-13",
+  "electronicPublicationDate": "2026-08-07",
+  "firstPublicationDate": "2026-08-07",
+  "firstIndexDate": "2026-08-13",
+  "fullTextReceivedDate": "2026-09-09",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "42371975",
+  "source": "MED",
+  "pmid": "42371975",
+  "pmcid": "PMC13336477",
+  "fullTextIdList": {
+   "fullTextId": [
+    "PMC13336477"
+   ]
+  },
+  "doi": "10.1371/journal.pcbi.1014458",
+  "title": "Neuronal excitability and parameter variability in the Hodgkin-Huxley model.",
+  "authorString": "Korngreen A.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Korngreen A",
+     "lastName": "Korngreen",
+     "firstName": "Alon",
+     "initials": "A",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-2036-6160"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "The Leslie and Susan Gonda Interdisciplinary Brain Research Center, Bar-Ilan University, Ramat Gan, Israel."
+       },
+       {
+        "affiliation": "The Mina and Everard Goodman Faculty of Life Sciences, Bar-Ilan University, Ramat Gan, Israel."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-2036-6160"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "supporting_data"
+   ]
+  },
+  "journalInfo": {
+   "issue": "6",
+   "volume": "22",
+   "journalIssueId": 4204544,
+   "dateOfPublication": "2026 Jun",
+   "monthOfPublication": 6,
+   "yearOfPublication": 2026,
+   "journal": {
+    "medlineAbbreviation": "PLoS Comput Biol",
+    "title": "PLoS computational biology",
+    "essn": "1553-7358",
+    "issn": "1553-734X",
+    "nlmid": "101238922",
+    "isoabbreviation": "PLoS Comput Biol"
+   },
+   "printPublicationDate": "2026-06-01"
+  },
+  "pubYear": "2026",
+  "pageInfo": "e1014458",
+  "abstractText": "Biophysically detailed neuron models are often built as a one-way pipeline in which voltage-clamp data are reduced to a single set of best-fit channel parameters, which are then combined into a deterministic spiking model. This practice discards experimentally observed scatter and fitting uncertainty, obscuring the mechanisms by which robustness and degeneracy arise in excitable systems. Here, I reintroduce fitted-parameter uncertainty into the Hodgkin-Huxley model and embed uncertainty and global sensitivity analysis into model construction. I digitized sodium and potassium rate-constant data from the original Hodgkin and Huxley figures and used bootstrap resampling to estimate uncertainty in the fitted voltage-dependent kinetic parameters. I then propagated these uncertainty estimates through a spatially extended squid axon cable model using large-scale Monte Carlo simulations, in which each sample defined a complete set of kinetic, conductance, passive, and structural parameters. At the channel level, first-order Sobol sensitivity indices revealed that all kinetic parameters contribute to output variance in a strongly time-dependent manner, with distinct parameters controlling transient and steady-state behavior for potassium and sodium conductances. At the level of neuronal excitability, the simulations produced a heterogeneous population of firing behaviors, including non-firing, phasic, regular, and spontaneous activity. Across stimulus amplitudes, the dominant firing mode was a single spike at stimulus onset, consistent with the physiological role of the squid giant axon in rapid escape behavior. The canonical 1952 Hodgkin-Huxley parameter set fell within the regularly firing minority subpopulation, rather than representing a unique or dominant solution. In the phasic subpopulation, action potential propagation and conduction velocity varied widely yet remained within experimental ranges. Finally, global sensitivity analysis during spiking showed uniformly small first-order Sobol indices but large total-order indices, indicating that excitability is governed primarily by strong interactions among all parameters rather than by any subset. Together, these results support reframing the Hodgkin-Huxley model as an experimentally constrained ensemble of behaviors rather than a single privileged parameter set, with physiologically relevant firing patterns emerging from structured regions of the parameter space.",
+  "affiliation": "The Leslie and Susan Gonda Interdisciplinary Brain Research Center, Bar-Ilan University, Ramat Gan, Israel.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+   "pubType": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "Neurons",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "PH",
+        "qualifierName": "physiology"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Axons",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "PH",
+        "qualifierName": "physiology"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Animals"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Sodium",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "ME",
+        "qualifierName": "metabolism"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Sodium Channels"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Monte Carlo Method"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Computational Biology"
+    },
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "Action Potentials",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "PH",
+        "qualifierName": "physiology"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "Models, Neurological"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Computer Simulation"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Decapodiformes"
+    }
+   ]
+  },
+  "chemicalList": {
+   "chemical": [
+    {
+     "name": "Sodium Channels",
+     "registryNumber": "0"
+    },
+    {
+     "name": "Sodium",
+     "registryNumber": "9NEZ333N27"
+    }
+   ]
+  },
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1371/journal.pcbi.1014458"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "html",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC13336477"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "pdf",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC13336477?pdf=render"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "PPR",
+     "id": "PPR1229366",
+     "type": "Preprint in",
+     "note": "Link created based on a title-first author match",
+     "orderIn": 10002
+    }
+   ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "citedByCount": 0,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "hasLabsLinks": "N",
+  "hasData": "Y",
+  "license": "cc by",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+   "accessionType": [
+    "doi"
+   ]
+  },
+  "dateOfCompletion": "2026-07-06",
+  "dateOfCreation": "2026-06-29",
+  "dateOfRevision": "2026-08-13",
+  "electronicPublicationDate": "2026-06-29",
+  "firstPublicationDate": "2026-06-29",
+  "firstIndexDate": "2026-07-02",
+  "fullTextReceivedDate": "2026-09-03",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "PPR1295334",
+  "source": "PPR",
+  "doi": "10.64898/2026.08.04.742717",
+  "title": "Improving the Hodgkin-Huxley Models of Ionic Conductance and Action Potential Generation",
+  "authorString": "Djioua M.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Djioua M",
+     "lastName": "Djioua",
+     "firstName": "Moussa",
+     "initials": "M"
+    }
+   ]
+  },
+  "pubYear": "2026",
+  "abstractText": "This study presents improvements to the Hodgkin-Huxley (HH) models of ionic conductance and action potential generation. Sodium and potassium conductances are expressed by a single analytical formula describing the impulse response of a convolution of exponential distributions within a short-memory integration space. Treating transmembrane ion transit duration as a random variable, conductance profiles are interpreted as realizations of the probability density functions governing ionic movements. Applying the central limit theorem, the lognormal distribution emerges as the asymptotic profile of ionic conductances, constituting a fundamental primitive for such biosignals. A temporal state-transition paradigm describes the action potential waveform through four successive membrane potential transitions. Applied to electrophysiological recordings from lamprey reticulospinal neurons, this framework enables indirect estimation of key physiological quantities, including depolarization threshold, Nernst potentials, and net ion fluxes across the membrane. These advances open new perspectives for parameter estimation from experimental data and neuronal network simulation.",
+  "pubTypeList": {
+   "pubType": [
+    "Preprint"
+   ]
+  },
+  "bookOrReportDetails": {
+   "publisher": "bioRxiv",
+   "yearOfPublication": 2026
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.64898/2026.08.04.742717"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "N",
+  "hasData": "N",
+  "license": "cc by",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2026-08-11",
+  "firstPublicationDate": "2026-08-10",
+  "firstIndexDate": "2026-08-11",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "PPR1171577",
+  "source": "PPR",
+  "doi": "10.20944/preprints202603.0870.v2",
+  "title": "Physical Inconsistencies in the Hodgkin-Huxley Model at the Nanoscale",
+  "authorString": "Delalande B, Tamagawa H, Matveev V.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Delalande B",
+     "lastName": "Delalande",
+     "firstName": "Bernard",
+     "initials": "B"
+    },
+    {
+     "fullName": "Tamagawa H",
+     "lastName": "Tamagawa",
+     "firstName": "Hirohisa",
+     "initials": "H"
+    },
+    {
+     "fullName": "Matveev V",
+     "lastName": "Matveev",
+     "firstName": "Vladimir",
+     "initials": "V",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-4413-1988"
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0003-4413-1988"
+    }
+   ]
+  },
+  "pubYear": "2026",
+  "abstractText": "The Hodgkin--Huxley model has provided an extraordinarily successful phenomenological description of the action potential for over seven decades. Its predictive power and mathematical elegance have made it a cornerstone of modern neuroscience. However, the model incorporates mechanistic assumptions about the nanoscale ionic environment of the axonal membrane that were necessarily simplified in 1952 and that modern biophysics allows us to examine critically. In this article, we identify eight independent physical inconsistencies in the mechanistic interpretation of the Hodgkin--Huxley model. These concern: the gel-phase nature of the axoplasm and its consequences for ionic activity; the insufficient ionic reservoir of the peri-membrane volume; the physical implausibility of ionic replenishment at physiological firing rates; ionic congestion and inter-species competition in confined spaces; the reductive representation of ion channels as single conductance parameters; the uncertain relationship between crystallographic channel structures and physiological reality; the osmotic paradox created by intra-pore ionic concentrations; and the systematic physical limitations of patch-clamp recordings. None of these arguments contests the experimental measurements on which the model is based. All of them contest the physical plausibility of the mechanistic interpretation placed on these measurements. The cumulative and mutually reinforcing nature of these inconsistencies suggests that the mechanistic foundations of the Hodgkin--Huxley model deserve serious and systematic re-examination.",
+  "pubTypeList": {
+   "pubType": [
+    "Preprint"
+   ]
+  },
+  "bookOrReportDetails": {
+   "publisher": "Preprints.org",
+   "yearOfPublication": 2026
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.20944/preprints202603.0870.v2"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "N",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "N",
+  "hasData": "N",
+  "license": "cc by",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2026-03-31",
+  "firstPublicationDate": "2026-03-26",
+  "firstIndexDate": "2026-03-31",
+  "versionList": {
+   "version": [
+    {
+     "id": "PPR1164627",
+     "source": "PPR",
+     "versionNumber": 1,
+     "firstPublishDate": "2026-03-11",
+     "pubTypeList": {
+      "pubType": [
+       "preprint"
+      ]
+     },
+     "hasEvaluations": "N"
+    },
+    {
+     "id": "PPR1171577",
+     "source": "PPR",
+     "versionNumber": 2,
+     "firstPublishDate": "2026-03-26",
+     "pubTypeList": {
+      "pubType": [
+       "preprint"
+      ]
+     },
+     "hasEvaluations": "N"
+    }
+   ]
+  },
+  "versionNumber": 2,
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "42745553",
+  "source": "MED",
+  "pmid": "42745553",
+  "pmcid": "PMC13619002",
+  "fullTextIdList": {
+   "fullTextId": [
+    "PMC13619002"
+   ]
+  },
+  "doi": "10.1093/bioinformatics/btag688",
+  "title": "RAPID: an interactive R/Shiny platform for end-to-end 16S rRNA and ITS amplicon sequence analysis using DADA2.",
+  "authorString": "Kapoor B, Cregger MA, Hamilton J, Mead A, Ranjan P.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Kapoor B",
+     "lastName": "Kapoor",
+     "firstName": "Beant",
+     "initials": "B",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-0205-3937"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Biosciences Division, Oak Ridge National Laboratory, Oak Ridge, TN, United States."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Cregger MA",
+     "lastName": "Cregger",
+     "firstName": "Melissa A",
+     "initials": "MA",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Biosciences Division, Oak Ridge National Laboratory, Oak Ridge, TN, United States."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Hamilton J",
+     "lastName": "Hamilton",
+     "firstName": "Jill",
+     "initials": "J",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "College of Agricultural Sciences, Pennsylvania State University, University Park, PA, United States."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Mead A",
+     "lastName": "Mead",
+     "firstName": "Alayna",
+     "initials": "A",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "College of Agricultural Sciences, Pennsylvania State University, University Park, PA, United States."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Ranjan P",
+     "lastName": "Ranjan",
+     "firstName": "Priya",
+     "initials": "P",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Biosciences Division, Oak Ridge National Laboratory, Oak Ridge, TN, United States."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-0205-3937"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "supporting_data"
+   ]
+  },
+  "journalInfo": {
+   "issue": "9",
+   "volume": "42",
+   "journalIssueId": 4251498,
+   "dateOfPublication": "2026 Aug",
+   "monthOfPublication": 8,
+   "yearOfPublication": 2026,
+   "journal": {
+    "medlineAbbreviation": "Bioinformatics",
+    "title": "Bioinformatics (Oxford, England)",
+    "essn": "1367-4811",
+    "issn": "1367-4803",
+    "nlmid": "9808944",
+    "isoabbreviation": "Bioinformatics"
+   },
+   "printPublicationDate": "2026-08-01"
+  },
+  "pubYear": "2026",
+  "pageInfo": "btag688",
+  "abstractText": "<h4>Motivation</h4>Amplicon sequencing of 16S rRNA and internal transcribed spacer (ITS) gene regions is the most widely used approach for characterizing bacterial and fungal communities. The DADA2 pipeline has become the standard for inferring amplicon sequence variants (ASVs), offering single-nucleotide resolution over traditional OTU clustering. However, executing the full DADA2 workflow requires R programming proficiency and manual coordination of multiple sequential steps, presenting a substantial barrier for researchers in clinical, environmental, and agricultural sciences who lack computational training.<h4>Results</h4>We present RAPID (R-based Amplicon Pipeline for Interactive DADA2), a pair of R/Shiny applications providing complete graphical user interfaces for 16S rRNA and ITS amplicon analysis. The 16S application implements a 10-step guided workflow from raw paired-end FASTQ files through quality filtering, denoising, paired-read merging, chimera removal, SILVA-based taxonomy assignment, phyloseq construction with data transformation (rarefaction, relative abundance, or CLR), visualization (rarefaction curves, alpha diversity, NMDS, PCoA, abundance), PERMANOVA, and ANCOM-BC2 differential abundance analysis. The ITS application extends this to 11 steps, adding automated primer removal via cutadapt with support for multiple primers and length-variable amplicons, and uses the UNITE database for fungal taxonomy. Both applications feature asynchronous background processing, session persistence, real-time progress monitoring, publication-ready figure export at 300 DPI, and comprehensive CSV/PNG result downloads.<h4>Availability</h4>Raw 16S rRNA amplicon sequences are available in the NCBI Sequence Read Archive under BioProject accession PRJNA1499817. RAPID is freely available at https://github.com/beantkapoor786/RAPID and archived at 10.5281/zenodo.21628564. Both applications can be installed locally on any system with R (≥4.0) and run as local web applications.",
+  "affiliation": "Biosciences Division, Oak Ridge National Laboratory, Oak Ridge, TN, United States.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+   "pubType": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "UT-Battelle, LLC",
+     "grantId": "DE-AC05-00OR22725",
+     "orderIn": 0
+    },
+    {
+     "agency": "U.S. Department of Energy Office of Science",
+     "orderIn": 0
+    }
+   ]
+  },
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "DNA, Ribosomal Spacer",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "GE",
+        "qualifierName": "genetics"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "RNA, Ribosomal, 16S",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "GE",
+        "qualifierName": "genetics"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "Sequence Analysis, DNA",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "MT",
+        "qualifierName": "methods"
+       }
+      ]
+     }
+    },
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "Software"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "High-Throughput Nucleotide Sequencing",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "majorTopic_YN": "N",
+        "abbreviation": "MT",
+        "qualifierName": "methods"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "chemicalList": {
+   "chemical": [
+    {
+     "name": "RNA, Ribosomal, 16S",
+     "registryNumber": "0"
+    },
+    {
+     "name": "DNA, Ribosomal Spacer",
+     "registryNumber": "0"
+    }
+   ]
+  },
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1093/bioinformatics/btag688"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "html",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC13619002"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "pdf",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC13619002?pdf=render"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "PPR",
+     "id": "PPR1211206",
+     "type": "Preprint in",
+     "note": "Link created based on a title-first author match",
+     "orderIn": 10002
+    }
+   ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "citedByCount": 0,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "hasLabsLinks": "N",
+  "hasData": "Y",
+  "license": "cc by",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+   "accessionType": [
+    "doi"
+   ]
+  },
+  "dateOfCompletion": "2026-09-28",
+  "dateOfCreation": "2026-09-16",
+  "dateOfRevision": "2026-09-30",
+  "firstPublicationDate": "2026-08-01",
+  "firstIndexDate": "2026-09-17",
+  "fullTextReceivedDate": "2026-09-29",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "41696351",
+  "source": "MED",
+  "pmid": "41696351",
+  "pmcid": "PMC12906231",
+  "fullTextIdList": {
+   "fullTextId": [
+    "PMC12906231"
+   ]
+  },
+  "doi": "10.1093/biomethods/bpag002",
+  "title": "Optimization of DADA2 in QIIME2 for improving fidelity in 16S rRNA V4 amplicon data analysis.",
+  "authorString": "Singh MG, Wahengbam R.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Singh MG",
+     "lastName": "Singh",
+     "firstName": "Moirangthem Goutam",
+     "initials": "MG",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-3882-4622"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Center for Infectious Diseases, Biological Sciences and Technology Division, CSIR-North East Institute of Science and Technology, Jorhat 785006, Assam, India."
+       },
+       {
+        "affiliation": "Biological Sciences Division, Faculty of Science, Academy of Scientific and Innovative Research (AcSIR), Ghaziabad 201002, Uttar Pradesh, India."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Wahengbam R",
+     "lastName": "Wahengbam",
+     "firstName": "Romi",
+     "initials": "R",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-7595-6328"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Center for Infectious Diseases, Biological Sciences and Technology Division, CSIR-North East Institute of Science and Technology, Jorhat 785006, Assam, India."
+       },
+       {
+        "affiliation": "Biological Sciences Division, Faculty of Science, Academy of Scientific and Innovative Research (AcSIR), Ghaziabad 201002, Uttar Pradesh, India."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-7595-6328"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-3882-4622"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics",
+    "supporting_data"
+   ]
+  },
+  "journalInfo": {
+   "issue": "1",
+   "volume": "11",
+   "journalIssueId": 4091833,
+   "dateOfPublication": "2026 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2026,
+   "journal": {
+    "medlineAbbreviation": "Biol Methods Protoc",
+    "title": "Biology methods & protocols",
+    "essn": "2396-8923",
+    "issn": "2396-8923",
+    "nlmid": "101693064",
+    "isoabbreviation": "Biol Methods Protoc"
+   },
+   "printPublicationDate": "2026-01-01"
+  },
+  "pubYear": "2026",
+  "pageInfo": "bpag002",
+  "abstractText": "High-throughput sequencing generates vast data, often containing low-quality bases, chimeras, and artifacts that can mislead taxonomic classification and diversity assessments. Divisive amplicon denoising algorithm 2 (DADA2) enhances taxonomic resolution by excluding low-quality bases and optimizing amplicon sequence variant inference. Proper truncation reduces computational load while maintaining key hypervariable regions for accurate classification. In this study, we examine the effect of various truncation lengths during the DADA2 analysis in ensuring statistical robustness and improving the reliability of microbial community profiling in ecological and environmental studies. Truncation of read length from 175 to 185 bp improves the quality read recovery rate, and preserves microbial diversity in the V4 hypervariable region of the Illumina paired-end reads. Incorporating the optimal truncation length strategy optimizes read recovery and preserves the richness and evenness of microbial communities.",
+  "affiliation": "Center for Infectious Diseases, Biological Sciences and Technology Division, CSIR-North East Institute of Science and Technology, Jorhat 785006, Assam, India.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+   "pubType": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "Council of Scientific &amp; Industrial Research",
+     "grantId": "OLP2083",
+     "orderIn": 0
+    }
+   ]
+  },
+  "keywordList": {
+   "keyword": [
+    "Microbiome",
+    "Qiime",
+    "Paired-end Reads",
+    "Quality Filtering",
+    "Alpha-diversity",
+    "Read Truncation",
+    "Dada2"
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1093/biomethods/bpag002"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "html",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC12906231"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "pdf",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC12906231?pdf=render"
+    }
+   ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "citedByCount": 2,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "hasLabsLinks": "Y",
+  "hasData": "Y",
+  "license": "cc by-nc",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+   "accessionType": [
+    "bioproject",
+    "doi"
+   ]
+  },
+  "dateOfCompletion": "2026-02-16",
+  "dateOfCreation": "2026-02-16",
+  "dateOfRevision": "2026-09-20",
+  "electronicPublicationDate": "2026-01-20",
+  "firstPublicationDate": "2026-01-20",
+  "firstIndexDate": "2026-02-16",
+  "fullTextReceivedDate": "2026-02-17",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "PPR1211206",
+  "source": "PPR",
+  "doi": "10.64898/2026.05.05.723040",
+  "title": "RAPID: an interactive R/Shiny platform for end-to-end 16S rRNA and ITS amplicon sequence analysis using DADA2",
+  "authorString": "Kapoor B, Cregger MA, Ranjan P.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Kapoor B",
+     "lastName": "Kapoor",
+     "firstName": "Beant",
+     "initials": "B"
+    },
+    {
+     "fullName": "Cregger MA",
+     "lastName": "Cregger",
+     "firstName": "Melissa",
+     "initials": "MA"
+    },
+    {
+     "fullName": "Ranjan P",
+     "lastName": "Ranjan",
+     "firstName": "Priya",
+     "initials": "P"
+    }
+   ]
+  },
+  "pubYear": "2026",
+  "abstractText": "<h4>Motivation</h4>  Amplicon sequencing of 16S rRNA and internal transcribed spacer (ITS) gene regions is the most widely used approach for characterizing bacterial and fungal communities, respectively. The DADA2 pipeline has become a standard for inferring amplicon sequence variants (ASVs), offering single-nucleotide resolution over traditional OTU clustering. However, executing the full DADA2 workflow requires proficiency in R programming and manual coordination of multiple sequential steps, presenting a substantial barrier for researchers in clinical, environmental, and agricultural sciences who lack computational training. <h4>Results</h4>  We present RAPID (R-based Amplicon Pipeline for Interactive DADA2), a pair of R/Shiny applications providing complete graphical user interfaces for 16S rRNA and ITS amplicon sequence analysis. The 16S application implements a 10-step guided workflow from raw paired-end FASTQ files through quality filtering, error learning, dereplication, paired-read merging, chimera removal, taxonomy assignment (SILVA), phyloseq construction with data transformation (rarefaction, relative abundance, or CLR), interactive visualization (rarefaction curves, alpha diversity, NMDS, PCoA, taxonomic abundance), PERMANOVA, and ANCOM-BC2 differential abundance analysis. The ITS application extends this to an 11-step workflow, adding an automated primer removal step using cutadapt with support for multiple primers and length-variable amplicons, and uses the UNITE database for fungal taxonomy. Both applications feature asynchronous background processing, session persistence, real-time progress monitoring, publication-ready figure export, and comprehensive result downloads. <h4>Availability</h4>  RAPID is freely available at  https://github.com/beantkapoor786/RAPID . Both applications can be installed locally on any system with R (version 4.0 or higher) and run as local web applications accessible through a standard browser.",
+  "pubTypeList": {
+   "pubType": [
+    "Preprint"
+   ]
+  },
+  "bookOrReportDetails": {
+   "publisher": "bioRxiv",
+   "yearOfPublication": 2026
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.64898/2026.05.05.723040"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "MED",
+     "id": "42745553",
+     "reference": "Bioinformatics (Oxford, England). \n    2026 Sep;:btag688",
+     "type": "Preprint of",
+     "note": "Link created based on a title-first author match",
+     "orderIn": 10001
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "N",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "N",
+  "hasData": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2026-05-19",
+  "firstPublicationDate": "2026-05-08",
+  "firstIndexDate": "2026-05-19",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "PPR1043351",
+  "source": "PPR",
+  "doi": "10.1101/2025.06.24.661437",
+  "title": "Optimization of denoising and filtering parameters of DADA2 for QIIME2 amplicon metagenomics data analysis",
+  "authorString": "Singh MG, Wahengbam R.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Singh MG",
+     "lastName": "Singh",
+     "firstName": "Moirangthem Goutam",
+     "initials": "MG"
+    },
+    {
+     "fullName": "Wahengbam R",
+     "lastName": "Wahengbam",
+     "firstName": "Romi",
+     "initials": "R",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-7595-6328"
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-7595-6328"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics"
+   ]
+  },
+  "pubYear": "2025",
+  "abstractText": "<h4>Background</h4>  High-throughput sequencing generates vast data, often containing low-quality bases, chimeras, and artifacts that can mislead taxonomic classification and diversity assessments. DADA2 enhances taxonomic resolution by excluding low-quality bases and optimizing ASV inference. Proper truncation reduces computational load while maintaining key hypervariable regions for accurate classification. In this study, we examine the effect of various truncation lengths during the DADA2 analysis in ensuring statistical robustness and improving the reliability of microbial community profiling in ecological and environmental studies. <h4>Results</h4>  Truncation of read length improves the quality reads recovery rate, and preserves microbial diversity in the V4 hypervariable region of Illumina paired-end reads. <h4>Conclusion</h4>  Incorporating the best truncation length strategy optimizes the reads recovery and preserves the richness and evenness of microbial communities.",
+  "pubTypeList": {
+   "pubType": [
+    "Preprint"
+   ]
+  },
+  "bookOrReportDetails": {
+   "publisher": "bioRxiv",
+   "yearOfPublication": 2025
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "pdf",
+     "site": "Unpaywall",
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2025/06/27/2025.06.24.661437.full.pdf"
+    },
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1101/2025.06.24.661437"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 0,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "N",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "Y",
+  "hasData": "N",
+  "license": "cc by-nc-nd",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2025-06-29",
+  "firstPublicationDate": "2025-06-27",
+  "firstIndexDate": "2025-06-29",
+  "hasEvaluations": "N"
+ },
+ {
+  "id": "35963148",
+  "source": "MED",
+  "pmid": "35963148",
+  "doi": "10.1016/j.margen.2022.100980",
+  "title": "Amplicon sequence variant-based meiofaunal community composition revealed by DADA2 tool is compatible with species composition.",
+  "authorString": "Harbuzov Z, Farberova V, Tom M, Pallavicini A, Stanković D, Lotan T, Lubinevsky H.",
+  "authorList": {
+   "author": [
+    {
+     "fullName": "Harbuzov Z",
+     "lastName": "Harbuzov",
+     "firstName": "Zoya",
+     "initials": "Z",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "National Institute of Oceanography, Department of Biology and Biotechnology, Israel Oceanographic & Limnological Research, P.O.B 9753, Haifa 3109701, Israel; Leon H. Charney School of Marine Sciences, Department of Marine Biology, University of Haifa, 199 Aba Koushy Ave., Mount Carmel, Haifa 3498838, Israel. Electronic address: zoya.garbu@ocean.org.il."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Farberova V",
+     "lastName": "Farberova",
+     "firstName": "Valeria",
+     "initials": "V",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "National Institute of Oceanography, Department of Biology and Biotechnology, Israel Oceanographic & Limnological Research, P.O.B 9753, Haifa 3109701, Israel; Leon H. Charney School of Marine Sciences, Department of Marine Biology, University of Haifa, 199 Aba Koushy Ave., Mount Carmel, Haifa 3498838, Israel."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Tom M",
+     "lastName": "Tom",
+     "firstName": "Moshe",
+     "initials": "M",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "National Institute of Oceanography, Department of Biology and Biotechnology, Israel Oceanographic & Limnological Research, P.O.B 9753, Haifa 3109701, Israel."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Pallavicini A",
+     "lastName": "Pallavicini",
+     "firstName": "Alberto",
+     "initials": "A",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Life Sciences, University of Trieste, Via Licio Giorgieri 5, 34127 Trieste, Italy."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Stanković D",
+     "lastName": "Stanković",
+     "firstName": "David",
+     "initials": "D",
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-3312-382X"
+     },
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "National institute of Biology, Department of Organisms and Ecosystems Research, Večna pot 111, 1000 Ljubljana, Slovenia."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lotan T",
+     "lastName": "Lotan",
+     "firstName": "Tamar",
+     "initials": "T",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Leon H. Charney School of Marine Sciences, Department of Marine Biology, University of Haifa, 199 Aba Koushy Ave., Mount Carmel, Haifa 3498838, Israel."
+       }
+      ]
+     }
+    },
+    {
+     "fullName": "Lubinevsky H",
+     "lastName": "Lubinevsky",
+     "firstName": "Hadas",
+     "initials": "H",
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "National Institute of Oceanography, Department of Biology and Biotechnology, Israel Oceanographic & Limnological Research, P.O.B 9753, Haifa 3109701, Israel."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-3312-382X"
+    }
+   ]
+  },
+  "journalInfo": {
+   "volume": "65",
+   "journalIssueId": 3422193,
+   "dateOfPublication": "2022 Oct",
+   "monthOfPublication": 10,
+   "yearOfPublication": 2022,
+   "journal": {
+    "medlineAbbreviation": "Mar Genomics",
+    "title": "Marine genomics",
+    "essn": "1876-7478",
+    "issn": "1874-7787",
+    "nlmid": "101475200",
+    "isoabbreviation": "Mar Genomics"
+   },
+   "printPublicationDate": "2022-10-01"
+  },
+  "pubYear": "2022",
+  "pageInfo": "100980",
+  "abstractText": "The present study is aimed at implementing the morphological identification-free amplicon sequence variant (ASV) concept for describing meiofaunal species composition, while strongly indicating reasonable compatibility with the underlying species. A primer pair was constructed and demonstrated to PCR amplify a 470-490 bp 18S barcode from a variety of meiofaunal taxa, high throughput sequenced using the Illumina 300 × 2 bps platform. Sixteen 18S multi-species HTS assemblies were created from meiofaunal samples and merged to one assembly of ~2,150,000 reads. Five quality scores (q = 35, 30, 25, 20, 15) were implemented to filter five 18S barcode assemblies, which served as inputs for the DADA2 software, ending with five reference ASV libraries. Each of these libraries was clustered, applying 3% dissimilarity threshold, revealed an average number of 1.38 ± 0.078 ASVs / cluster. Hence, demonstrating high level of ASV uniqueness. The libraries which were based on q ≤ 25 reached a near-asymptote number of ASVs which together with the low average number of ASVs / cluster, strongly indicated fair representation of the actual number of the underlying species. Hence, the q = 25 library was selected to be used as metabarcoding reference library. It contained 461 ASVs and 342-3% clusters with average number of 1.34 ± 1.036 ASV / cluster and their BLASTN annotation elucidated a variety of expected meiofaunal taxa. The sixteen assemblies of sample-specific paired reads were mapped to this reference library and sample ASV profiles, namely the list of ASVs and their proportional copy numbers were created and clustered.",
+  "affiliation": "National Institute of Oceanography, Department of Biology and Biotechnology, Israel Oceanographic & Limnological Research, P.O.B 9753, Haifa 3109701, Israel; Leon H. Charney School of Marine Sciences, Department of Marine Biology, University of Haifa, 199 Aba Koushy Ave., Mount Carmel, Haifa 3498838, Israel. Electronic address: zoya.garbu@ocean.org.il.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "Journal Article"
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "Ministry of Energy, Israel",
+     "grantId": "216-17-011",
+     "orderIn": 0
+    },
+    {
+     "agency": "Ministry of Energy, Israel",
+     "grantId": "220-17-004",
+     "orderIn": 0
+    }
+   ]
+  },
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Polymerase Chain Reaction"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Base Composition"
+    },
+    {
+     "majorTopic_YN": "N",
+     "descriptorName": "Gene Library"
+    },
+    {
+     "majorTopic_YN": "Y",
+     "descriptorName": "High-Throughput Nucleotide Sequencing"
+    }
+   ]
+  },
+  "keywordList": {
+   "keyword": [
+    "Molecular taxonomy",
+    "Meiofauna",
+    "Illumina",
+    "Eastern Mediterranean",
+    "Metabarcoding",
+    "Amplicon Sequence Variant (Asv)",
+    "18S-ssu-rrna"
+   ]
+  },
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1016/j.margen.2022.100980"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "PPR",
+     "id": "PPR470363",
+     "type": "Preprint in",
+     "note": "CrossRef Pre-print loader",
+     "orderIn": 10002
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 9,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "N",
+  "hasData": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-09-14",
+  "dateOfCreation": "2022-08-13",
+  "dateOfRevision": "2025-07-28",
+  "electronicPublicationDate": "2022-08-10",
+  "firstPublicationDate": "2022-08-10",
+  "firstIndexDate": "2022-08-14",
+  "hasEvaluations": "N"
+ }
+]

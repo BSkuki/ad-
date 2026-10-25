@@ -1,0 +1,133 @@
+[PRJNA1471705] 清单 35 个 run, 分组: AD=12 CTRL=11 MCI=12
+        细分: AD=12 MCI=12 normal_control=11
+模式: paired-end | 线程 2
+Multithreading has been DISABLED, as forking is not supported on .Platform$OS.type 'windows'
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883034_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883034_2.fastq.gz
+Read in 66586 paired-sequences, output 56114 (84.3%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883035_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883035_2.fastq.gz
+Read in 80159 paired-sequences, output 67748 (84.5%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883036_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883036_2.fastq.gz
+Read in 95424 paired-sequences, output 82249 (86.2%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883037_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883037_2.fastq.gz
+Read in 41231 paired-sequences, output 35033 (85%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883038_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883038_2.fastq.gz
+Read in 73608 paired-sequences, output 62149 (84.4%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883039_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883039_2.fastq.gz
+Read in 42024 paired-sequences, output 35479 (84.4%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883045_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883045_2.fastq.gz
+Read in 77190 paired-sequences, output 64630 (83.7%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883056_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883056_2.fastq.gz
+Read in 40237 paired-sequences, output 34332 (85.3%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883065_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883065_2.fastq.gz
+Read in 48281 paired-sequences, output 40267 (83.4%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883066_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883066_2.fastq.gz
+Read in 65657 paired-sequences, output 55539 (84.6%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883067_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883067_2.fastq.gz
+Read in 42078 paired-sequences, output 34976 (83.1%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883068_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883068_2.fastq.gz
+Read in 67626 paired-sequences, output 58096 (85.9%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883040_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883040_2.fastq.gz
+Read in 83878 paired-sequences, output 71069 (84.7%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883041_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883041_2.fastq.gz
+Read in 80602 paired-sequences, output 69088 (85.7%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883042_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883042_2.fastq.gz
+Read in 96124 paired-sequences, output 81552 (84.8%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883043_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883043_2.fastq.gz
+Read in 82548 paired-sequences, output 70725 (85.7%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883044_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883044_2.fastq.gz
+Read in 80483 paired-sequences, output 69558 (86.4%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883046_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883046_2.fastq.gz
+Read in 68580 paired-sequences, output 59371 (86.6%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883047_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883047_2.fastq.gz
+Read in 42449 paired-sequences, output 35912 (84.6%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883048_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883048_2.fastq.gz
+Read in 107782 paired-sequences, output 93782 (87%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883049_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883049_2.fastq.gz
+Read in 40328 paired-sequences, output 34641 (85.9%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883050_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883050_2.fastq.gz
+Read in 107758 paired-sequences, output 93040 (86.3%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883051_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883051_2.fastq.gz
+Read in 88133 paired-sequences, output 74334 (84.3%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883052_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883052_2.fastq.gz
+Read in 89805 paired-sequences, output 77934 (86.8%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883053_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883053_2.fastq.gz
+Read in 76371 paired-sequences, output 62828 (82.3%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883054_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883054_2.fastq.gz
+Read in 52123 paired-sequences, output 44897 (86.1%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883055_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883055_2.fastq.gz
+Read in 47619 paired-sequences, output 41090 (86.3%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883057_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883057_2.fastq.gz
+Read in 49942 paired-sequences, output 43051 (86.2%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883058_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883058_2.fastq.gz
+Read in 79143 paired-sequences, output 68646 (86.7%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883059_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883059_2.fastq.gz
+Read in 46741 paired-sequences, output 40565 (86.8%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883060_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883060_2.fastq.gz
+Read in 64906 paired-sequences, output 52427 (80.8%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883061_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883061_2.fastq.gz
+Read in 66414 paired-sequences, output 56024 (84.4%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883062_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883062_2.fastq.gz
+Read in 40456 paired-sequences, output 33456 (82.7%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883063_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883063_2.fastq.gz
+Read in 66769 paired-sequences, output 57037 (85.4%) filtered paired-sequences.
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883064_1.fastq.gz
+Overwriting file:D:\AD_brain_gut_project\results\asv\PRJNA1471705\filtered\SRR38883064_2.fastq.gz
+Read in 91194 paired-sequences, output 79110 (86.7%) filtered paired-sequences.
+
+过滤保留 reads:
+            reads.in reads.out
+SRR38883034    66586     56114
+SRR38883035    80159     67748
+SRR38883036    95424     82249
+SRR38883037    41231     35033
+SRR38883038    73608     62149
+中位保留率: 85.3%
+质量分: 30 个取值, 最常见占 82.5% -> 有质量信息, USE_QUALS=TRUE
+108303662 total bases in 437734 reads from 8 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 ........
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+   selfConsist step 6
+   selfConsist step 7
+   selfConsist step 8
+Convergence after  8  rounds.
+Error: invalid multibyte character in parser (<input>:5:35)
+Execution halted
+EXIT=1

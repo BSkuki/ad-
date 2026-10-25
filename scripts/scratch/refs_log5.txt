@@ -1,0 +1,49 @@
+--- W01: EXT_ID:39346576  (1 hits)
+    pmid:39346576 | Inflammatory Manifestations Associated With Gut Dysbiosis in Alzheimer's Disease.
+        Kozhakhmetov S, Kaiyrlykyzy A, Jarmukhanov Z, Vinogradova E, Zholdasbekova G, Alzhanova D, Kunz J, Kushugulova A, Askarova S.
+        International journal of Alzheimer's disease 2024;2024():9741811 | doi:10.1155/2024/9741811
+--- W02: EXT_ID:39061418  (1 hits)
+    pmid:39061418 | Regional Differences in Microbial Infiltration of Brain Tissue from Alzheimer's Disease Patients and Control Individuals.
+        Jones TB, Chu P, Wilkey B, Lynch L, Jentarra G.
+        Brain sciences 2024;14(7):677 | doi:10.3390/brainsci14070677
+--- W03: TITLE:"causal" AND TITLE:"gut microbiota" AND TITLE:"Alzheimer" AND TITLE:"Mendelian"  (0 hits)
+--- W04: TITLE:"AkkerMansia" OR TITLE:"Akkermansia" AND TITLE:"muciniphila" AND TITLE:"Alzheimer"  (0 hits)
+--- W05: TITLE:"Odoribacter" OR TITLE:"Odoribacter splanchnicus"  (4 hits)
+    pmid:41358022 | <i>Odoribacter splanchnicus</i> lipooligosaccharide: an uncommon structure with weak immunostimulatory activity.
+        Tiemblo-Martin M, Mercogliano M, Hiippala K, De Simone Carone L, Campanero-Rhodes MA, Masiello M, Cangiano A, Molinaro A, Paduano L, Solís D, Satokari R, Di Lorenzo F, Silipo A.
+        Chemical science 2026;17(4):2281-2294 | doi:10.1039/d5sc08335d
+    pmid:42482934 | &lt;i&gt;Odoribacter splanchnicus&lt;/i&gt; elicits lung protection via vesicle-driven enhancement of the host Cav1-Ces1d interaction.
+        Yang Q, Wu Z, Ding K, Gu X, Mei R, Shao M, Chen F, Jiang C, Han W, Tang Q.
+        Frontiers in microbiology 2026;17():1860203 | doi:10.3389/fmicb.2026.1860203
+    pmid:42277050 | Gut commensal Odoribacter splanchnicus attenuates hyperlipidemic periodontitis via gut-oral metabolic transmission of β-GPA.
+        Xu J, Han Z, Xue Q, Wang H, Li Y, Song J, Li L, Hu M, Wang D.
+        NPJ biofilms and microbiomes 2026;12(1):181 | doi:10.1038/s41522-026-01033-4
+    pmid:40284651 | Odoribacter splanchnicus-A Next-Generation Probiotic Candidate.
+        Li J, Xu J, Guo X, Xu H, Huang C, Nie Y, Zhou Y.
+        Microorganisms 2025;13(4):815 | doi:10.3390/microorganisms13040815
+--- W06: TITLE:"Faecalibacterium prausnitzii" AND TITLE:"butyrate" AND TITLE:"anti-inflammatory"  (3 hits)
+    pmid:33054518 | Butyrate mediates anti-inflammatory effects of <i>Faecalibacterium prausnitzii</i> in intestinal epithelial cells through <i>Dact3</i>.
+        Lenoir M, Martín R, Torres-Maravilla E, Chadi S, González-Dávila P, Sokol H, Langella P, Chain F, Bermúdez-Humarán LG.
+        Gut microbes 2020;12(1):1-16 | doi:10.1080/19490976.2020.1826748
+    pmid: | Butyrate mediates anti-inflammatory effects of Faecalibacterium prausnitzii in intestinal epithelial cells through Dact3
+        Lenoir M, Martin R, Torres-Maravilla E, Chadi S, González-Dávila P, Sokol H, Langella P, Chain F, Humaran LGB.
+         2020;(): | doi:10.21203/rs.3.rs-28864/v1
+    pmid:30085080 | Clinical Potential of Anti-inflammatory Effects of Faecalibacterium prausnitzii and Butyrate in Inflammatory Bowel Disease.
+        Sitkin S, Pokrotnieks J.
+        Inflammatory bowel diseases 2019;25(4):e40-e41 | doi:10.1093/ibd/izy258
+--- W07: TITLE:"strain-level" AND TITLE:"gut microbiome" AND TITLE:"metagenomics"  (0 hits)
+--- W08: TITLE:"IdTaxa" OR TITLE:"DECIPHER" AND TITLE:"taxonomic assignment"  (0 hits)
+--- W09: TITLE:"two-sample Mendelian randomization" AND TITLE:"microbiome" AND TITLE:"disease"  (4 hits)
+    pmid:42110624 | Causal association between oral microbiome and chronic kidney disease: two-sample Mendelian randomization.
+        Liu Z, Liu Z, Sun W, Zhu L, Lyu T.
+        Archives of medical science : AMS 2026;22(1):377-386 | doi:10.5114/aoms/211613
+    pmid: | The causal relationship between gut microbiome composition and Alzheimer’s disease: A two-sample Mendelian randomization analysis
+        Monaghan G, Hatcher C, Anderson EL, Wade KH.
+         2025;(): | doi:10.1101/2025.08.20.25333769
+    pmid:39479396 | The role of gut microbiome in mediating the effect of inflammatory bowel disease on hypertension: a two-step, two-sample Mendelian randomization study.
+        Bao W, Zhang Y, Huang XJ, Gu N.
+        Frontiers in cardiovascular medicine 2024;11():1396973 | doi:10.3389/fcvm.2024.1396973
+    pmid:37789337 | Causal effects of gut microbiome on autoimmune liver disease: a two-sample Mendelian randomization study.
+        Fu Y, Li J, Zhu Y, Chen C, Liu J, Gu S, Zheng Y, Li Y.
+        BMC medical genomics 2023;16(1):232 | doi:10.1186/s12920-023-01670-0
+--- W10: TITLE:"Alzheimer" AND TITLE:"gut microbiota" AND TITLE:"16S" AND TITLE:"V4"  (0 hits)

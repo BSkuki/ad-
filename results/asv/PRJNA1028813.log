@@ -1,0 +1,206 @@
+[PRJNA1028813] 清单 83 个 run, 分组: AD=41 CTRL=42
+        细分: Alzheimer=41 control=42
+模式: single-end | 线程 2
+Multithreading has been DISABLED, as forking is not supported on .Platform$OS.type 'windows'
+Read in 103321, output 101080 (97.8%) filtered sequences.
+Read in 109458, output 106935 (97.7%) filtered sequences.
+Read in 120962, output 118202 (97.7%) filtered sequences.
+Read in 117309, output 117268 (100%) filtered sequences.
+Read in 98372, output 98337 (100%) filtered sequences.
+Read in 120397, output 120366 (100%) filtered sequences.
+Read in 135602, output 132466 (97.7%) filtered sequences.
+Read in 116409, output 116375 (100%) filtered sequences.
+Read in 104327, output 104293 (100%) filtered sequences.
+Read in 136775, output 136734 (100%) filtered sequences.
+Read in 134444, output 134415 (100%) filtered sequences.
+Read in 106484, output 104079 (97.7%) filtered sequences.
+Read in 103547, output 103514 (100%) filtered sequences.
+Read in 107790, output 105323 (97.7%) filtered sequences.
+Read in 114833, output 114802 (100%) filtered sequences.
+Read in 103013, output 102984 (100%) filtered sequences.
+Read in 122771, output 119946 (97.7%) filtered sequences.
+Read in 139067, output 138971 (99.9%) filtered sequences.
+Read in 107218, output 104781 (97.7%) filtered sequences.
+Read in 123414, output 120655 (97.8%) filtered sequences.
+Read in 129453, output 126601 (97.8%) filtered sequences.
+Read in 117675, output 114985 (97.7%) filtered sequences.
+Read in 116655, output 114096 (97.8%) filtered sequences.
+Read in 98950, output 96716 (97.7%) filtered sequences.
+Read in 120117, output 120079 (100%) filtered sequences.
+Read in 121238, output 118391 (97.7%) filtered sequences.
+Read in 79021, output 77281 (97.8%) filtered sequences.
+Read in 129157, output 129126 (100%) filtered sequences.
+Read in 87900, output 85872 (97.7%) filtered sequences.
+Read in 130060, output 127170 (97.8%) filtered sequences.
+Read in 87925, output 87642 (99.7%) filtered sequences.
+Read in 105066, output 102656 (97.7%) filtered sequences.
+Read in 105216, output 102913 (97.8%) filtered sequences.
+Read in 95445, output 95133 (99.7%) filtered sequences.
+Read in 83783, output 83546 (99.7%) filtered sequences.
+Read in 87742, output 87464 (99.7%) filtered sequences.
+Read in 108215, output 107892 (99.7%) filtered sequences.
+Read in 101587, output 101282 (99.7%) filtered sequences.
+Read in 97152, output 96873 (99.7%) filtered sequences.
+Read in 104597, output 104259 (99.7%) filtered sequences.
+Read in 133864, output 133839 (100%) filtered sequences.
+Read in 80038, output 78281 (97.8%) filtered sequences.
+Read in 110448, output 107974 (97.8%) filtered sequences.
+Read in 124515, output 121743 (97.8%) filtered sequences.
+Read in 122352, output 119645 (97.8%) filtered sequences.
+Read in 132268, output 131738 (99.6%) filtered sequences.
+Read in 115382, output 112673 (97.7%) filtered sequences.
+Read in 129432, output 126426 (97.7%) filtered sequences.
+Read in 113332, output 113295 (100%) filtered sequences.
+Read in 122426, output 119733 (97.8%) filtered sequences.
+Read in 114850, output 112311 (97.8%) filtered sequences.
+Read in 116702, output 113990 (97.7%) filtered sequences.
+Read in 129958, output 129923 (100%) filtered sequences.
+Read in 133609, output 133576 (100%) filtered sequences.
+Read in 120841, output 118013 (97.7%) filtered sequences.
+Read in 113343, output 113310 (100%) filtered sequences.
+Read in 96171, output 94089 (97.8%) filtered sequences.
+Read in 121964, output 119150 (97.7%) filtered sequences.
+Read in 123762, output 120994 (97.8%) filtered sequences.
+Read in 115287, output 115262 (100%) filtered sequences.
+Read in 110142, output 110114 (100%) filtered sequences.
+Read in 102013, output 99796 (97.8%) filtered sequences.
+Read in 99542, output 99508 (100%) filtered sequences.
+Read in 122445, output 122415 (100%) filtered sequences.
+Read in 134734, output 134698 (100%) filtered sequences.
+Read in 121873, output 119041 (97.7%) filtered sequences.
+Read in 102345, output 102319 (100%) filtered sequences.
+Read in 85422, output 83470 (97.7%) filtered sequences.
+Read in 132787, output 129868 (97.8%) filtered sequences.
+Read in 118725, output 115961 (97.7%) filtered sequences.
+Read in 99776, output 99757 (100%) filtered sequences.
+Read in 101719, output 99428 (97.7%) filtered sequences.
+Read in 107996, output 107968 (100%) filtered sequences.
+Read in 106013, output 103589 (97.7%) filtered sequences.
+Read in 121633, output 118942 (97.8%) filtered sequences.
+Read in 124338, output 121487 (97.7%) filtered sequences.
+Read in 98855, output 96650 (97.8%) filtered sequences.
+Read in 111077, output 108522 (97.7%) filtered sequences.
+Read in 120346, output 117616 (97.7%) filtered sequences.
+Read in 122701, output 119973 (97.8%) filtered sequences.
+Read in 129129, output 126189 (97.7%) filtered sequences.
+Read in 117484, output 117427 (100%) filtered sequences.
+Read in 117023, output 116944 (99.9%) filtered sequences.
+
+过滤保留 reads:
+            reads.in reads.out
+SRR26409648   103321    101080
+SRR26409649   109458    106935
+SRR26409650   120962    118202
+SRR26409651   117309    117268
+SRR26409652    98372     98337
+中位保留率: 97.8%
+质量分: 1 个取值, 最常见占 100.0% -> 恒定质量(无质量信息), 切换 USE_QUALS=FALSE / noqualErrfun
+  [note] 本队列 FASTQ 质量字符恒定, maxEE/truncQ 实际不起作用;
+         去噪改按丰度估错。读长分布与 mergePairs 不受影响。
+134103871 total bases in 326217 reads from 3 samples will be used for learning the error rates.
+The errorEstimationFunction argument is ignored when USE_QUALS is FALSE.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 ...
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+   selfConsist step 6
+Convergence after  6  rounds.
+Sample 1 - 101080 reads in 46917 unique sequences.
+Sample 2 - 106935 reads in 53831 unique sequences.
+Sample 3 - 118202 reads in 53707 unique sequences.
+Sample 4 - 117268 reads in 48920 unique sequences.
+Sample 5 - 98337 reads in 47780 unique sequences.
+Sample 6 - 120366 reads in 68502 unique sequences.
+Sample 7 - 132466 reads in 49009 unique sequences.
+Sample 8 - 116375 reads in 58441 unique sequences.
+Sample 9 - 104293 reads in 52601 unique sequences.
+Sample 10 - 136734 reads in 68606 unique sequences.
+Sample 11 - 134415 reads in 60886 unique sequences.
+Sample 12 - 104079 reads in 51872 unique sequences.
+Sample 13 - 103514 reads in 55158 unique sequences.
+Sample 14 - 105323 reads in 50255 unique sequences.
+Sample 15 - 114802 reads in 57630 unique sequences.
+Sample 16 - 102984 reads in 55532 unique sequences.
+Sample 17 - 119946 reads in 50413 unique sequences.
+Sample 18 - 138971 reads in 56433 unique sequences.
+Sample 19 - 104781 reads in 50821 unique sequences.
+Sample 20 - 120655 reads in 60262 unique sequences.
+Sample 21 - 126601 reads in 59718 unique sequences.
+Sample 22 - 114985 reads in 58413 unique sequences.
+Sample 23 - 114096 reads in 53099 unique sequences.
+Sample 24 - 96716 reads in 50258 unique sequences.
+Sample 25 - 120079 reads in 49699 unique sequences.
+Sample 26 - 118391 reads in 48237 unique sequences.
+Sample 27 - 77281 reads in 36574 unique sequences.
+Sample 28 - 129126 reads in 55786 unique sequences.
+Sample 29 - 85872 reads in 36467 unique sequences.
+Sample 30 - 127170 reads in 63109 unique sequences.
+Sample 31 - 87642 reads in 17666 unique sequences.
+Sample 32 - 102656 reads in 48017 unique sequences.
+Sample 33 - 102913 reads in 48568 unique sequences.
+Sample 34 - 95133 reads in 29010 unique sequences.
+Sample 35 - 83546 reads in 27893 unique sequences.
+Sample 36 - 87464 reads in 29319 unique sequences.
+Sample 37 - 107892 reads in 29355 unique sequences.
+Sample 38 - 101282 reads in 30217 unique sequences.
+Sample 39 - 96873 reads in 33635 unique sequences.
+Sample 40 - 104259 reads in 35540 unique sequences.
+Sample 41 - 133839 reads in 48398 unique sequences.
+Sample 42 - 78281 reads in 35197 unique sequences.
+Sample 43 - 107974 reads in 47073 unique sequences.
+Sample 44 - 121743 reads in 57827 unique sequences.
+Sample 45 - 119645 reads in 53493 unique sequences.
+Sample 46 - 131738 reads in 58570 unique sequences.
+Sample 47 - 112673 reads in 48457 unique sequences.
+Sample 48 - 126426 reads in 56982 unique sequences.
+Sample 49 - 113295 reads in 50630 unique sequences.
+Sample 50 - 119733 reads in 49290 unique sequences.
+Sample 51 - 112311 reads in 57594 unique sequences.
+Sample 52 - 113990 reads in 57227 unique sequences.
+Sample 53 - 129923 reads in 47543 unique sequences.
+Sample 54 - 133576 reads in 55323 unique sequences.
+Sample 55 - 118013 reads in 56378 unique sequences.
+Sample 56 - 113310 reads in 47442 unique sequences.
+Sample 57 - 94089 reads in 42242 unique sequences.
+Sample 58 - 119150 reads in 46919 unique sequences.
+Sample 59 - 120994 reads in 62691 unique sequences.
+Sample 60 - 115262 reads in 48233 unique sequences.
+Sample 61 - 110114 reads in 46020 unique sequences.
+Sample 62 - 99796 reads in 43930 unique sequences.
+Sample 63 - 99508 reads in 38168 unique sequences.
+Sample 64 - 122415 reads in 56262 unique sequences.
+Sample 65 - 134698 reads in 51187 unique sequences.
+Sample 66 - 119041 reads in 58031 unique sequences.
+Sample 67 - 102319 reads in 36220 unique sequences.
+Sample 68 - 83470 reads in 39653 unique sequences.
+Sample 69 - 129868 reads in 66099 unique sequences.
+Sample 70 - 115961 reads in 47332 unique sequences.
+Sample 71 - 99757 reads in 30656 unique sequences.
+Sample 72 - 99428 reads in 46235 unique sequences.
+Sample 73 - 107968 reads in 37978 unique sequences.
+Sample 74 - 103589 reads in 46945 unique sequences.
+Sample 75 - 118942 reads in 49846 unique sequences.
+Sample 76 - 121487 reads in 63018 unique sequences.
+Sample 77 - 96650 reads in 51056 unique sequences.
+Sample 78 - 108522 reads in 48201 unique sequences.
+Sample 79 - 117616 reads in 54179 unique sequences.
+Sample 80 - 119973 reads in 58448 unique sequences.
+Sample 81 - 126189 reads in 60519 unique sequences.
+Sample 82 - 117427 reads in 63239 unique sequences.
+Sample 83 - 116944 reads in 59073 unique sequences.
+
+   selfConsist step 2
+ASV 表: 83 样本 x 108956 ASV
+Identified 36201 bimeras out of 108956 input sequences.
+去嵌合体: ASV 108956 -> 72755 | 保留 reads 83.1%
+assignTaxonomy (SILVA 138.1) — 大库, 可能需要较长时间...
+Error: Memory allocation failed.
+Execution halted
+
+# [2026-10-24 人工补记] 以下 EXIT= 行由 Claude 补写。原因: 该次运行的"作业宿主 subshell"
+# 于 10-23 07:59 被误杀, 故它末尾的 echo "EXIT=$?" 永不执行 —— 见报告 §6.8。
+# R 以 "Execution halted" 收尾(assignTaxonomy: Error: Memory allocation failed.), Rscript 退出码 1。
+# 用途: 让看门狗的 is_done() 认可它是终局, 停止对它的无限重试(它没有 EXIT 行会永远被当"待跑")。
+EXIT=1

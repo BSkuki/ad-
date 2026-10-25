@@ -1,0 +1,8 @@
+metric	value
+n_pairs	45.0
+n_genera_tested	151.0
+n_genera_fdr_sig	4.0
+n_up	81.0
+n_down	70.0
+fisher_OR_retained_vs_direction	4.55
+fisher_p	0.002367093383068241

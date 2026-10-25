@@ -1,0 +1,51 @@
+# ============================================================
+# 不入库的东西，以及为什么
+# ============================================================
+# 原则：**能重新下载的一律不入库**（原始测序数据、公共参考库、安装包），
+#        **算完了没法便宜重算的一律入库**（去噪缓存、丰度表、统计结果）。
+# 项目总 7.3 GB，入库后约 62 MB。下载方法见 README「数据来源与重新获取」。
+
+# --- 原始与公共数据：5.2 GB，全部可重新下载 ---
+data/
+# 含：data/public/raw/**（ENA/SRA 原始 fastq）
+#     data/public/ref/**（SILVA 138.1 参考库、DECIPHER 训练集，共约 700 MB）
+#     data/mr/GCST90027158_AD_h.tsv.gz（1.09 GB AD GWAS，超 GitHub 单文件 100 MB 硬上限）
+#     data/mr/MiBioGen_TopHits_p0.001.txt（113 MB，同上）
+
+# --- 工具安装包：145 MB，可重新下载 ---
+tools/
+
+# --- 探针与拼接出来的大中间文件：约 530 MB，纯调试产物 ---
+results/asv/probe/
+results/asv/_unseeded_20261024/
+results/asv/_refA.fa
+results/asv/_refR.fa
+results/asv/_queries.fa
+
+# --- 过滤后的 fastq：1.44 GB，可由 22_dada2_denoise.R 从 data/public/raw 重建 ---
+# 保留它会让仓库膨胀到 1.5 GB 且克隆极慢；真正"重算不便宜"的是 .cache_* 里的
+# 去噪与注释结果（几百 MB 的 fastq 换来的 7 MB rds），那些是入库的。
+results/asv/*/filtered/
+results/asv/*/filtered_*/
+
+# --- 运行时锁与心跳 ---
+results/asv/.watch_memory.lock/
+results/asv/.queue_watchdog.lock/
+results/asv/.mem_min
+results/asv/.watch_memory.out
+results/asv/.queue_watchdog.err
+
+# --- Python / 编辑器 ---
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
+
+# --- 临时文件 ---
+*.tmp
+*.bak
+*.part

@@ -1,0 +1,15 @@
+[暴露] MiBioGen: 122,110 行 | 211 taxa (genus 73,038 行)
+[暴露] 工具变量: 2,630 SNP-taxon 对 | 211 taxa 有可用工具 | 中位 SNP 数 12
+[结局] 列 (26): hm_variant_id, hm_rsid, hm_chrom, hm_pos, hm_other_allele, hm_effect_allele, hm_beta, hm_odds_ratio, hm_ci_lower, hm_ci_upper, hm_effect_allele_frequency, hm_code, variant_id, p_value ...
+[结局] 扫描 21,101,022 行 | 命中目标 rsID 1,989 / 2,062
+[暴露EAF] 无 MiBioGen genus zip — 回文 SNP 将全部丢弃 (保守)
+[调和] rsID 匹配上: 2,523 / 2,630 个暴露工具变量
+[调和] 等位基因一致/可翻转: 2,520 (丢弃 3)
+[调和] 丢弃回文 SNP: 384 (无暴露侧 EAF, 无法判链)
+[调和] 最终可用 SNP-taxon 对: 2,136 | 209 taxa
+
+[估计] 逐 taxon MR ...
+[估计] 198 taxa 完成 MR -> results/mr/mr_all_taxa.tsv
+
+=== MR 结论 (FDR<0.05, top 20) ===
+(无; 这是常见结果 — 属水平菌群对 AD 的因果证据普遍很弱)

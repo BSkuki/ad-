@@ -1,0 +1,228 @@
+sample_accession	secondary_sample_accession	study_accession	sample_title	scientific_name	tax_id	age	sex	host_sex	host_status	host_phenotype	disease	dev_stage	country	collection_date	description	host_body_site	environment_material	query_accession
+SAMN44349379	SRS22961270	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349381	SRS22961282	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349393	SRS22961276	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349399	SRS22961283	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349414	SRS22961299	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349439	SRS22961327	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349441	SRS22961329	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349442	SRS22961330	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349382	SRS22961293	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349386	SRS22961331	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349389	SRS22961272	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349391	SRS22961274	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349396	SRS22961279	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349402	SRS22961286	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349407	SRS22961291	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349413	SRS22961298	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349415	SRS22961300	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349426	SRS22961312	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349428	SRS22961314	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349430	SRS22961317	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349432	SRS22961319	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349435	SRS22961322	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349436	SRS22961323	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349437	SRS22961324	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349383	SRS22961304	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349387	SRS22961332	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349388	SRS22961333	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349395	SRS22961278	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349397	SRS22961280	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349403	SRS22961287	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349405	SRS22961289	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349408	SRS22961292	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349416	SRS22961301	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349429	SRS22961316	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349385	SRS22961326	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349390	SRS22961273	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349392	SRS22961275	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349394	SRS22961277	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349401	SRS22961285	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349406	SRS22961290	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349412	SRS22961297	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349417	SRS22961302	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349420	SRS22961307	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349434	SRS22961321	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349438	SRS22961325	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349380	SRS22961271	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349384	SRS22961315	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349398	SRS22961281	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349400	SRS22961284	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349404	SRS22961288	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349409	SRS22961294	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349410	SRS22961295	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349411	SRS22961296	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349418	SRS22961303	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349419	SRS22961305	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349421	SRS22961306	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349422	SRS22961308	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349423	SRS22961309	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349424	SRS22961310	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349425	SRS22961311	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349427	SRS22961313	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349431	SRS22961318	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349433	SRS22961320	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN44349440	SRS22961328	PRJNA1174882	Metagenome or environmental sample from human gut metagenome	human gut metagenome	408170								missing	missing	Metagenome or environmental sample from human gut metagenome			PRJNA1174882
+SAMN35772077	SRS17999663	PRJNA984461	Hai_002	human gut metagenome	408170								China: Hainan	not collected	2021/11/7			PRJNA984461
+SAMN35772089	SRS17999745	PRJNA984461	Hai_014	human gut metagenome	408170								China: Hainan	not collected	2021/11/13			PRJNA984461
+SAMN35772100	SRS17999679	PRJNA984461	Hai_029	human gut metagenome	408170								China: Hainan	not collected	2022/1/5			PRJNA984461
+SAMN35772101	SRS17999680	PRJNA984461	Hai_030	human gut metagenome	408170								China: Hainan	not collected	2022/1/5			PRJNA984461
+SAMN35772109	SRS17999750	PRJNA984461	Hai_041	human gut metagenome	408170								China: Hainan	not collected	2022/1/15			PRJNA984461
+SAMN35772113	SRS17999686	PRJNA984461	Hai_045	human gut metagenome	408170								China: Hainan	not collected	2022/1/14			PRJNA984461
+SAMN35772116	SRS17999690	PRJNA984461	Hai_048	human gut metagenome	408170								China: Hainan	not collected	2022/1/21			PRJNA984461
+SAMN35772122	SRS17999776	PRJNA984461	Hai_055	human gut metagenome	408170								China: Hainan	not collected	2022/2/17			PRJNA984461
+SAMN35772129	SRS17999781	PRJNA984461	Hai_064	human gut metagenome	408170								China: Hainan	not collected	2022/3/5			PRJNA984461
+SAMN35772142	SRS17999733	PRJNA984461	Hai_081	human gut metagenome	408170								China: Hainan	not collected	2022/3/24			PRJNA984461
+SAMN35772160	SRS17999705	PRJNA984461	Hai_105	human gut metagenome	408170								China: Hainan	not collected	2022/4/29			PRJNA984461
+SAMN35772164	SRS17999769	PRJNA984461	Hai_109	human gut metagenome	408170								China: Hainan	not collected	2022/4/29			PRJNA984461
+SAMN35772165	SRS17999694	PRJNA984461	Hai_110	human gut metagenome	408170								China: Hainan	not collected	2022/5/14			PRJNA984461
+SAMN35772168	SRS17999753	PRJNA984461	Hai_113	human gut metagenome	408170								China: Hainan	not collected	2022/5/14			PRJNA984461
+SAMN35772174	SRS17999702	PRJNA984461	Hai_119	human gut metagenome	408170								China: Hainan	not collected	2022/6/17			PRJNA984461
+SAMN35772175	SRS17999703	PRJNA984461	Hai_120	human gut metagenome	408170								China: Hainan	not collected	2022/6/17			PRJNA984461
+SAMN35772179	SRS17999665	PRJNA984461	Hai_124	human gut metagenome	408170								China: Hainan	not collected	2022/7/2			PRJNA984461
+SAMN35772186	SRS17999677	PRJNA984461	Hai_132	human gut metagenome	408170								China: Hainan	not collected	2022/7/30			PRJNA984461
+SAMN35772193	SRS17999712	PRJNA984461	Hai_139	human gut metagenome	408170								China: Hainan	not collected	2022/8/6			PRJNA984461
+SAMN35772194	SRS17999713	PRJNA984461	Hai_140	human gut metagenome	408170								China: Hainan	not collected	2022/10/29			PRJNA984461
+SAMN35772195	SRS17999714	PRJNA984461	Hai_141	human gut metagenome	408170								China: Hainan	not collected	2022/10/28			PRJNA984461
+SAMN35772198	SRS17999718	PRJNA984461	Hai_145	human gut metagenome	408170								China: Hainan	not collected	2022/11/12			PRJNA984461
+SAMN35772202	SRS17999747	PRJNA984461	Hai_149	human gut metagenome	408170								China: Hainan	not collected	2022/5/29			PRJNA984461
+SAMN35772076	SRS17999659	PRJNA984461	Hai_001	human gut metagenome	408170								China: Hainan	not collected	2021/11/7			PRJNA984461
+SAMN35772078	SRS17999722	PRJNA984461	Hai_003	human gut metagenome	408170								China: Hainan	not collected	2021/11/7			PRJNA984461
+SAMN35772082	SRS17999748	PRJNA984461	Hai_007	human gut metagenome	408170								China: Hainan	not collected	2021/11/8			PRJNA984461
+SAMN35772088	SRS17999715	PRJNA984461	Hai_013	human gut metagenome	408170								China: Hainan	not collected	2021/11/14			PRJNA984461
+SAMN35772091	SRS17999743	PRJNA984461	Hai_017	human gut metagenome	408170								China: Hainan	not collected	2021/11/24			PRJNA984461
+SAMN35772096	SRS17999724	PRJNA984461	Hai_022	human gut metagenome	408170								China: Hainan	not collected	2021/12/20			PRJNA984461
+SAMN35772097	SRS17999683	PRJNA984461	Hai_025	human gut metagenome	408170								China: Hainan	not collected	2021/12/28			PRJNA984461
+SAMN35772099	SRS17999681	PRJNA984461	Hai_028	human gut metagenome	408170								China: Hainan	not collected	2022/1/5			PRJNA984461
+SAMN35772108	SRS17999751	PRJNA984461	Hai_040	human gut metagenome	408170								China: Hainan	not collected	2022/1/15			PRJNA984461
+SAMN35772123	SRS17999778	PRJNA984461	Hai_056	human gut metagenome	408170								China: Hainan	not collected	2022/2/17			PRJNA984461
+SAMN35772124	SRS17999775	PRJNA984461	Hai_058	human gut metagenome	408170								China: Hainan	not collected	2022/2/26			PRJNA984461
+SAMN35772131	SRS17999787	PRJNA984461	Hai_067	human gut metagenome	408170								China: Hainan	not collected	2022/3/13			PRJNA984461
+SAMN35772134	SRS17999725	PRJNA984461	Hai_071	human gut metagenome	408170								China: Hainan	not collected	2022/3/12			PRJNA984461
+SAMN35772135	SRS17999746	PRJNA984461	Hai_072	human gut metagenome	408170								China: Hainan	not collected	2022/3/11			PRJNA984461
+SAMN35772143	SRS17999730	PRJNA984461	Hai_082	human gut metagenome	408170								China: Hainan	not collected	2022/3/27			PRJNA984461
+SAMN35772152	SRS17999790	PRJNA984461	Hai_097	human gut metagenome	408170								China: Hainan	not collected	2022/4/17			PRJNA984461
+SAMN35772154	SRS17999759	PRJNA984461	Hai_099	human gut metagenome	408170								China: Hainan	not collected	2022/4/22			PRJNA984461
+SAMN35772157	SRS17999764	PRJNA984461	Hai_102	human gut metagenome	408170								China: Hainan	not collected	2022/4/23			PRJNA984461
+SAMN35772170	SRS17999699	PRJNA984461	Hai_115	human gut metagenome	408170								China: Hainan	not collected	2022/5/14			PRJNA984461
+SAMN35772176	SRS17999662	PRJNA984461	Hai_121	human gut metagenome	408170								China: Hainan	not collected	2022/6/17			PRJNA984461
+SAMN35772177	SRS17999672	PRJNA984461	Hai_122	human gut metagenome	408170								China: Hainan	not collected	2022/7/1			PRJNA984461
+SAMN35772183	SRS17999670	PRJNA984461	Hai_128	human gut metagenome	408170								China: Hainan	not collected	2022/7/9			PRJNA984461
+SAMN35772189	SRS17999709	PRJNA984461	Hai_135	human gut metagenome	408170								China: Hainan	not collected	2022/7/29			PRJNA984461
+SAMN35772192	SRS17999711	PRJNA984461	Hai_138	human gut metagenome	408170								China: Hainan	not collected	2022/8/6			PRJNA984461
+SAMN35772084	SRS17999766	PRJNA984461	Hai_009	human gut metagenome	408170								China: Hainan	not collected	2021/11/9			PRJNA984461
+SAMN35772085	SRS17999695	PRJNA984461	Hai_010	human gut metagenome	408170								China: Hainan	not collected	2021/11/8			PRJNA984461
+SAMN35772086	SRS17999664	PRJNA984461	Hai_011	human gut metagenome	408170								China: Hainan	not collected	2021/11/14			PRJNA984461
+SAMN35772087	SRS17999696	PRJNA984461	Hai_012	human gut metagenome	408170								China: Hainan	not collected	2021/11/14			PRJNA984461
+SAMN35772092	SRS17999742	PRJNA984461	Hai_018	human gut metagenome	408170								China: Hainan	not collected	2021/11/23			PRJNA984461
+SAMN35772093	SRS17999740	PRJNA984461	Hai_019	human gut metagenome	408170								China: Hainan	not collected	2021/11/24			PRJNA984461
+SAMN35772094	SRS17999785	PRJNA984461	Hai_020	human gut metagenome	408170								China: Hainan	not collected	2021/11/24			PRJNA984461
+SAMN35772095	SRS17999741	PRJNA984461	Hai_021	human gut metagenome	408170								China: Hainan	not collected	2021/12/13			PRJNA984461
+SAMN35772104	SRS17999755	PRJNA984461	Hai_035	human gut metagenome	408170								China: Hainan	not collected	2022/1/6			PRJNA984461
+SAMN35772110	SRS17999684	PRJNA984461	Hai_042	human gut metagenome	408170								China: Hainan	not collected	2022/1/14			PRJNA984461
+SAMN35772111	SRS17999736	PRJNA984461	Hai_043	human gut metagenome	408170								China: Hainan	not collected	2022/1/14			PRJNA984461
+SAMN35772114	SRS17999687	PRJNA984461	Hai_046	human gut metagenome	408170								China: Hainan	not collected	2022/1/18			PRJNA984461
+SAMN35772115	SRS17999689	PRJNA984461	Hai_047	human gut metagenome	408170								China: Hainan	not collected	2022/1/21			PRJNA984461
+SAMN35772119	SRS17999729	PRJNA984461	Hai_052	human gut metagenome	408170								China: Hainan	not collected	2022/2/20			PRJNA984461
+SAMN35772121	SRS17999777	PRJNA984461	Hai_054	human gut metagenome	408170								China: Hainan	not collected	2022/2/19			PRJNA984461
+SAMN35772126	SRS17999784	PRJNA984461	Hai_060	human gut metagenome	408170								China: Hainan	not collected	2022/2/27			PRJNA984461
+SAMN35772128	SRS17999782	PRJNA984461	Hai_062	human gut metagenome	408170								China: Hainan	not collected	2022/3/5			PRJNA984461
+SAMN35772141	SRS17999772	PRJNA984461	Hai_079	human gut metagenome	408170								China: Hainan	not collected	2022/3/19			PRJNA984461
+SAMN35772144	SRS17999732	PRJNA984461	Hai_083	human gut metagenome	408170								China: Hainan	not collected	2022/3/27			PRJNA984461
+SAMN35772145	SRS17999731	PRJNA984461	Hai_084	human gut metagenome	408170								China: Hainan	not collected	2022/4/2			PRJNA984461
+SAMN35772147	SRS17999737	PRJNA984461	Hai_091	human gut metagenome	408170								China: Hainan	not collected	2022/4/16			PRJNA984461
+SAMN35772148	SRS17999738	PRJNA984461	Hai_092	human gut metagenome	408170								China: Hainan	not collected	2022/4/16			PRJNA984461
+SAMN35772150	SRS17999756	PRJNA984461	Hai_094	human gut metagenome	408170								China: Hainan	not collected	2022/4/16			PRJNA984461
+SAMN35772155	SRS17999760	PRJNA984461	Hai_100	human gut metagenome	408170								China: Hainan	not collected	2022/4/23			PRJNA984461
+SAMN35772161	SRS17999706	PRJNA984461	Hai_106	human gut metagenome	408170								China: Hainan	not collected	2022/4/29			PRJNA984461
+SAMN35772166	SRS17999697	PRJNA984461	Hai_111	human gut metagenome	408170								China: Hainan	not collected	2022/5/13			PRJNA984461
+SAMN35772169	SRS17999720	PRJNA984461	Hai_114	human gut metagenome	408170								China: Hainan	not collected	2022/5/12			PRJNA984461
+SAMN35772187	SRS17999674	PRJNA984461	Hai_133	human gut metagenome	408170								China: Hainan	not collected	2022/7/29			PRJNA984461
+SAMN35772188	SRS17999707	PRJNA984461	Hai_134	human gut metagenome	408170								China: Hainan	not collected	2022/7/29			PRJNA984461
+SAMN35772190	SRS17999708	PRJNA984461	Hai_136	human gut metagenome	408170								China: Hainan	not collected	2022/7/30			PRJNA984461
+SAMN35772199	SRS17999719	PRJNA984461	Hai_146	human gut metagenome	408170								China: Hainan	not collected	2022/11/11			PRJNA984461
+SAMN35772079	SRS17999762	PRJNA984461	Hai_004	human gut metagenome	408170								China: Hainan	not collected	2021/11/9			PRJNA984461
+SAMN35772083	SRS17999734	PRJNA984461	Hai_008	human gut metagenome	408170								China: Hainan	not collected	2021/11/8			PRJNA984461
+SAMN35772090	SRS17999744	PRJNA984461	Hai_015	human gut metagenome	408170								China: Hainan	not collected	2021/11/15			PRJNA984461
+SAMN35772106	SRS17999752	PRJNA984461	Hai_038	human gut metagenome	408170								China: Hainan	not collected	2022/1/13			PRJNA984461
+SAMN35772107	SRS17999761	PRJNA984461	Hai_039	human gut metagenome	408170								China: Hainan	not collected	2022/1/12			PRJNA984461
+SAMN35772112	SRS17999685	PRJNA984461	Hai_044	human gut metagenome	408170								China: Hainan	not collected	2022/1/15			PRJNA984461
+SAMN35772120	SRS17999774	PRJNA984461	Hai_053	human gut metagenome	408170								China: Hainan	not collected	2022/2/20			PRJNA984461
+SAMN35772125	SRS17999779	PRJNA984461	Hai_059	human gut metagenome	408170								China: Hainan	not collected	2022/2/26			PRJNA984461
+SAMN35772127	SRS17999780	PRJNA984461	Hai_061	human gut metagenome	408170								China: Hainan	not collected	2022/3/4			PRJNA984461
+SAMN35772130	SRS17999786	PRJNA984461	Hai_066	human gut metagenome	408170								China: Hainan	not collected	2022/3/6			PRJNA984461
+SAMN35772132	SRS17999788	PRJNA984461	Hai_069	human gut metagenome	408170								China: Hainan	not collected	2022/3/13			PRJNA984461
+SAMN35772133	SRS17999789	PRJNA984461	Hai_070	human gut metagenome	408170								China: Hainan	not collected	2022/3/12			PRJNA984461
+SAMN35772136	SRS17999726	PRJNA984461	Hai_073	human gut metagenome	408170								China: Hainan	not collected	2022/3/19			PRJNA984461
+SAMN35772137	SRS17999727	PRJNA984461	Hai_074	human gut metagenome	408170								China: Hainan	not collected	2022/3/19			PRJNA984461
+SAMN35772138	SRS17999728	PRJNA984461	Hai_076	human gut metagenome	408170								China: Hainan	not collected	2022/3/19			PRJNA984461
+SAMN35772139	SRS17999767	PRJNA984461	Hai_077	human gut metagenome	408170								China: Hainan	not collected	2022/3/19			PRJNA984461
+SAMN35772146	SRS17999735	PRJNA984461	Hai_085	human gut metagenome	408170								China: Hainan	not collected	2022/4/2			PRJNA984461
+SAMN35772151	SRS17999757	PRJNA984461	Hai_096	human gut metagenome	408170								China: Hainan	not collected	2022/4/17			PRJNA984461
+SAMN35772153	SRS17999758	PRJNA984461	Hai_098	human gut metagenome	408170								China: Hainan	not collected	2022/4/19			PRJNA984461
+SAMN35772156	SRS17999763	PRJNA984461	Hai_101	human gut metagenome	408170								China: Hainan	not collected	2022/4/23			PRJNA984461
+SAMN35772159	SRS17999704	PRJNA984461	Hai_104	human gut metagenome	408170								China: Hainan	not collected	2022/4/24			PRJNA984461
+SAMN35772163	SRS17999770	PRJNA984461	Hai_108	human gut metagenome	408170								China: Hainan	not collected	2022/4/30			PRJNA984461
+SAMN35772167	SRS17999698	PRJNA984461	Hai_112	human gut metagenome	408170								China: Hainan	not collected	2022/5/13			PRJNA984461
+SAMN35772172	SRS17999700	PRJNA984461	Hai_117	human gut metagenome	408170								China: Hainan	not collected	2022/5/28			PRJNA984461
+SAMN35772180	SRS17999667	PRJNA984461	Hai_125	human gut metagenome	408170								China: Hainan	not collected	2022/7/2			PRJNA984461
+SAMN35772181	SRS17999668	PRJNA984461	Hai_126	human gut metagenome	408170								China: Hainan	not collected	2022/7/2			PRJNA984461
+SAMN35772191	SRS17999710	PRJNA984461	Hai_137	human gut metagenome	408170								China: Hainan	not collected	2022/8/5			PRJNA984461
+SAMN35772200	SRS17999723	PRJNA984461	Hai_147	human gut metagenome	408170								China: Hainan	not collected	2022/11/11			PRJNA984461
+SAMN35772080	SRS17999688	PRJNA984461	Hai_005	human gut metagenome	408170								China: Hainan	not collected	2021/11/8			PRJNA984461
+SAMN35772081	SRS17999783	PRJNA984461	Hai_006	human gut metagenome	408170								China: Hainan	not collected	2021/11/9			PRJNA984461
+SAMN35772098	SRS17999682	PRJNA984461	Hai_027	human gut metagenome	408170								China: Hainan	not collected	2022/1/5			PRJNA984461
+SAMN35772102	SRS17999678	PRJNA984461	Hai_032	human gut metagenome	408170								China: Hainan	not collected	2022/1/7			PRJNA984461
+SAMN35772103	SRS17999676	PRJNA984461	Hai_033	human gut metagenome	408170								China: Hainan	not collected	2022/1/7			PRJNA984461
+SAMN35772105	SRS17999754	PRJNA984461	Hai_036	human gut metagenome	408170								China: Hainan	not collected	2022/1/11			PRJNA984461
+SAMN35772117	SRS17999692	PRJNA984461	Hai_049	human gut metagenome	408170								China: Hainan	not collected	2022/2/18			PRJNA984461
+SAMN35772118	SRS17999773	PRJNA984461	Hai_051	human gut metagenome	408170								China: Hainan	not collected	2022/2/20			PRJNA984461
+SAMN35772140	SRS17999768	PRJNA984461	Hai_078	human gut metagenome	408170								China: Hainan	not collected	2022/3/19			PRJNA984461
+SAMN35772149	SRS17999739	PRJNA984461	Hai_093	human gut metagenome	408170								China: Hainan	not collected	2022/4/16			PRJNA984461
+SAMN35772158	SRS17999765	PRJNA984461	Hai_103	human gut metagenome	408170								China: Hainan	not collected	2022/4/22			PRJNA984461
+SAMN35772162	SRS17999771	PRJNA984461	Hai_107	human gut metagenome	408170								China: Hainan	not collected	2022/4/30			PRJNA984461
+SAMN35772171	SRS17999721	PRJNA984461	Hai_116	human gut metagenome	408170								China: Hainan	not collected	2022/5/28			PRJNA984461
+SAMN35772173	SRS17999701	PRJNA984461	Hai_118	human gut metagenome	408170								China: Hainan	not collected	2022/5/29			PRJNA984461
+SAMN35772178	SRS17999673	PRJNA984461	Hai_123	human gut metagenome	408170								China: Hainan	not collected	2022/7/1			PRJNA984461
+SAMN35772182	SRS17999693	PRJNA984461	Hai_127	human gut metagenome	408170								China: Hainan	not collected	2022/7/9			PRJNA984461
+SAMN35772184	SRS17999671	PRJNA984461	Hai_130	human gut metagenome	408170								China: Hainan	not collected	2022/7/22			PRJNA984461
+SAMN35772185	SRS17999675	PRJNA984461	Hai_131	human gut metagenome	408170								China: Hainan	not collected	2022/7/22			PRJNA984461
+SAMN35772196	SRS17999716	PRJNA984461	Hai_142	human gut metagenome	408170								China: Hainan	not collected	2022/10/28			PRJNA984461
+SAMN35772197	SRS17999717	PRJNA984461	Hai_144	human gut metagenome	408170								China: Hainan	not collected	2022/11/12			PRJNA984461
+SAMN35772201	SRS17999749	PRJNA984461	Hai_148	human gut metagenome	408170								China: Hainan	not collected	2022/11/11			PRJNA984461
+SAMN40570114	SRS20832493	PRJNA1090543	Metagenome or environmental sample from human metagenome	human metagenome	646099								China: Lishui	2019-02-01	Metagenome or environmental sample from human metagenome			PRJNA1090543
+SAMN60463945	SRS29332747	PRJNA1471705	participant AD9	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463946	SRS29332748	PRJNA1471705	participant AD12	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463949	SRS29332751	PRJNA1471705	participant AD22	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463950	SRS29332752	PRJNA1471705	participant AD23	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463960	SRS29332729	PRJNA1471705	participant MCI49	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463961	SRS29332731	PRJNA1471705	participant MCI50	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463970	SRS29332740	PRJNA1471705	participant NC40	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463971	SRS29332742	PRJNA1471705	participant NC43	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463973	SRS29332744	PRJNA1471705	participant NC58	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463974	SRS29332745	PRJNA1471705	participant NC60	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463954	SRS29332723	PRJNA1471705	participant MCI21	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463955	SRS29332724	PRJNA1471705	participant MCI28	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463962	SRS29332732	PRJNA1471705	participant MCI53	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463963	SRS29332733	PRJNA1471705	participant MCI64	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463967	SRS29332737	PRJNA1471705	participant NC29	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463953	SRS29332722	PRJNA1471705	participant MCI3	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463956	SRS29332725	PRJNA1471705	participant MCI30	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463958	SRS29332727	PRJNA1471705	participant MCI37	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463964	SRS29332734	PRJNA1471705	participant MCI68	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463966	SRS29332736	PRJNA1471705	participant NC13	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463972	SRS29332743	PRJNA1471705	participant NC52	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463975	SRS29332746	PRJNA1471705	participant NC65	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463942	SRS29332719	PRJNA1471705	participant AD4	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463952	SRS29332721	PRJNA1471705	participant AD33	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463957	SRS29332726	PRJNA1471705	participant MCI36	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463968	SRS29332738	PRJNA1471705	participant NC32	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463948	SRS29332750	PRJNA1471705	participant AD18	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463969	SRS29332739	PRJNA1471705	participant NC34	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463947	SRS29332749	PRJNA1471705	participant AD15	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463941	SRS29332718	PRJNA1471705	participant AD1	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463943	SRS29332730	PRJNA1471705	participant AD7	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463944	SRS29332741	PRJNA1471705	participant AD8	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463951	SRS29332720	PRJNA1471705	participant AD25	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463959	SRS29332728	PRJNA1471705	participant MCI45	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705
+SAMN60463965	SRS29332735	PRJNA1471705	participant NC10	human gut metagenome	408170								China: Zhejiang, Lishui	2023	Keywords: GSC:MIxS MIMARKS:6.0		feces	PRJNA1471705

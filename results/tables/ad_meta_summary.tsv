@@ -1,0 +1,11 @@
+metric	value
+n_cohorts	3
+cohorts	PRJEB86129,PRJNA1090543,PRJNA1471705
+subset_tag	full
+min_cohorts	2
+n_genera_meta	121
+n_fdr_sig	0
+n_fdr_sig_consistent	0
+n_AD_enriched	0
+n_AD_depleted	0
+median_I2	0.0

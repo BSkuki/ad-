@@ -1,0 +1,24 @@
+[PRJNA1028813] 清单 83 个 run, 分组: AD=41 CTRL=42
+        细分: Alzheimer=41 control=42
+模式: single-end | 线程 6
+[cache] ft 命中, 跳过该步
+
+过滤保留 reads:
+            reads.in reads.out
+SRR26409648   103321    101080
+SRR26409649   109458    106935
+SRR26409650   120962    118202
+SRR26409651   117309    117268
+SRR26409652    98372     98337
+中位保留率: 97.8%
+质量分: 1 个取值, 最常见占 100.0% -> 恒定质量(无质量信息), 切换 USE_QUALS=FALSE / noqualErrfun
+  [note] 本队列 FASTQ 质量字符恒定, maxEE/truncQ 实际不起作用;
+         去噪改按丰度估错。读长分布与 mergePairs 不受影响。
+[cache] errF 命中, 跳过该步
+[cache] seqtab 命中, 跳过该步
+
+ASV 表: 83 样本 x 108956 ASV
+[cache] seqtab_nochim 命中, 跳过该步
+去嵌合体: ASV 108956 -> 72755 | 保留 reads 83.1%
+assignTaxonomy — 参考库: silva_138.1_dada2_train_compressB.fa.gz:14667716:202610241855
+Finished processing reference fasta.EXIT=1

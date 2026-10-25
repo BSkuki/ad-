@@ -1,0 +1,44 @@
+输入: gmlp_species_relab.tsv | 997 样本 x 928 种
+年龄组分布: {'66-85': 386, '20-44': 314, '100-117': 297}
+可做对比: [('100-117', '66-85'), ('20-44', '66-85')]  (缺 45-65/90-99 属正常, LEfSe 表只含三个年龄组)
+种保留: 156 / 928 (检出率>=0.1, 均丰度>=0.0001)
+保留特征的种类型分布: genus_only=104, binomial=44, group=8
+
+=== 按健康状况 (Health_Status) 分层重复主对比 ===
+    [status] F: 百岁 48 / 老年 0, 样本不足, 跳过
+    [status] H: 百岁 63 / 老年 327 已分析
+    [status] LH: 百岁 182 / 老年 59 已分析
+    [status] NS: 百岁 4 / 老年 0, 样本不足, 跳过
+    主对比显著的 119 个种中, 104 个在全部 2 个健康状态层方向一致 (87%)
+
+-> D:\AD_brain_gut_project\results\tables\gmlp_species_stats.tsv
+
+=== signature summary (按 真双名 / 仅到属 拆开) ===
+species_type                           binomial  genus_only  group
+signature                                                         
+aging-like depletion (百岁与青年同向降低)             10          20      1
+centenarian-depleted                         14          42      4
+centenarian-enriched (百岁特异性富集)                3           6      2
+not significant                              15          22      0
+youth-associated retained (百岁与青年同向升高)         2          14      1
+
+=== 种级 vs 属级方向一致性 ===
+能对上属名的种: 134/156 | 方向一致率: 80.6%
+
+=== top 15 长寿富集/年轻态 ===
+                                      genus species_type                              signature  diff_clr_100-117_vs_66-85  fdr_100-117_vs_66-85  diff_clr_20-44_vs_66-85   age_rho  mean_relab
+Parabacteroides sp.         Parabacteroides   genus_only  youth-associated retained (百岁与青年同向升高)                   2.871600          2.344033e-11                 2.713959 -0.014931    0.005593
+Intestinibacter sp.         Intestinibacter   genus_only  youth-associated retained (百岁与青年同向升高)                   2.729805          9.799452e-11                 1.405515  0.129264    0.006246
+Bacteroides fragilis            Bacteroides     binomial         centenarian-enriched (百岁特异性富集)                   2.633037          1.302639e-04                 0.218069  0.169610    0.029253
+Butyricimonas sp.             Butyricimonas   genus_only  youth-associated retained (百岁与青年同向升高)                   2.541279          8.584828e-14                 1.560618  0.132435    0.001842
+Oscillibacter sp.             Oscillibacter   genus_only  youth-associated retained (百岁与青年同向升高)                   2.371557          7.820209e-06                 0.898139  0.044943    0.001107
+Odoribacter sp.                 Odoribacter   genus_only  youth-associated retained (百岁与青年同向升高)                   2.299041          3.088557e-20                 1.679835  0.065409    0.003267
+Turicibacter sp.               Turicibacter   genus_only  youth-associated retained (百岁与青年同向升高)                   2.270274          5.712558e-05                 1.613778  0.015894    0.003328
+Clostridium innocuum group      Clostridium        group         centenarian-enriched (百岁特异性富集)                   1.919985          1.593291e-05                -0.098376  0.236293    0.001804
+Clostridium perfringens         Clostridium     binomial         centenarian-enriched (百岁特异性富集)                   1.870489          8.504404e-04                -0.499760  0.178028    0.008972
+Sutterella sp.                   Sutterella   genus_only  youth-associated retained (百岁与青年同向升高)                   1.647756          1.611015e-02                 2.302781 -0.198081    0.002357
+Eisenbergiella sp.           Eisenbergiella   genus_only         centenarian-enriched (百岁特异性富集)                   1.345652          3.418224e-06                -0.108200  0.257890    0.004910
+Bilophila sp.                     Bilophila   genus_only  youth-associated retained (百岁与青年同向升高)                   1.318000          3.123613e-06                 2.052429 -0.159158    0.003323
+Alistipes sp.                     Alistipes   genus_only  youth-associated retained (百岁与青年同向升高)                   1.141648          1.210322e-11                 0.697182  0.076806    0.012569
+Bacteroides uniformis           Bacteroides     binomial  youth-associated retained (百岁与青年同向升高)                   1.066122          1.271643e-05                 1.062949  0.002292    0.013861
+Eubacterium brachy group        Eubacterium        group         centenarian-enriched (百岁特异性富集)                   1.056844          3.473939e-02                -0.084046  0.120953    0.001145

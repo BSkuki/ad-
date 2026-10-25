@@ -1,0 +1,28 @@
+[PRJNA1090543] 应用 run 子集 PRJNA1090543_16S_only.tsv: 156 -> 78 个 run
+[PRJNA1090543] 清单 78 个 run, 分组: AD=39 CTRL=39
+        细分: control=39 sporadic_AD=39
+模式: paired-end | 线程 2
+[cache] ft 命中, 跳过该步
+
+过滤保留 reads:
+            reads.in reads.out
+SRR28435908    40473     37491
+SRR28435919    36925     35770
+SRR28435930    49663     45777
+SRR28435941    45835     42654
+SRR28435952    44976     43675
+中位保留率: 92.9%
+质量分: 1 个取值, 最常见占 100.0% -> 恒定质量(无质量信息), 切换 USE_QUALS=FALSE / noqualErrfun
+  [note] 本队列 FASTQ 质量字符恒定, maxEE/truncQ 实际不起作用;
+         去噪改按丰度估错。读长分布与 mergePairs 不受影响。
+[cache] errF 命中, 跳过该步
+[cache] errR 命中, 跳过该步
+[cache] seqtab 命中, 跳过该步
+
+ASV 表: 78 样本 x 70842 ASV
+[cache] seqtab_nochim 命中, 跳过该步
+去嵌合体: ASV 70842 -> 11321 | 保留 reads 57.2%
+assignTaxonomy (SILVA 138.1) — 大库, 可能需要较长时间...
+Error: Memory allocation failed.
+Execution halted
+EXIT=1

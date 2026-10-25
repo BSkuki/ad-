@@ -1,0 +1,4 @@
+cohort	n_samples	n_asv	median_asv_len	inferred_region	total_reads	median_reads_per_sample	n_genera	genus_annotation_rate	species_annotation_rate
+PRJEB86129	102	3866	251	V4	3347590	31940	314	1	1
+PRJNA1090543	78	11321	443	V3-V4	1288765	16441	227	1	1
+PRJNA1471705	35	8646	449	V3-V4	544251	16298	215	1	1

@@ -1,0 +1,26 @@
+R01	OK	Bellenguez C, Küçükali F, Jansen IE, Kleineidam L, | Nature genetics 2022;54(4):412-436 doi:10.1038/s41588-022-01024-z pmid:35379992
+R02	OK	Kurilshikov A, Medina-Gomez C, Bacigalupe R, Radja | Nature genetics 2021;53(2):156-165 doi:10.1038/s41588-020-00763-1 pmid:33462485
+R03	OK	Pang S, Chen X, Lu Z, Meng L, Huang Y, Yu X, Huang | Nature aging 2023;3(4):436-449 doi:10.1038/s43587-023-00389-y pmid:37117794
+R04	OK	Vogt NM, Kerby RL, Dill-McFarland KA, Harding SJ,  | Scientific reports 2017;7(1):13537 doi:10.1038/s41598-017-13601-y pmid:29051531
+R05	OK	Cattaneo A, Cattane N, Galluzzi S, Provasi S, Lopi | Neurobiology of aging 2017;49():60-68 doi:10.1016/j.neurobiolaging.2016.08.019 pmid:27776263
+R06	OK	Liu P, Wu L, Peng G, Han Y, Tang R, Ge J, Zhang L, | Brain, behavior, and immunity 2019;80():633-643 doi:10.1016/j.bbi.2019.05.008 pmid:31063846
+R07	OK	Li B, He Y, Ma J, Huang P, Du J, Cao L, Wang Y, Xi | Alzheimer's & dementia : the journal of the Alzheimer's Association 2019;15(10):1357-1366 doi:10.1016/j.jalz.2019.07.002 pmid:31434623
+R08	OK	Callahan BJ, McMurdie PJ, Rosen MJ, Han AW, Johnso | Nature methods 2016;13(7):581-583 doi:10.1038/nmeth.3869 pmid:27214047
+R09	OK	Quast C, Pruesse E, Yilmaz P, Gerken J, Schweer T, | Nucleic acids research 2013;41(Database issue):D590-6 doi:10.1093/nar/gks1219 pmid:23193283
+R10	OK	Bokulich NA, Kaehler BD, Rideout JR, Dillon M, Bol | Microbiome 2018;6(1):90 doi:10.1186/s40168-018-0470-z pmid:29773078
+R11	OK	Sanna S, van Zuydam NR, Mahajan A, Kurilshikov A,  | Nature genetics 2019;51(4):600-605 doi:10.1038/s41588-019-0350-x pmid:30778224
+R12	OK	Bowden J, Davey Smith G, Burgess S. | International journal of epidemiology 2015;44(2):512-525 doi:10.1093/ije/dyv080 pmid:26050253
+R13	OK	Verbanck M, Chen CY, Neale B, Do R. | Nature genetics 2018;50(5):693-698 doi:10.1038/s41588-018-0099-7 pmid:29686387
+R14	OK	Higgins JP, Thompson SG. | Statistics in medicine 2002;21(11):1539-1558 doi:10.1002/sim.1186 pmid:12111919
+R15	NOTFOUND	Controlling the false discovery rate: a practical and powerf
+R16	OK	Macedo DS, Lima JGV, Queiroz AIG, Cordeiro RA. | Neurotoxicology 2026;117():103590 doi:10.1016/j.neuro.2026.103590 pmid:42906762
+R17	OK	Biagi E, Franceschi C, Rampelli S, Severgnini M, O | Current biology : CB 2016;26(11):1480-1485 doi:10.1016/j.cub.2016.04.016 pmid:27185560
+R18	OK	Kong F, Hua Y, Zeng B, Ning R, Li Y, Zhao J. | Current biology : CB 2016;26(18):R832-R833 doi:10.1016/j.cub.2016.08.015 pmid:27676296
+R19	OK	Wilmanski T, Diener C, Rappaport N, Patwardhan S,  | Nature metabolism 2021;3(4):586 doi:10.1038/s42255-021-00377-9 pmid:33731896
+R20	OK	Ghosh TS, Shanahan F, O'Toole PW. | Nature reviews. Gastroenterology & hepatology 2022;19(9):565-584 doi:10.1038/s41575-022-00605-x pmid:35468952
+R21	OK	Haran JP, Bhattarai SK, Foley SE, Dutta P, Ward DV | mBio 2019;10(3):e00632-19 doi:10.1128/mbio.00632-19 pmid:31064831
+R22	OK	Hughes DA, Bacigalupe R, Wang J, Rühlemann MC, Tit | Nature microbiology 2020;5(9):1079-1087 doi:10.1038/s41564-020-0743-8 pmid:32572223
+R23	OK	Burgess S. | International journal of epidemiology 2014;43(3):922-929 doi:10.1093/ije/dyu005 pmid:24608958
+R24	OK	Liu R, Hong J, Xu X, Feng Q, Zhang D, Gu Y, Shi J, | Nature medicine 2017;23(7):859-868 doi:10.1038/nm.4358 pmid:28628112
+
+wrote refs_verified.tsv (24 rows)

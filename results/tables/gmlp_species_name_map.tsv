@@ -1,0 +1,1639 @@
+raw_feature	genus	species_epithet	species_type	genus_harmonized	species_normalized	genus_in_vocab
+Prevotella_9_uncultured_bacterium	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Subdoligranulum_uncultured_bacterium	Subdoligranulum		genus_only	Subdoligranulum	Subdoligranulum sp.	True
+Ruminococcus_2_uncultured_bacterium	Ruminococcus 2		genus_only	Ruminococcus	Ruminococcus sp.	True
+Romboutsia_uncultured_bacterium	Romboutsia		genus_only	Romboutsia	Romboutsia sp.	True
+Clostridium_sensu_stricto_1_uncultured_bacterium	Clostridium sensu stricto 1		genus_only	Clostridium sensu stricto 1	Clostridium sensu stricto 1 sp.	True
+Akkermansia_muciniphila	Akkermansia	muciniphila	binomial	Akkermansia	Akkermansia muciniphila	True
+Bacteroides_fragilis	Bacteroides	fragilis	binomial	Bacteroides	Bacteroides fragilis	True
+Roseburia_uncultured_organism	Roseburia		genus_only	Roseburia	Roseburia sp.	True
+Lachnospira_uncultured_bacterium	Lachnospira		genus_only	Lachnospira	Lachnospira sp.	True
+Bacteroides_sp.	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Eubacterium_eligens_group_uncultured_bacterium	Eubacterium	eligens group	group	Eubacterium	Eubacterium eligens group	True
+Megamonas_uncultured_bacterium	Megamonas		genus_only	Megamonas	Megamonas sp.	True
+Phascolarctobacterium_uncultured_organism	Phascolarctobacterium		genus_only	Phascolarctobacterium	Phascolarctobacterium sp.	True
+Bacteroides_stercoris	Bacteroides	stercoris	binomial	Bacteroides	Bacteroides stercoris	True
+Bacteroides_massiliensis	Bacteroides	massiliensis	binomial	Bacteroides	Bacteroides massiliensis	True
+Ruminococcus_sp._Marseille-P328	Ruminococcus		genus_only	Ruminococcus	Ruminococcus sp.	True
+Fusicatenibacter_uncultured_organism	Fusicatenibacter		genus_only	Fusicatenibacter	Fusicatenibacter sp.	True
+Bacteroides_uniformis	Bacteroides	uniformis	binomial	Bacteroides	Bacteroides uniformis	True
+Eubacterium_hallii_group_uncultured_bacterium	Eubacterium	hallii group	group	Eubacterium	Eubacterium hallii group	True
+Bacteroides_dorei	Bacteroides	dorei	binomial	Bacteroides	Bacteroides dorei	True
+Dorea_uncultured_bacterium	Dorea		genus_only	Dorea	Dorea sp.	True
+Eubacterium_coprostanoligenes_group_uncultured_bacterium	Eubacterium	coprostanoligenes group	group	Eubacterium	Eubacterium coprostanoligenes group	True
+Collinsella_uncultured_bacterium	Collinsella		genus_only	Collinsella	Collinsella sp.	True
+Holdemanella_uncultured_bacterium	Holdemanella		genus_only	Holdemanella	Holdemanella sp.	True
+Phascolarctobacterium_uncultured_bacterium	Phascolarctobacterium		genus_only	Phascolarctobacterium	Phascolarctobacterium sp.	True
+Coprococcus_2_uncultured_bacterium	Coprococcus 2		genus_only	Coprococcus	Coprococcus sp.	True
+Eubacterium_coprostanoligenes_group_uncultured_organism	Eubacterium	coprostanoligenes group	group	Eubacterium	Eubacterium coprostanoligenes group	True
+Ruminococcaceae_UCG-014_gut_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Clostridium_perfringens	Clostridium	perfringens	binomial	Clostridium	Clostridium perfringens	False
+Erysipelotrichaceae_UCG-003_uncultured_bacterium	Erysipelotrichaceae		genus_only	Erysipelotrichaceae	Erysipelotrichaceae sp.	False
+Coprococcus_3_uncultured_bacterium	Coprococcus 3		genus_only	Coprococcus	Coprococcus sp.	True
+Lachnoclostridium_uncultured_organism	Lachnoclostridium		genus_only	Lachnoclostridium	Lachnoclostridium sp.	True
+Bacteroides_thetaiotaomicron	Bacteroides	thetaiotaomicron	binomial	Bacteroides	Bacteroides thetaiotaomicron	True
+Eubacterium_coprostanoligenes_group_human_gut_metagenome	Eubacterium	coprostanoligenes group	group	Eubacterium	Eubacterium coprostanoligenes group	True
+Cetobacterium_uncultured_bacterium	Cetobacterium		genus_only	Cetobacterium	Cetobacterium sp.	True
+Alistipes_sp.	Alistipes		genus_only	Alistipes	Alistipes sp.	True
+Intestinibacter_uncultured_bacterium	Intestinibacter		genus_only	Intestinibacter	Intestinibacter sp.	True
+Ruminococcaceae_UCG-002_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Blautia_uncultured_bacterium	Blautia		genus_only	Blautia	Blautia sp.	True
+Lactobacillus_mucosae	Lactobacillus	mucosae	binomial	Lactobacillus	Lactobacillus mucosae	True
+Butyricicoccus_uncultured_bacterium	Butyricicoccus		genus_only	Butyricicoccus	Butyricicoccus sp.	True
+Christensenellaceae_R-7_group_uncultured_organism	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Prevotella_2_uncultured_bacterium	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Dialister_uncultured_bacterium	Dialister		genus_only	Dialister	Dialister sp.	True
+Ruminococcaceae_NK4A214_group_gut_metagenome	Ruminococcaceae NK4A214 group		genus_only	Ruminococcaceae NK4A214 group	Ruminococcaceae NK4A214 group sp.	True
+Bifidobacterium_dentium_Bd1	Bifidobacterium	dentium	binomial	Bifidobacterium	Bifidobacterium dentium	True
+Eisenbergiella_uncultured_organism	Eisenbergiella		genus_only	Eisenbergiella	Eisenbergiella sp.	True
+Eubacterium_coprostanoligenes_group_metagenome	Eubacterium	coprostanoligenes group	group	Eubacterium	Eubacterium coprostanoligenes group	True
+Christensenellaceae_R-7_group_uncultured_bacterium	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Streptococcus_equinus	Streptococcus	equinus	binomial	Streptococcus	Streptococcus equinus	True
+Parabacteroides_bacterium	Parabacteroides		genus_only	Parabacteroides	Parabacteroides sp.	True
+Ruminococcaceae_UCG-005_uncultured_organism	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Prevotella_9_uncultured_organism	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Bacteroides_ovatus	Bacteroides	ovatus	binomial	Bacteroides	Bacteroides ovatus	True
+Eubacterium_ruminantium_group_uncultured_bacterium	Eubacterium	ruminantium group	group	Eubacterium	Eubacterium ruminantium group	True
+Lactobacillus_salivarius	Lactobacillus	salivarius	binomial	Lactobacillus	Lactobacillus salivarius	True
+Streptococcus_gallolyticus_subsp._macedonicus	Streptococcus	gallolyticus	binomial	Streptococcus	Streptococcus gallolyticus	True
+Ruminococcaceae_UCG-004_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Ruminococcus_sp._UNK.MGS-30	Ruminococcus		genus_only	Ruminococcus	Ruminococcus sp.	True
+Streptococcus_anginosus	Streptococcus	anginosus	binomial	Streptococcus	Streptococcus anginosus	True
+Roseburia_metagenome	Roseburia		genus_only	Roseburia	Roseburia sp.	True
+Odoribacter_gut_metagenome	Odoribacter		genus_only	Odoribacter	Odoribacter sp.	True
+Christensenellaceae_R-7_group_uncultured_prokaryote	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Bilophila_gut_metagenome	Bilophila		genus_only	Bilophila	Bilophila sp.	True
+Faecalibacterium_uncultured_bacterium	Faecalibacterium		genus_only	Faecalibacterium	Faecalibacterium sp.	True
+Alistipes_sp._AL-1	Alistipes		genus_only	Alistipes	Alistipes sp.	True
+Prevotellamassilia_timonensis	Prevotellamassilia	timonensis	binomial	Prevotellamassilia	Prevotellamassilia timonensis	False
+Roseburia_sp.	Roseburia		genus_only	Roseburia	Roseburia sp.	True
+Terrisporobacter_uncultured_bacterium	Terrisporobacter		genus_only	Terrisporobacter	Terrisporobacter sp.	True
+Christensenellaceae_R-7_group_uncultured_spirochete	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Bacteroides_uncultured_bacterium	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Lachnospiraceae_UCG-006_uncultured_organism	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Succinivibrio_uncultured_bacterium	Succinivibrio		genus_only	Succinivibrio	Succinivibrio sp.	True
+Ruminococcaceae_UCG-014_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Alistipes_gut_metagenome	Alistipes		genus_only	Alistipes	Alistipes sp.	True
+Lachnospiraceae_ND3007_group_uncultured_bacterium	Lachnospiraceae ND3007 group		genus_only	Lachnospiraceae ND3007 group	Lachnospiraceae ND3007 group sp.	True
+Prevotella_2_uncultured_organism	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Desulfovibrio_gut_metagenome	Desulfovibrio		genus_only	Desulfovibrio	Desulfovibrio sp.	True
+Parasutterella_uncultured_organism	Parasutterella		genus_only	Parasutterella	Parasutterella sp.	True
+Citrobacter_freundii	Citrobacter	freundii	binomial	Citrobacter	Citrobacter freundii	True
+Erysipelatoclostridium_unidentified	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+Megasphaera_uncultured_bacterium	Megasphaera		genus_only	Megasphaera	Megasphaera sp.	True
+Bacteroides_eggerthii	Bacteroides	eggerthii	binomial	Bacteroides	Bacteroides eggerthii	True
+Parabacteroides_goldsteinii	Parabacteroides	goldsteinii	binomial	Parabacteroides	Parabacteroides goldsteinii	True
+Rikenellaceae_RC9_gut_group_uncultured_bacterium	Rikenellaceae		genus_only	Rikenellaceae	Rikenellaceae sp.	False
+Hungatella_uncultured_bacterium	Hungatella		genus_only	Hungatella	Hungatella sp.	True
+Lachnospiraceae_NK4A136_group_gut_metagenome	Lachnospiraceae NK4A136 group		genus_only	Lachnospiraceae NK4A136 group	Lachnospiraceae NK4A136 group sp.	True
+Peptococcus_uncultured_bacterium	Peptococcus		genus_only	Peptococcus	Peptococcus sp.	True
+Peptoclostridium_uncultured_bacterium	Peptoclostridium		genus_only	Peptoclostridium	Peptoclostridium sp.	True
+Bacteroides_unidentified	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Bifidobacterium_longum_subsp._longum	Bifidobacterium	longum	binomial	Bifidobacterium	Bifidobacterium longum	True
+Turicibacter_uncultured_organism	Turicibacter		genus_only	Turicibacter	Turicibacter sp.	True
+Tyzzerella_4_uncultured_bacterium	Tyzzerella 4		genus_only	Tyzzerella	Tyzzerella sp.	True
+Ruminococcus_1_metagenome	Ruminococcus 1		genus_only	Ruminococcus	Ruminococcus sp.	True
+Christensenellaceae_R-7_group_metagenome	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Ruminococcaceae_UCG-003_uncultured_organism	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Eggerthella_uncultured_bacterium	Eggerthella		genus_only	Eggerthella	Eggerthella sp.	True
+Barnesiella_uncultured_organism	Barnesiella		genus_only	Barnesiella	Barnesiella sp.	True
+Erysipelatoclostridium_uncultured_Firmicutes_bacterium	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+Turicibacter_uncultured_bacterium	Turicibacter		genus_only	Turicibacter	Turicibacter sp.	True
+Flavonifractor_uncultured_bacterium	Flavonifractor		genus_only	Flavonifractor	Flavonifractor sp.	True
+Dialister_gut_metagenome	Dialister		genus_only	Dialister	Dialister sp.	True
+Clostridium_innocuum_group_uncultured_bacterium	Clostridium	innocuum group	group	Clostridium	Clostridium innocuum group	False
+Blautia_sp._Marseille-P3387	Blautia		genus_only	Blautia	Blautia sp.	True
+Lachnospiraceae_UCG-003_uncultured_bacterium	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Alloprevotella_uncultured_organism	Alloprevotella		genus_only	Alloprevotella	Alloprevotella sp.	True
+Pseudomonas_sp._108Z1	Pseudomonas		genus_only	Pseudomonas	Pseudomonas sp.	True
+Paraprevotella_gut_metagenome	Paraprevotella		genus_only	Paraprevotella	Paraprevotella sp.	True
+Synergistes_uncultured_organism	Synergistes		genus_only	Synergistes	Synergistes sp.	True
+Pyramidobacter_piscolens	Pyramidobacter	piscolens	binomial	Pyramidobacter	Pyramidobacter piscolens	True
+Butyricimonas_uncultured_organism	Butyricimonas		genus_only	Butyricimonas	Butyricimonas sp.	True
+Lachnospiraceae_UCG-001_metagenome	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Bacteroides_gut_metagenome	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Eubacterium_ventriosum_group_uncultured_Eubacterium_sp.	Eubacterium		genus_only	Eubacterium	Eubacterium sp.	True
+Ruminococcaceae_UCG-005_human_gut_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Eubacterium_ramulus	Eubacterium	ramulus	binomial	Eubacterium	Eubacterium ramulus	True
+Lachnoclostridium_Clostridium_symbiosum_WAL-14673	Lachnoclostridium		genus_only	Lachnoclostridium	Lachnoclostridium sp.	True
+Catenibacterium_uncultured_bacterium	Catenibacterium		genus_only	Catenibacterium	Catenibacterium sp.	True
+Bacteroides_sp._35BE34	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Phascolarctobacterium_gut_metagenome	Phascolarctobacterium		genus_only	Phascolarctobacterium	Phascolarctobacterium sp.	True
+Epulopiscium_uncultured_organism	Epulopiscium		genus_only	Epulopiscium	Epulopiscium sp.	True
+Ruminococcaceae_UCG-002_uncultured_rumen_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Eubacterium_ventriosum_group_uncultured_bacterium	Eubacterium	ventriosum group	group	Eubacterium	Eubacterium ventriosum group	True
+Lactococcus_Lactococcus_garvieae_subsp._garvieae	Lactococcus	garvieae	binomial	Lactococcus	Lactococcus garvieae	True
+Prevotellaceae_NK3B31_group_uncultured_organism	Prevotellaceae NK3B31 group		genus_only	Prevotellaceae NK3B31 group	Prevotellaceae NK3B31 group sp.	True
+Collinsella_unidentified	Collinsella		genus_only	Collinsella	Collinsella sp.	True
+Roseburia_gut_metagenome	Roseburia		genus_only	Roseburia	Roseburia sp.	True
+Sarcina_uncultured_bacterium	Sarcina		genus_only	Sarcina	Sarcina sp.	True
+Eubacterium_brachy_group_uncultured_bacterium	Eubacterium	brachy group	group	Eubacterium	Eubacterium brachy group	True
+Ruminococcaceae_UCG-002_uncultured_organism	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Lachnospiraceae_UCG-010_uncultured_organism	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Ruminiclostridium_5_uncultured_organism	Ruminiclostridium 5		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Herbinix_Clostridium_sp._Marseille-P299	Herbinix		genus_only	Herbinix	Herbinix sp.	True
+Lachnoclostridium_Lachnospiraceae_bacterium_2_1_46FAA	Lachnoclostridium		genus_only	Lachnoclostridium	Lachnoclostridium sp.	True
+Ruminococcaceae_UCG-010_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Sutterella_uncultured_bacterium	Sutterella		genus_only	Sutterella	Sutterella sp.	True
+Anaerostipes_uncultured_organism	Anaerostipes		genus_only	Anaerostipes	Anaerostipes sp.	True
+Intestinimonas_uncultured_bacterium	Intestinimonas		genus_only	Intestinimonas	Intestinimonas sp.	True
+Sellimonas_uncultured_bacterium	Sellimonas		genus_only	Sellimonas	Sellimonas sp.	True
+Slackia_uncultured_bacterium	Slackia		genus_only	Slackia	Slackia sp.	True
+Fusobacterium_uncultured_bacterium	Fusobacterium		genus_only	Fusobacterium	Fusobacterium sp.	True
+Oscillibacter_gut_metagenome	Oscillibacter		genus_only	Oscillibacter	Oscillibacter sp.	True
+Prevotella_7_uncultured_organism	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Sutterella_gut_metagenome	Sutterella		genus_only	Sutterella	Sutterella sp.	True
+Haemophilus_uncultured_bacterium	Haemophilus		genus_only	Haemophilus	Haemophilus sp.	True
+uncultured_uncultured_Eubacterium_sp.			unclassified	unclassified	unclassified	False
+Enterorhabdus_uncultured_bacterium	Enterorhabdus		genus_only	Enterorhabdus	Enterorhabdus sp.	True
+Senegalimassilia_uncultured_bacterium	Senegalimassilia		genus_only	Senegalimassilia	Senegalimassilia sp.	True
+Ruminococcus_1_gut_metagenome	Ruminococcus 1		genus_only	Ruminococcus	Ruminococcus sp.	True
+Alistipes_finegoldii	Alistipes	finegoldii	binomial	Alistipes	Alistipes finegoldii	True
+Clostridium_sp._CL-2	Clostridium		genus_only	Clostridium	Clostridium sp.	False
+Ruminococcaceae_NK4A214_group_uncultured_bacterium	Ruminococcaceae NK4A214 group		genus_only	Ruminococcaceae NK4A214 group	Ruminococcaceae NK4A214 group sp.	True
+Eubacterium_coprostanoligenes_group_gut_metagenome	Eubacterium	coprostanoligenes group	group	Eubacterium	Eubacterium coprostanoligenes group	True
+Tyzzerella_3_unidentified	Tyzzerella 3		genus_only	Tyzzerella	Tyzzerella sp.	True
+Ruminiclostridium_5_gut_metagenome	Ruminiclostridium 5		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Parabacteroides_distasonis	Parabacteroides	distasonis	binomial	Parabacteroides	Parabacteroides distasonis	True
+Clostridium_butyricum	Clostridium	butyricum	binomial	Clostridium	Clostridium butyricum	False
+Mitsuokella_uncultured_bacterium	Mitsuokella		genus_only	Mitsuokella	Mitsuokella sp.	True
+Clostridium_scindens	Clostridium	scindens	binomial	Clostridium	Clostridium scindens	False
+Ruminococcaceae_UCG-004_uncultured_rumen_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Family_XIII_UCG-001_uncultured_bacterium	Family		genus_only	Family	Family sp.	False
+Bacteroides_sp._HPS0048	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Ruminococcus_torques_group_uncultured_bacterium	Ruminococcus	torques group	group	Ruminococcus	Ruminococcus torques group	True
+Negativibacillus_uncultured_bacterium	Negativibacillus		genus_only	Negativibacillus	Negativibacillus sp.	True
+Lachnospiraceae_NK4A136_group_uncultured_Clostridium_sp.	Lachnospiraceae NK4A136 group		genus_only	Lachnospiraceae NK4A136 group	Lachnospiraceae NK4A136 group sp.	True
+Adlercreutzia_uncultured_bacterium	Adlercreutzia		genus_only	Adlercreutzia	Adlercreutzia sp.	True
+Alistipes_indistinctus_YIT_12060	Alistipes	indistinctus	binomial	Alistipes	Alistipes indistinctus	True
+Lactobacillus_gasseri	Lactobacillus	gasseri	binomial	Lactobacillus	Lactobacillus gasseri	True
+Fusobacterium_sp._RMA_1065	Fusobacterium		genus_only	Fusobacterium	Fusobacterium sp.	True
+Clostridium_paraputrificum	Clostridium	paraputrificum	binomial	Clostridium	Clostridium paraputrificum	False
+Ruminococcaceae_NK4A214_group_uncultured_rumen_bacterium	Ruminococcaceae NK4A214 group		genus_only	Ruminococcaceae NK4A214 group	Ruminococcaceae NK4A214 group sp.	True
+Kluyvera_georgiana	Kluyvera	georgiana	binomial	Kluyvera	Kluyvera georgiana	True
+Prevotellaceae_NK3B31_group_metagenome	Prevotellaceae NK3B31 group		genus_only	Prevotellaceae NK3B31 group	Prevotellaceae NK3B31 group sp.	True
+Family_XIII_AD3011_group_uncultured_bacterium	Family XIII AD3011 group		genus_only	Family XIII AD3011 group	Family XIII AD3011 group sp.	True
+Cloacibacillus_uncultured_organism	Cloacibacillus		genus_only	Cloacibacillus	Cloacibacillus sp.	True
+Ruminococcaceae_UCG-013_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Bifidobacterium_bifidum	Bifidobacterium	bifidum	binomial	Bifidobacterium	Bifidobacterium bifidum	True
+Barnesiella_uncultured_bacterium	Barnesiella		genus_only	Barnesiella	Barnesiella sp.	True
+Sutturella_timonensis	Sutturella	timonensis	binomial	Sutturella	Sutturella timonensis	False
+Lactobacillus_fermentum	Lactobacillus	fermentum	binomial	Lactobacillus	Lactobacillus fermentum	True
+Bacteroides_massiliensis	Bacteroides	massiliensis	binomial	Bacteroides	Bacteroides massiliensis	True
+Ruminiclostridium_5_uncultured_bacterium	Ruminiclostridium 5		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Bacteroidaceae_bacterium	Bacteroidaceae		genus_only	Bacteroidaceae	Bacteroidaceae sp.	False
+Agathobacter_uncultured_bacterium	Agathobacter		genus_only	Agathobacter	Agathobacter sp.	True
+Parasutterella_secunda	Parasutterella	secunda	binomial	Parasutterella	Parasutterella secunda	True
+Veillonella_uncultured_Veillonellaceae_bacterium	Veillonella		genus_only	Veillonella	Veillonella sp.	True
+Alistipes_obesi	Alistipes	obesi	binomial	Alistipes	Alistipes obesi	True
+Coprobacillus_uncultured_bacterium	Coprobacillus		genus_only	Coprobacillus	Coprobacillus sp.	True
+Family_XIII_AD3011_group_uncultured_organism	Family XIII AD3011 group		genus_only	Family XIII AD3011 group	Family XIII AD3011 group sp.	True
+Bacteroides_salyersiae	Bacteroides	salyersiae	binomial	Bacteroides	Bacteroides salyersiae	True
+Christensenellaceae_R-7_group_gut_metagenome	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Eubacterium_limosum	Eubacterium	limosum	binomial	Eubacterium	Eubacterium limosum	True
+Faecalibacterium_prausnitzii	Faecalibacterium	prausnitzii	binomial	Faecalibacterium	Faecalibacterium prausnitzii	True
+GCA-900066225_uncultured_bacterium	GCA-900066225		genus_only	GCA-900066225	GCA-900066225 sp.	True
+Lachnospiraceae_NK4A136_group_uncultured_organism	Lachnospiraceae NK4A136 group		genus_only	Lachnospiraceae NK4A136 group	Lachnospiraceae NK4A136 group sp.	True
+Fusobacterium_uncultured_organism	Fusobacterium		genus_only	Fusobacterium	Fusobacterium sp.	True
+Fusobacterium_gut_metagenome	Fusobacterium		genus_only	Fusobacterium	Fusobacterium sp.	True
+Family_XIII_AD3011_group_metagenome	Family XIII AD3011 group		genus_only	Family XIII AD3011 group	Family XIII AD3011 group sp.	True
+Ruminococcaceae_UCG-010_gut_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Prevotella_sp._RS2	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Ruminococcaceae_UCG-005_gut_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Culturomica_massiliensis	Culturomica	massiliensis	binomial	Culturomica	Culturomica massiliensis	False
+Raoultella_ornithinolytica	Raoultella	ornithinolytica	binomial	Raoultella	Raoultella ornithinolytica	True
+Butyricimonas_uncultured_bacterium	Butyricimonas		genus_only	Butyricimonas	Butyricimonas sp.	True
+Dolosicoccus_uncultured_bacterium	Dolosicoccus		genus_only	Dolosicoccus	Dolosicoccus sp.	True
+Tyzzerella_uncultured_bacterium	Tyzzerella		genus_only	Tyzzerella	Tyzzerella sp.	True
+Parabacteroides_johnsonii	Parabacteroides	johnsonii	binomial	Parabacteroides	Parabacteroides johnsonii	True
+Coprobacter_uncultured_organism	Coprobacter		genus_only	Coprobacter	Coprobacter sp.	True
+Parabacteroides_uncultured_bacterium	Parabacteroides		genus_only	Parabacteroides	Parabacteroides sp.	True
+Howardella_uncultured_bacterium	Howardella		genus_only	Howardella	Howardella sp.	True
+Alloprevotella_uncultured_bacterium	Alloprevotella		genus_only	Alloprevotella	Alloprevotella sp.	True
+Psychrobacter_Psychrobacter_pulmonis	Psychrobacter	pulmonis	binomial	Psychrobacter	Psychrobacter pulmonis	True
+Sutterella_unidentified	Sutterella		genus_only	Sutterella	Sutterella sp.	True
+Holdemania_sp._Marseille-P2844	Holdemania		genus_only	Holdemania	Holdemania sp.	True
+Paenalcaligenes_uncultured_bacterium	Paenalcaligenes		genus_only	Paenalcaligenes	Paenalcaligenes sp.	True
+Fournierella_uncultured_Firmicutes_bacterium	Fournierella		genus_only	Fournierella	Fournierella sp.	True
+Ruminococcaceae_UCG-005_uncultured_rumen_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Cloacibacillus_uncultured_bacterium	Cloacibacillus		genus_only	Cloacibacillus	Cloacibacillus sp.	True
+Peptostreptococcus_uncultured_bacterium	Peptostreptococcus		genus_only	Peptostreptococcus	Peptostreptococcus sp.	True
+Paraprevotella_unidentified	Paraprevotella		genus_only	Paraprevotella	Paraprevotella sp.	True
+Alloprevotella_gut_metagenome	Alloprevotella		genus_only	Alloprevotella	Alloprevotella sp.	True
+Mailhella_massiliensis	Mailhella	massiliensis	binomial	Mailhella	Mailhella massiliensis	True
+Shuttleworthia_uncultured_bacterium	Shuttleworthia		genus_only	Shuttleworthia	Shuttleworthia sp.	True
+Family_XIII_AD3011_group_uncultured_Eubacterium_sp.	Family XIII AD3011 group		genus_only	Family XIII AD3011 group	Family XIII AD3011 group sp.	True
+Rothia_uncultured_bacterium	Rothia		genus_only	Rothia	Rothia sp.	True
+Enterococcus_uncultured_bacterium	Enterococcus		genus_only	Enterococcus	Enterococcus sp.	True
+Solobacterium_uncultured_bacterium	Solobacterium		genus_only	Solobacterium	Solobacterium sp.	True
+Anaerotruncus_colihominis_DSM_17241	Anaerotruncus	colihominis	binomial	Anaerotruncus	Anaerotruncus colihominis	True
+Streptococcus_salivarius_subsp._thermophilus	Streptococcus	salivarius	binomial	Streptococcus	Streptococcus salivarius	True
+Allisonella_uncultured_bacterium	Allisonella		genus_only	Allisonella	Allisonella sp.	True
+Butyrivibrio_uncultured_bacterium	Butyrivibrio		genus_only	Butyrivibrio	Butyrivibrio sp.	True
+Megasphaera_sp._MH	Megasphaera		genus_only	Megasphaera	Megasphaera sp.	True
+Ruminococcaceae_UCG-005_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Clostridium_sensu_stricto_1_unidentified	Clostridium sensu stricto 1		genus_only	Clostridium sensu stricto 1	Clostridium sensu stricto 1 sp.	True
+Acidaminococcus_intestini	Acidaminococcus	intestini	binomial	Acidaminococcus	Acidaminococcus intestini	True
+Roseburia_uncultured_bacterium	Roseburia		genus_only	Roseburia	Roseburia sp.	True
+Eubacterium_sp._Marseille-P3202	Eubacterium		genus_only	Eubacterium	Eubacterium sp.	True
+Ruminococcus_flavefaciens	Ruminococcus	flavefaciens	binomial	Ruminococcus	Ruminococcus flavefaciens	True
+Lachnospiraceae_FCS020_group_uncultured_organism	Lachnospiraceae FCS020 group		genus_only	Lachnospiraceae FCS020 group	Lachnospiraceae FCS020 group sp.	True
+Rhodococcus_erythropolis	Rhodococcus	erythropolis	binomial	Rhodococcus	Rhodococcus erythropolis	True
+Lachnospiraceae_NK4A136_group_metagenome	Lachnospiraceae NK4A136 group		genus_only	Lachnospiraceae NK4A136 group	Lachnospiraceae NK4A136 group sp.	True
+Lactobacillus_sp._C33LV5	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Faecalitalea_uncultured_bacterium	Faecalitalea		genus_only	Faecalitalea	Faecalitalea sp.	True
+Eubacterium_coprostanoligenes_group_uncultured_rumen_bacterium	Eubacterium	coprostanoligenes group	group	Eubacterium	Eubacterium coprostanoligenes group	True
+Comamonas_testosteroni	Comamonas	testosteroni	binomial	Comamonas	Comamonas testosteroni	True
+Holdemania_massiliensis	Holdemania	massiliensis	binomial	Holdemania	Holdemania massiliensis	True
+Lactobacillus_uncultured_bacterium	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Parabacteroides_sp._HGS0025	Parabacteroides		genus_only	Parabacteroides	Parabacteroides sp.	True
+Ruminococcaceae_UCG-014_uncultured_Ruminococcaceae_bacterium	Ruminococcaceae UCG-014		genus_only	Ruminococcaceae UCG-014	Ruminococcaceae UCG-014 sp.	True
+Prevotellaceae_UCG-001_uncultured_bacterium	Prevotellaceae		genus_only	Prevotellaceae	Prevotellaceae sp.	False
+Ruminococcaceae_UCG-005_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Blautia_uncultured_Blautia_sp.	Blautia		genus_only	Blautia	Blautia sp.	True
+Gemella_uncultured_bacterium	Gemella		genus_only	Gemella	Gemella sp.	True
+Victivallis_uncultured_bacterium	Victivallis		genus_only	Victivallis	Victivallis sp.	True
+Desulfovibrio_fairfieldensis	Desulfovibrio	fairfieldensis	binomial	Desulfovibrio	Desulfovibrio fairfieldensis	True
+Parabacteroides_uncultured_organism	Parabacteroides		genus_only	Parabacteroides	Parabacteroides sp.	True
+Mogibacterium_uncultured_bacterium	Mogibacterium		genus_only	Mogibacterium	Mogibacterium sp.	True
+Slackia_sp._NATTS	Slackia		genus_only	Slackia	Slackia sp.	True
+Christensenellaceae_R-7_group_uncultured_Clostridiaceae_bacterium	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Bacteroides_acidifaciens	Bacteroides	acidifaciens	binomial	Bacteroides	Bacteroides acidifaciens	True
+Fusobacterium_ulcerans_12-1B	Fusobacterium	ulcerans	binomial	Fusobacterium	Fusobacterium ulcerans	True
+GCA-900066575_uncultured_bacterium	GCA-900066575		genus_only	GCA-900066575	GCA-900066575 sp.	True
+Oscillospira_uncultured_bacterium	Oscillospira		genus_only	Oscillospira	Oscillospira sp.	True
+Ruminiclostridium_9_uncultured_organism	Ruminiclostridium 9		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Ruminococcus_gnavus_group_uncultured_bacterium	Ruminococcus	gnavus group	group	Ruminococcus	Ruminococcus gnavus group	True
+Prevotellaceae_UCG-003_uncultured_bacterium	Prevotellaceae		genus_only	Prevotellaceae	Prevotellaceae sp.	False
+Megasphaera_uncultured_Ruminococcus_sp.	Megasphaera		genus_only	Megasphaera	Megasphaera sp.	True
+Defluviitaleaceae_UCG-011_uncultured_bacterium	Defluviitaleaceae		genus_only	Defluviitaleaceae	Defluviitaleaceae sp.	False
+Klebsiella_aerogenes	Klebsiella	aerogenes	binomial	Klebsiella	Klebsiella aerogenes	True
+Intestinimonas_massiliensis	Intestinimonas	massiliensis	binomial	Intestinimonas	Intestinimonas massiliensis	True
+Ruminococcaceae_UCG-008_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Sellimonas_uncultured_organism	Sellimonas		genus_only	Sellimonas	Sellimonas sp.	True
+Acidaminococcus_human_gut_metagenome	Acidaminococcus		genus_only	Acidaminococcus	Acidaminococcus sp.	True
+Leuconostoc_lactis	Leuconostoc	lactis	binomial	Leuconostoc	Leuconostoc lactis	True
+Proteus_mirabilis	Proteus	mirabilis	binomial	Proteus	Proteus mirabilis	True
+Oligella_ureolytica	Oligella	ureolytica	binomial	Oligella	Oligella ureolytica	True
+Eubacterium_infirmum	Eubacterium	infirmum	binomial	Eubacterium	Eubacterium infirmum	True
+Eubacterium_dolichum	Eubacterium	dolichum	binomial	Eubacterium	Eubacterium dolichum	True
+Anaerostipes_hadrus	Anaerostipes	hadrus	binomial	Anaerostipes	Anaerostipes hadrus	True
+uncultured_uncultured_Clostridium_sp.			unclassified	unclassified	unclassified	False
+Ruminiclostridium_6_gut_metagenome	Ruminiclostridium 6		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Fournierella_uncultured_bacterium	Fournierella		genus_only	Fournierella	Fournierella sp.	True
+Fenollaria_timonensis	Fenollaria	timonensis	binomial	Fenollaria	Fenollaria timonensis	False
+Oribacterium_uncultured_bacterium	Oribacterium		genus_only	Oribacterium	Oribacterium sp.	True
+Ruminococcaceae_UCG-014_uncultured_rumen_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Pseudocitrobacter_uncultured_bacterium	Pseudocitrobacter		genus_only	Pseudocitrobacter	Pseudocitrobacter sp.	True
+Selenomonadales_bacterium_Marseille-P2399	Selenomonadales		genus_only	Selenomonadales	Selenomonadales sp.	False
+Clostridioides_difficile	Clostridioides	difficile	binomial	Clostridioides	Clostridioides difficile	True
+Actinomyces_sp._oral_strain_Hal-1065	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Acidaminococcus_uncultured_bacterium	Acidaminococcus		genus_only	Acidaminococcus	Acidaminococcus sp.	True
+Oceanisphaera_uncultured_proteobacterium	Oceanisphaera		genus_only	Oceanisphaera	Oceanisphaera sp.	True
+Methanosphaera_uncultured_archaeon	Methanosphaera		genus_only	Methanosphaera	Methanosphaera sp.	True
+Moryella_human_gut_metagenome	Moryella		genus_only	Moryella	Moryella sp.	True
+Thiopseudomonas_uncultured_Pseudomonas_sp.	Thiopseudomonas		genus_only	Thiopseudomonas	Thiopseudomonas sp.	True
+Christensenellaceae_R-7_group_Clostridiales_bacterium_Marseille-P2846	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Ruminococcus_torques_group_uncultured_organism	Ruminococcus	torques group	group	Ruminococcus	Ruminococcus torques group	True
+Blautia_hydrogenotrophica	Blautia	hydrogenotrophica	binomial	Blautia	Blautia hydrogenotrophica	True
+Raoultibacter_uncultured_bacterium	Raoultibacter		genus_only	Raoultibacter	Raoultibacter sp.	True
+Porphyromonas_unidentified	Porphyromonas		genus_only	Porphyromonas	Porphyromonas sp.	True
+uncultured_Pyramidobacter_sp.			unclassified	unclassified	unclassified	False
+uncultured_Clostridium_phoceensis			unclassified	unclassified	unclassified	False
+Clostridium_sp._CL-6	Clostridium		genus_only	Clostridium	Clostridium sp.	False
+Ruminococcaceae_UCG-013_gut_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Fournierella_uncultured_organism	Fournierella		genus_only	Fournierella	Fournierella sp.	True
+Anaerotruncus_sp._AT3	Anaerotruncus		genus_only	Anaerotruncus	Anaerotruncus sp.	True
+Pseudomonas_otitidis	Pseudomonas	otitidis	binomial	Pseudomonas	Pseudomonas otitidis	True
+Butyricicoccus_pullicaecorum_1.2	Butyricicoccus	pullicaecorum	binomial	Butyricicoccus	Butyricicoccus pullicaecorum	True
+Solobacterium_unidentified	Solobacterium		genus_only	Solobacterium	Solobacterium sp.	True
+Veillonella_magna	Veillonella	magna	binomial	Veillonella	Veillonella magna	True
+Emergencia_timonensis	Emergencia	timonensis	binomial	Emergencia	Emergencia timonensis	False
+Clostridium_sensu_stricto_1_human_gut_metagenome	Clostridium sensu stricto 1		genus_only	Clostridium sensu stricto 1	Clostridium sensu stricto 1 sp.	True
+Ruminococcaceae_UCG-010_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Methanosphaera_Methanosphaera_cuniculi	Methanosphaera	cuniculi	binomial	Methanosphaera	Methanosphaera cuniculi	True
+Corynebacterium_argentoratense	Corynebacterium	argentoratense	binomial	Corynebacterium	Corynebacterium argentoratense	True
+Flavobacterium_uncultured_bacterium	Flavobacterium		genus_only	Flavobacterium	Flavobacterium sp.	True
+Azospirillum_sp._47_25	Azospirillum		genus_only	Azospirillum	Azospirillum sp.	True
+uncultured_Gorbachella_massiliensis			unclassified	unclassified	unclassified	False
+Atopostipes_uncultured_bacterium	Atopostipes		genus_only	Atopostipes	Atopostipes sp.	True
+Marvinbryantia_uncultured_bacterium	Marvinbryantia		genus_only	Marvinbryantia	Marvinbryantia sp.	True
+Eubacterium_coprostanoligenes_group_unidentified	Eubacterium	coprostanoligenes group	group	Eubacterium	Eubacterium coprostanoligenes group	True
+Lachnospiraceae_UCG-010_uncultured_bacterium	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Eubacterium_nodatum_group_uncultured_bacterium	Eubacterium	nodatum group	group	Eubacterium	Eubacterium nodatum group	True
+Butyricimonas_sp._AT11	Butyricimonas		genus_only	Butyricimonas	Butyricimonas sp.	True
+Anaerostipes_uncultured_bacterium	Anaerostipes		genus_only	Anaerostipes	Anaerostipes sp.	True
+Clostridium_baratii_str._Sullivan	Clostridium	baratii	binomial	Clostridium	Clostridium baratii	False
+Veillonella_uncultured_bacterium	Veillonella		genus_only	Veillonella	Veillonella sp.	True
+Collinsella_tanakaei	Collinsella	tanakaei	binomial	Collinsella	Collinsella tanakaei	True
+Paenalcaligenes_uncultured_prokaryote	Paenalcaligenes		genus_only	Paenalcaligenes	Paenalcaligenes sp.	True
+Bacteroides_pectinophilus_group_uncultured_bacterium	Bacteroides	pectinophilus group	group	Bacteroides	Bacteroides pectinophilus group	True
+Cellulosilyticum_uncultured_bacterium	Cellulosilyticum		genus_only	Cellulosilyticum	Cellulosilyticum sp.	True
+Lachnospiraceae_UCG-008_metagenome	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Dielma_fastidiosa	Dielma	fastidiosa	binomial	Dielma	Dielma fastidiosa	True
+Soleaferrea_uncultured_bacterium	Soleaferrea		genus_only	Soleaferrea	Soleaferrea sp.	False
+uncultured_Ruminococcaceae_bacterium			unclassified	unclassified	unclassified	False
+uncultured_Eubacteriaceae_bacterium			unclassified	unclassified	unclassified	False
+Victivallis_unidentified	Victivallis		genus_only	Victivallis	Victivallis sp.	True
+Kluyvera_Pantoea_agglomerans	Kluyvera		genus_only	Kluyvera	Kluyvera sp.	True
+Oxalobacter_formigenes	Oxalobacter	formigenes	binomial	Oxalobacter	Oxalobacter formigenes	True
+Intestinimonas_butyriciproducens	Intestinimonas	butyriciproducens	binomial	Intestinimonas	Intestinimonas butyriciproducens	True
+Alistipes_uncultured_bacterium	Alistipes		genus_only	Alistipes	Alistipes sp.	True
+uncultured_Ruminococcaceae_bacterium			unclassified	unclassified	unclassified	False
+Catabacter_unidentified	Catabacter		genus_only	Catabacter	Catabacter sp.	True
+Corynebacterium_variabile	Corynebacterium	variabile	binomial	Corynebacterium	Corynebacterium variabile	True
+Megasphaera_sp.	Megasphaera		genus_only	Megasphaera	Megasphaera sp.	True
+Erysipelotrichaceae_UCG-006_uncultured_bacterium	Erysipelotrichaceae		genus_only	Erysipelotrichaceae	Erysipelotrichaceae sp.	False
+Parabacteroides_gut_metagenome	Parabacteroides		genus_only	Parabacteroides	Parabacteroides sp.	True
+Streptococcus_sp.	Streptococcus		genus_only	Streptococcus	Streptococcus sp.	True
+Christensenellaceae_R-7_group_bacterium_YE57	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Phocea_massiliensis	Phocea	massiliensis	binomial	Phocea	Phocea massiliensis	True
+Acetitomaculum_Firmicutes_bacterium_CAG_194_44_15	Acetitomaculum		genus_only	Acetitomaculum	Acetitomaculum sp.	True
+Prevotella_2_human_gut_metagenome	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Ruminococcaceae_UCG-013_uncultured_Clostridiales_bacterium	Ruminococcaceae UCG-013		genus_only	Ruminococcaceae UCG-013	Ruminococcaceae UCG-013 sp.	True
+uncultured_Ruminococcaceae_bacterium_Marseille-P3738			unclassified	unclassified	unclassified	False
+Oscillibacter_uncultured_bacterium	Oscillibacter		genus_only	Oscillibacter	Oscillibacter sp.	True
+Eubacterium_sp._CS1_Van	Eubacterium		genus_only	Eubacterium	Eubacterium sp.	True
+Cronobacter_sakazakii	Cronobacter	sakazakii	binomial	Cronobacter	Cronobacter sakazakii	True
+Morganella_uncultured_bacterium	Morganella		genus_only	Morganella	Morganella sp.	True
+Parvimonas_uncultured_bacterium	Parvimonas		genus_only	Parvimonas	Parvimonas sp.	True
+Ruminococcaceae_UCG-003_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Bacteroides_metagenome	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Thiopseudomonas_uncultured_bacterium	Thiopseudomonas		genus_only	Thiopseudomonas	Thiopseudomonas sp.	True
+Oscillibacter_human_gut_metagenome	Oscillibacter		genus_only	Oscillibacter	Oscillibacter sp.	True
+Sutterella_uncultured_organism	Sutterella		genus_only	Sutterella	Sutterella sp.	True
+Faecalitalea_unidentified	Faecalitalea		genus_only	Faecalitalea	Faecalitalea sp.	True
+Lachnospiraceae_NC2004_group_uncultured_bacterium	Lachnospiraceae NC2004 group		genus_only	Lachnospiraceae NC2004 group	Lachnospiraceae NC2004 group sp.	True
+Enorma_massiliensis	Enorma	massiliensis	binomial	Enorma	Enorma massiliensis	True
+Catabacter_hongkongensis	Catabacter	hongkongensis	binomial	Catabacter	Catabacter hongkongensis	True
+Clostridium_innocuum_group_uncultured_organism	Clostridium	innocuum group	group	Clostridium	Clostridium innocuum group	False
+W5053_uncultured_Clostridiales_bacterium	W5053		genus_only	W5053	W5053 sp.	False
+Tissierella_uncultured_bacterium	Tissierella		genus_only	Tissierella	Tissierella sp.	True
+Anaeroglobus_uncultured_bacterium	Anaeroglobus		genus_only	Anaeroglobus	Anaeroglobus sp.	True
+Parasutterella_gut_metagenome	Parasutterella		genus_only	Parasutterella	Parasutterella sp.	True
+Lactobacillus_aviarius_subsp._araffinosus	Lactobacillus	aviarius	binomial	Lactobacillus	Lactobacillus aviarius	True
+Candidatus_Stoquefichus_sp._KLE1796	Candidatus Stoquefichus		genus_only	Candidatus Stoquefichus	Candidatus Stoquefichus sp.	True
+Ruminococcaceae_UCG-003_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Prevotella_7_uncultured_bacterium	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Anaerovibrio_uncultured_bacterium	Anaerovibrio		genus_only	Anaerovibrio	Anaerovibrio sp.	True
+Ruminococcus_sp._A254.MGS-108	Ruminococcus		genus_only	Ruminococcus	Ruminococcus sp.	True
+Olsenella_metagenome	Olsenella		genus_only	Olsenella	Olsenella sp.	True
+Bifidobacterium_uncultured_bacterium	Bifidobacterium		genus_only	Bifidobacterium	Bifidobacterium sp.	True
+uncultured_uncultured_Firmicutes_bacterium			unclassified	unclassified	unclassified	False
+Prevotellaceae_UCG-001_Marseilla_massiliensis	Prevotellaceae UCG-001		genus_only	Prevotellaceae UCG-001	Prevotellaceae UCG-001 sp.	True
+Campylobacter_unidentified	Campylobacter		genus_only	Campylobacter	Campylobacter sp.	True
+uncultured_Prevotella_sp._KHD1			unclassified	unclassified	unclassified	False
+Lachnospiraceae_UCG-004_uncultured_bacterium	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Acinetobacter_Acinetobacter_calcoaceticus	Acinetobacter	calcoaceticus	binomial	Acinetobacter	Acinetobacter calcoaceticus	True
+Ruminiclostridium_9_uncultured_bacterium	Ruminiclostridium 9		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Streptococcus_sobrinus	Streptococcus	sobrinus	binomial	Streptococcus	Streptococcus sobrinus	True
+Sporosarcina_uncultured_bacterium	Sporosarcina		genus_only	Sporosarcina	Sporosarcina sp.	True
+Staphylococcus_Staphylococcus_aureus	Staphylococcus	aureus	binomial	Staphylococcus	Staphylococcus aureus	True
+Prevotella_9_human_gut_metagenome	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+uncultured_uncultured_prokaryote			unclassified	unclassified	unclassified	False
+Bacteroides_Bacteroides_sp._SB5	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Olsenella_bacterium_OL-1	Olsenella		genus_only	Olsenella	Olsenella sp.	True
+Actinomyces_Actinomyces_turicensis_ACS-279-V-Col4	Actinomyces	turicensis	binomial	Actinomyces	Actinomyces turicensis	True
+Synergistes_Synergistes_jonesii	Synergistes	jonesii	binomial	Synergistes	Synergistes jonesii	True
+Selenomonas_bacterium_mpn-isolate_group_9	Selenomonas		genus_only	Selenomonas	Selenomonas sp.	True
+Anaerotruncus_Anaerotruncus_rubiinfantis	Anaerotruncus	rubiinfantis	binomial	Anaerotruncus	Anaerotruncus rubiinfantis	True
+Parabacteroides_Parabacteroides_chinchillae	Parabacteroides	chinchillae	binomial	Parabacteroides	Parabacteroides chinchillae	True
+Atopobium_unidentified	Atopobium		genus_only	Atopobium	Atopobium sp.	True
+uncultured_swine_fecal_bacterium_SD-Cel5			unclassified	unclassified	unclassified	False
+Atopobium_uncultured_Actinomyces_sp.	Atopobium		genus_only	Atopobium	Atopobium sp.	True
+Streptococcus_Streptococcus_dentirousetti	Streptococcus	dentirousetti	binomial	Streptococcus	Streptococcus dentirousetti	True
+Myroides_bacterium_B63(2013)	Myroides		genus_only	Myroides	Myroides sp.	True
+Ruminococcaceae_UCG-009_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Alloprevotella_uncultured_Alloprevotella_sp.	Alloprevotella		genus_only	Alloprevotella	Alloprevotella sp.	True
+Oceanimonas_sp._3-23(2010)	Oceanimonas		genus_only	Oceanimonas	Oceanimonas sp.	True
+Romboutsia_sp._MT17	Romboutsia		genus_only	Romboutsia	Romboutsia sp.	True
+Gordonibacter_unidentified	Gordonibacter		genus_only	Gordonibacter	Gordonibacter sp.	True
+Faecalicoccus_pleomorphus	Faecalicoccus	pleomorphus	binomial	Faecalicoccus	Faecalicoccus pleomorphus	True
+Bacteroides_sp._Marseille-P2653	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Lactobacillus_ingluviei	Lactobacillus	ingluviei	binomial	Lactobacillus	Lactobacillus ingluviei	True
+Butyrivibrio_uncultured_organism	Butyrivibrio		genus_only	Butyrivibrio	Butyrivibrio sp.	True
+Prevotellaceae_NK3B31_group_uncultured_bacterium	Prevotellaceae NK3B31 group		genus_only	Prevotellaceae NK3B31 group	Prevotellaceae NK3B31 group sp.	True
+Anaerosporobacter_uncultured_bacterium	Anaerosporobacter		genus_only	Anaerosporobacter	Anaerosporobacter sp.	True
+Paenibacillus_taiwanensis	Paenibacillus	taiwanensis	binomial	Paenibacillus	Paenibacillus taiwanensis	True
+Allobaculum_uncultured_Allobaculum_sp.	Allobaculum		genus_only	Allobaculum	Allobaculum sp.	True
+Prevotella_6_uncultured_bacterium	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Ruminococcaceae_UCG-010_uncultured_organism	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Ruminococcus_torques_group_Bariatricus_massiliensis	Ruminococcus	torques	binomial	Ruminococcus	Ruminococcus torques	True
+Prevotella_bivia	Prevotella	bivia	binomial	Prevotella	Prevotella bivia	True
+Plesiomonas_uncultured_bacterium	Plesiomonas		genus_only	Plesiomonas	Plesiomonas sp.	True
+Lachnospiraceae_NK3A20_group_Lachnospiraceae_bacterium_DJF_VP52	Lachnospiraceae NK3A20 group		genus_only	Lachnospiraceae NK3A20 group	Lachnospiraceae NK3A20 group sp.	True
+Ruminococcus_gauvreauii_group_uncultured_rumen_bacterium	Ruminococcus	gauvreauii group	group	Ruminococcus	Ruminococcus gauvreauii group	True
+Rikenellaceae_RC9_gut_group_uncultured_beta_proteobacterium	Rikenellaceae		genus_only	Rikenellaceae	Rikenellaceae sp.	False
+Ezakiella_Tissierellia_bacterium_S7-1-4	Ezakiella		genus_only	Ezakiella	Ezakiella sp.	True
+Parabacteroides_swine_fecal_bacterium_SD-Xyl6	Parabacteroides		genus_only	Parabacteroides	Parabacteroides sp.	True
+Streptococcus_salivarius_subsp._salivarius	Streptococcus	salivarius	binomial	Streptococcus	Streptococcus salivarius	True
+Edwardsiella_Edwardsiella_tarda	Edwardsiella	tarda	binomial	Edwardsiella	Edwardsiella tarda	True
+Eubacterium_fissicatena_group_uncultured_bacterium	Eubacterium	fissicatena group	group	Eubacterium	Eubacterium fissicatena group	True
+Lactonifactor_Lactonifactor_longoviformis	Lactonifactor	longoviformis	binomial	Lactonifactor	Lactonifactor longoviformis	True
+Pygmaiobacter_uncultured_bacterium	Pygmaiobacter		genus_only	Pygmaiobacter	Pygmaiobacter sp.	True
+Catenisphaera_Chlamydia_trachomatis	Catenisphaera		genus_only	Catenisphaera	Catenisphaera sp.	True
+Porphyromonas_asaccharolytica	Porphyromonas	asaccharolytica	binomial	Porphyromonas	Porphyromonas asaccharolytica	True
+Porphyromonas_sp._HMSC077F02	Porphyromonas		genus_only	Porphyromonas	Porphyromonas sp.	True
+Chryseobacterium_uncultured_bacterium	Chryseobacterium		genus_only	Chryseobacterium	Chryseobacterium sp.	True
+Lactobacillus_casei	Lactobacillus	casei	binomial	Lactobacillus	Lactobacillus casei	True
+Lachnospiraceae_FCS020_group_metagenome	Lachnospiraceae FCS020 group		genus_only	Lachnospiraceae FCS020 group	Lachnospiraceae FCS020 group sp.	True
+Dorea_Dorea_formicigenerans_ATCC_27755	Dorea	formicigenerans	binomial	Dorea	Dorea formicigenerans	True
+Ruminiclostridium_1_uncultured_bacterium	Ruminiclostridium 1		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Oscillibacter_uncultured_organism	Oscillibacter		genus_only	Oscillibacter	Oscillibacter sp.	True
+uncultured_uncultured_Ruminococcaceae_bacterium			unclassified	unclassified	unclassified	False
+Catenisphaera_uncultured_rumen_bacterium	Catenisphaera		genus_only	Catenisphaera	Catenisphaera sp.	True
+Peptococcus_uncultured_organism	Peptococcus		genus_only	Peptococcus	Peptococcus sp.	True
+Paraeggerthella_sp._SNR40-432	Paraeggerthella		genus_only	Paraeggerthella	Paraeggerthella sp.	True
+Ruminococcus_torques_group_uncultured_Clostridium_sp.	Ruminococcus		genus_only	Ruminococcus	Ruminococcus sp.	True
+Candidatus_Melainabacteria_bacterium_MEL.A1_Candidatus_Melainabacteria_bacterium_MEL.A1			unclassified	unclassified	unclassified	False
+Butyricimonas_Butyricimonas_sp._Marseille-P2440	Butyricimonas		genus_only	Butyricimonas	Butyricimonas sp.	True
+Ruminococcus_1_uncultured_bacterium	Ruminococcus 1		genus_only	Ruminococcus	Ruminococcus sp.	True
+Eubacterium_oxidoreducens_group_uncultured_bacterium	Eubacterium	oxidoreducens group	group	Eubacterium	Eubacterium oxidoreducens group	True
+Prevotella_Prevotella_buccalis_DNF00853	Prevotella	buccalis	binomial	Prevotella	Prevotella buccalis	True
+Paeniclostridium_Paeniclostridium_sordellii	Paeniclostridium	sordellii	binomial	Paeniclostridium	Paeniclostridium sordellii	True
+Sporosarcina_Sporosarcina_pasteurii	Sporosarcina	pasteurii	binomial	Sporosarcina	Sporosarcina pasteurii	True
+Clostridium_sensu_stricto_2_Clostridium_sp._E001	Clostridium sensu stricto 2		genus_only	Clostridium sensu stricto 2	Clostridium sensu stricto 2 sp.	True
+Porphyromonas_Porphyromonas_sp._HMSC065F10	Porphyromonas		genus_only	Porphyromonas	Porphyromonas sp.	True
+Acinetobacter_Acinetobacter_lwoffii	Acinetobacter	lwoffii	binomial	Acinetobacter	Acinetobacter lwoffii	True
+Oribacterium_parvum_ACB1	Oribacterium	parvum	binomial	Oribacterium	Oribacterium parvum	True
+Dolosicoccus_Dolosicoccus_paucivorans	Dolosicoccus	paucivorans	binomial	Dolosicoccus	Dolosicoccus paucivorans	True
+Ruminococcus_1_human_gut_metagenome	Ruminococcus 1		genus_only	Ruminococcus	Ruminococcus sp.	True
+Ruminiclostridium_9_metagenome	Ruminiclostridium 9		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Sellimonas_uncultured_Firmicutes_bacterium	Sellimonas		genus_only	Sellimonas	Sellimonas sp.	True
+Musa_itinerans_Musa_itinerans	Musa itinerans		genus_only	Musa itinerans	Musa itinerans sp.	True
+Ruminiclostridium_9_uncultured_rumen_bacterium	Ruminiclostridium 9		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Odoribacter_uncultured_bacterium	Odoribacter		genus_only	Odoribacter	Odoribacter sp.	True
+S5-A14a_Clostridiales_bacterium_S5-A14a	S5-A14a		genus_only	S5-A14a	S5-A14a sp.	False
+Candidatus_Soleaferrea_uncultured_Anaerotruncus_sp.	Candidatus Soleaferrea		genus_only	Candidatus Soleaferrea	Candidatus Soleaferrea sp.	True
+Sneathia_Sneathia_amnii	Sneathia	amnii	binomial	Sneathia	Sneathia amnii	True
+Clostridium_sp._K4410.MGS-306_Clostridium_sp._K4410.MGS-306			unclassified	unclassified	unclassified	False
+Coprobacter_Gabonia_massiliensis	Coprobacter		genus_only	Coprobacter	Coprobacter sp.	True
+Faecalitalea_Eubacterium_sp._1-5	Faecalitalea		genus_only	Faecalitalea	Faecalitalea sp.	True
+Enorma_uncultured_bacterium	Enorma		genus_only	Enorma	Enorma sp.	True
+Proteiniphilum_uncultured_bacterium	Proteiniphilum		genus_only	Proteiniphilum	Proteiniphilum sp.	True
+Raoultibacter_Raoultibacter_massiliensis	Raoultibacter	massiliensis	binomial	Raoultibacter	Raoultibacter massiliensis	True
+Kocuria_Kocuria_carniphila	Kocuria	carniphila	binomial	Kocuria	Kocuria carniphila	True
+uncultured_uncultured_Ruminococcus_sp.			unclassified	unclassified	unclassified	False
+Desulfovibrio_uncultured_bacterium	Desulfovibrio		genus_only	Desulfovibrio	Desulfovibrio sp.	True
+Mogibacterium_Mobilibacterium_timonense	Mogibacterium		genus_only	Mogibacterium	Mogibacterium sp.	True
+Abiotrophia_uncultured_bacterium	Abiotrophia		genus_only	Abiotrophia	Abiotrophia sp.	True
+p-1088-a5_gut_group_uncultured_bacterium	p-1088-a5		genus_only	p-1088-a5	p-1088-a5 sp.	False
+Lactobacillus_Lactobacillus_pontis	Lactobacillus	pontis	binomial	Lactobacillus	Lactobacillus pontis	True
+Myroides_bacterium_14W235	Myroides		genus_only	Myroides	Myroides sp.	True
+Dialister_Dialister_pneumosintes	Dialister	pneumosintes	binomial	Dialister	Dialister pneumosintes	True
+Facklamia_uncultured_bacterium	Facklamia		genus_only	Facklamia	Facklamia sp.	True
+Eubacterium_nodatum_group_uncultured_rumen_bacterium_3C28d-4	Eubacterium		genus_only	Eubacterium	Eubacterium sp.	True
+Bacteroides_uncultured_organism	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+GCA-900066575_uncultured_organism	GCA-900066575		genus_only	GCA-900066575	GCA-900066575 sp.	True
+Bacteroides_Bacteroides_faecichinchillae	Bacteroides	faecichinchillae	binomial	Bacteroides	Bacteroides faecichinchillae	True
+Oscillibacter_Oscillibacter_ruminantium_GH1	Oscillibacter	ruminantium	binomial	Oscillibacter	Oscillibacter ruminantium	True
+Candidatus_Soleaferrea_Bittarella_massiliensis	Candidatus Soleaferrea		genus_only	Candidatus Soleaferrea	Candidatus Soleaferrea sp.	True
+Actinomyces_Actinomyces_sp._oral_clone_CT047	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Corynebacterium_1_Corynebacterium_maris_DSM_45190	Corynebacterium 1	maris	binomial	Corynebacterium 1	Corynebacterium 1 maris	True
+Christensenellaceae_R-7_group_uncultured_rumen_bacterium	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Bifidobacterium_Bifidobacterium_pullorum	Bifidobacterium	pullorum	binomial	Bifidobacterium	Bifidobacterium pullorum	True
+Harryflintia_Provencibacterium_massiliense	Harryflintia		genus_only	Harryflintia	Harryflintia sp.	True
+Moryella_uncultured_bacterium	Moryella		genus_only	Moryella	Moryella sp.	True
+Sanguibacteroides_Gabonibacter_massiliensis	Sanguibacteroides		genus_only	Sanguibacteroides	Sanguibacteroides sp.	True
+Oscillibacter_Oscillibacter_sp._Marseille-P3260	Oscillibacter		genus_only	Oscillibacter	Oscillibacter sp.	True
+Weissella_Weissella_paramesenteroides	Weissella	paramesenteroides	binomial	Weissella	Weissella paramesenteroides	True
+Ruminiclostridium_5_Neglecta_timonensis	Ruminiclostridium 5		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Paenalcaligenes_Paenalcaligenes_hominis	Paenalcaligenes	hominis	binomial	Paenalcaligenes	Paenalcaligenes hominis	True
+Erysipelothrix_uncultured_bacterium	Erysipelothrix		genus_only	Erysipelothrix	Erysipelothrix sp.	True
+Actinomyces_Actinomyces_graevenitzii_F0530	Actinomyces	graevenitzii	binomial	Actinomyces	Actinomyces graevenitzii	True
+Corynebacterium_1_Corynebacterium_kroppenstedtii	Corynebacterium 1	kroppenstedtii	binomial	Corynebacterium 1	Corynebacterium 1 kroppenstedtii	True
+Prevotella_1_uncultured_bacterium	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Lachnospiraceae_NK4B4_group_uncultured_bacterium	Lachnospiraceae NK4B4 group		genus_only	Lachnospiraceae NK4B4 group	Lachnospiraceae NK4B4 group sp.	True
+Streptococcus_Streptococcus_urinalis_FB127-CNA-2	Streptococcus	urinalis	binomial	Streptococcus	Streptococcus urinalis	True
+Olsenella_uncultured_bacterium	Olsenella		genus_only	Olsenella	Olsenella sp.	True
+Succinivibrio_metagenome	Succinivibrio		genus_only	Succinivibrio	Succinivibrio sp.	True
+Gottschalkia_uncultured_bacterium	Gottschalkia		genus_only	Gottschalkia	Gottschalkia sp.	True
+Bifidobacterium_Bifidobacterium_breve	Bifidobacterium	breve	binomial	Bifidobacterium	Bifidobacterium breve	True
+Staphylococcus_Staphylococcus_saprophyticus_subsp._saprophyticus	Staphylococcus	saprophyticus	binomial	Staphylococcus	Staphylococcus saprophyticus	True
+Ruminococcus_2_Ruminococcus_bromii_L2-63	Ruminococcus 2	bromii	binomial	Ruminococcus	Ruminococcus bromii	True
+uncultured_Intestinimonas_gabonensis			unclassified	unclassified	unclassified	False
+uncultured_uncultured_Peptococcaceae_bacterium			unclassified	unclassified	unclassified	False
+Wohlfahrtiimonas_Wohlfahrtiimonas_chitiniclastica_SH04	Wohlfahrtiimonas	chitiniclastica	binomial	Wohlfahrtiimonas	Wohlfahrtiimonas chitiniclastica	True
+Lactobacillus_Lactobacillus_alimentarius	Lactobacillus	alimentarius	binomial	Lactobacillus	Lactobacillus alimentarius	True
+Finegoldia_uncultured_bacterium	Finegoldia		genus_only	Finegoldia	Finegoldia sp.	True
+Leuconostoc_Leuconostoc_citreum	Leuconostoc	citreum	binomial	Leuconostoc	Leuconostoc citreum	True
+Prevotella_Chlamydia_trachomatis	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Alcaligenes_Alcaligenes_faecalis	Alcaligenes	faecalis	binomial	Alcaligenes	Alcaligenes faecalis	True
+Mogibacterium_Mogibacterium_vescum	Mogibacterium	vescum	binomial	Mogibacterium	Mogibacterium vescum	True
+Sellimonas_Lachnoclostridium_phocaeense	Sellimonas		genus_only	Sellimonas	Sellimonas sp.	True
+Treponema_2_Treponema_succinifaciens_DSM_2489	Treponema 2	succinifaciens	binomial	Treponema 2	Treponema 2 succinifaciens	True
+Odoribacter_uncultured_organism	Odoribacter		genus_only	Odoribacter	Odoribacter sp.	True
+Selenomonas_Selenomonas_lacticifex	Selenomonas	lacticifex	binomial	Selenomonas	Selenomonas lacticifex	True
+TM7_phylum_sp._oral_clone_FR058_TM7_phylum_sp._oral_clone_FR058	TM7		genus_only	TM7	TM7 sp.	False
+Anaerostipes_Clostridiales_bacterium_VE202-09	Anaerostipes		genus_only	Anaerostipes	Anaerostipes sp.	True
+Fusobacterium_uncultured_Fusobacterium_sp.	Fusobacterium		genus_only	Fusobacterium	Fusobacterium sp.	True
+Robinsoniella_unidentified	Robinsoniella		genus_only	Robinsoniella	Robinsoniella sp.	True
+Enorma_Enorma_timonensis	Enorma	timonensis	binomial	Enorma	Enorma timonensis	True
+Merdibacter_uncultured_bacterium	Merdibacter		genus_only	Merdibacter	Merdibacter sp.	True
+Erysipelatoclostridium_uncultured_bacterium	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+Escherichia-Shigella_Streptomyces_sp._Q1	Escherichia-Shigella		genus_only	Escherichia-Shigella	Escherichia-Shigella sp.	True
+uncultured_uncultured_archaeon			unclassified	unclassified	unclassified	False
+Anaerofustis_Anaerofustis_sp._DJF_B256	Anaerofustis		genus_only	Anaerofustis	Anaerofustis sp.	True
+Lactococcus_uncultured_Firmicutes_bacterium	Lactococcus		genus_only	Lactococcus	Lactococcus sp.	True
+mouse_gut_metagenome_mouse_gut_metagenome			unclassified	unclassified	unclassified	False
+Proteocatella_Frigovirgula_sp._canine_oral_taxon_032	Proteocatella		genus_only	Proteocatella	Proteocatella sp.	True
+Lachnoclostridium_uncultured_bacterium	Lachnoclostridium		genus_only	Lachnoclostridium	Lachnoclostridium sp.	True
+Streptococcus_Streptococcus_agalactiae	Streptococcus	agalactiae	binomial	Streptococcus	Streptococcus agalactiae	True
+Catabacter_Christensenella_massiliensis	Catabacter		genus_only	Catabacter	Catabacter sp.	True
+Fastidiosipila_Clostridiales_bacterium_oral_clone_MCE3_9	Fastidiosipila		genus_only	Fastidiosipila	Fastidiosipila sp.	True
+Subdoligranulum_uncultured_Faecalibacterium_sp.	Subdoligranulum		genus_only	Subdoligranulum	Subdoligranulum sp.	True
+Erysipelatoclostridium_uncultured_organism	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+Lachnospiraceae_UCG-007_uncultured_bacterium	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Ruminiclostridium_Massilioclostridium_coli	Ruminiclostridium		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Jeotgalicoccus_uncultured_bacterium	Jeotgalicoccus		genus_only	Jeotgalicoccus	Jeotgalicoccus sp.	True
+W5053_uncultured_bacterium	W5053		genus_only	W5053	W5053 sp.	False
+Lachnospiraceae_UCG-002_uncultured_Firmicutes_bacterium	Lachnospiraceae UCG-002		genus_only	Lachnospiraceae UCG-002	Lachnospiraceae UCG-002 sp.	True
+Anaerococcus_uncultured_organism	Anaerococcus		genus_only	Anaerococcus	Anaerococcus sp.	True
+Clostridium_sensu_stricto_6_Clostridium_bornimense	Clostridium sensu stricto 6	bornimense	binomial	Clostridium sensu stricto 6	Clostridium sensu stricto 6 bornimense	True
+Olsenella_Olsenella_sp._Marseille-P2300	Olsenella		genus_only	Olsenella	Olsenella sp.	True
+Ruminococcaceae_UCG-010_bacterium_enrichment_culture_clone_BBMC-9	Ruminococcaceae UCG-010		genus_only	Ruminococcaceae UCG-010	Ruminococcaceae UCG-010 sp.	True
+Lampropedia_Lampropedia_puyangensis	Lampropedia	puyangensis	binomial	Lampropedia	Lampropedia puyangensis	True
+Gordonibacter_Denitrobacterium_sp._CCUG_45665	Gordonibacter		genus_only	Gordonibacter	Gordonibacter sp.	True
+Anaerococcus_uncultured_bacterium	Anaerococcus		genus_only	Anaerococcus	Anaerococcus sp.	True
+Ignatzschineria_Ignatzschineria_indica	Ignatzschineria	indica	binomial	Ignatzschineria	Ignatzschineria indica	True
+Papillibacter_uncultured_bacterium	Papillibacter		genus_only	Papillibacter	Papillibacter sp.	True
+Succinatimonas_unidentified	Succinatimonas		genus_only	Succinatimonas	Succinatimonas sp.	True
+uncultured_Thermoanaerobacterales_bacterium_uncultured_Thermoanaerobacterales_bacterium			unclassified	unclassified	unclassified	False
+Caproiciproducens_uncultured_bacterium	Caproiciproducens		genus_only	Caproiciproducens	Caproiciproducens sp.	True
+Pediococcus_Pediococcus_pentosaceus	Pediococcus	pentosaceus	binomial	Pediococcus	Pediococcus pentosaceus	True
+Acetanaerobacterium_uncultured_rumen_bacterium	Acetanaerobacterium		genus_only	Acetanaerobacterium	Acetanaerobacterium sp.	True
+Erysipelatoclostridium_bacterium_ic1391	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+Lactobacillus_Lactobacillus_delbrueckii_subsp._bulgaricus	Lactobacillus	delbrueckii	binomial	Lactobacillus	Lactobacillus delbrueckii	True
+Anaerofilum_metagenome	Anaerofilum		genus_only	Anaerofilum	Anaerofilum sp.	True
+Streptococcus_Streptococcus_thermophilus_TH1435	Streptococcus	thermophilus	binomial	Streptococcus	Streptococcus thermophilus	True
+Marinospirillum_uncultured_bacterium	Marinospirillum		genus_only	Marinospirillum	Marinospirillum sp.	True
+Dialister_Dialister_succinatiphilus_YIT_11850	Dialister	succinatiphilus	binomial	Dialister	Dialister succinatiphilus	True
+Olsenella_uncultured_Olsenella_sp.	Olsenella		genus_only	Olsenella	Olsenella sp.	True
+Ruminococcaceae_UCG-010_uncultured_Firmicutes_bacterium	Ruminococcaceae UCG-010		genus_only	Ruminococcaceae UCG-010	Ruminococcaceae UCG-010 sp.	True
+Flavobacterium_Flavobacterium_ummariense	Flavobacterium	ummariense	binomial	Flavobacterium	Flavobacterium ummariense	True
+Desulfovibrio_uncultured_Desulfovibrionaceae_bacterium	Desulfovibrio		genus_only	Desulfovibrio	Desulfovibrio sp.	True
+Erysipelatoclostridium_Clostridiales_bacterium_VE202-01	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+Pediococcus_Pediococcus_acidilactici	Pediococcus	acidilactici	binomial	Pediococcus	Pediococcus acidilactici	True
+Pygmaiobacter_Pygmaiobacter_massiliensis	Pygmaiobacter	massiliensis	binomial	Pygmaiobacter	Pygmaiobacter massiliensis	True
+Scardovia_Scardovia_wiggsiae_F0424	Scardovia	wiggsiae	binomial	Scardovia	Scardovia wiggsiae	True
+Ruminococcaceae_UCG-013_uncultured_Clostridiaceae_bacterium	Ruminococcaceae UCG-013		genus_only	Ruminococcaceae UCG-013	Ruminococcaceae UCG-013 sp.	True
+Erysipelatoclostridium_Beduini_massiliensis	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+dgA-11_gut_group_uncultured_bacterium	dgA-11		genus_only	dgA-11	dgA-11 sp.	False
+Bacteroides_Bacteroides_sp._Marseille-P3166	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Vagococcus_Vagococcus_teuberi	Vagococcus	teuberi	binomial	Vagococcus	Vagococcus teuberi	True
+Comamonas_Comamonas_aquatica	Comamonas	aquatica	binomial	Comamonas	Comamonas aquatica	True
+Bacteroides_Bacteroides_oleiciplenus_YIT_12058	Bacteroides	oleiciplenus	binomial	Bacteroides	Bacteroides oleiciplenus	True
+Howardella_Catonella_sp._oral_clone_AH153	Howardella		genus_only	Howardella	Howardella sp.	True
+Sutterella_Burkholderia_sp._K4410.MGS-135	Sutterella		genus_only	Sutterella	Sutterella sp.	True
+Corynebacterium_1_Corynebacterium_xerosis	Corynebacterium 1	xerosis	binomial	Corynebacterium 1	Corynebacterium 1 xerosis	True
+Aggregatibacter_uncultured_bacterium	Aggregatibacter		genus_only	Aggregatibacter	Aggregatibacter sp.	True
+Prevotella_2_metagenome	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+uncultured_uncultured_delta_proteobacterium			unclassified	unclassified	unclassified	False
+Peptoniphilus_uncultured_bacterium	Peptoniphilus		genus_only	Peptoniphilus	Peptoniphilus sp.	True
+Fastidiosipila_uncultured_bacterium	Fastidiosipila		genus_only	Fastidiosipila	Fastidiosipila sp.	True
+Lachnospiraceae_NC2004_group_uncultured_organism	Lachnospiraceae NC2004 group		genus_only	Lachnospiraceae NC2004 group	Lachnospiraceae NC2004 group sp.	True
+Phascolarctobacterium_uncultured_Veillonellaceae_bacterium	Phascolarctobacterium		genus_only	Phascolarctobacterium	Phascolarctobacterium sp.	True
+Prevotella_7_unidentified	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Coprobacter_uncultured_bacterium	Coprobacter		genus_only	Coprobacter	Coprobacter sp.	True
+Kurthia_uncultured_bacterium	Kurthia		genus_only	Kurthia	Kurthia sp.	True
+Pyramidobacter_uncultured_bacterium	Pyramidobacter		genus_only	Pyramidobacter	Pyramidobacter sp.	True
+Sphingobacterium_bacterium_enrichment_culture_clone_NCAAH_15N2	Sphingobacterium		genus_only	Sphingobacterium	Sphingobacterium sp.	True
+Prevotella_6_Prevotella_sp._S7-1-8	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Christensenellaceae_R-7_group_uncultured_Clostridium_sp.	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Ruminococcus_gauvreauii_group_uncultured_bacterium	Ruminococcus	gauvreauii group	group	Ruminococcus	Ruminococcus gauvreauii group	True
+Enterococcus_Enterococcus_columbae	Enterococcus	columbae	binomial	Enterococcus	Enterococcus columbae	True
+Pseudomonas_Pseudomonas_stutzeri	Pseudomonas	stutzeri	binomial	Pseudomonas	Pseudomonas stutzeri	True
+Murimonas_uncultured_bacterium	Murimonas		genus_only	Murimonas	Murimonas sp.	True
+Collinsella_Collinsella_bouchesdurhonensis	Collinsella	bouchesdurhonensis	binomial	Collinsella	Collinsella bouchesdurhonensis	True
+Lachnoclostridium_human_gut_metagenome	Lachnoclostridium		genus_only	Lachnoclostridium	Lachnoclostridium sp.	True
+Rothia_Rothia_mucilaginosa	Rothia	mucilaginosa	binomial	Rothia	Rothia mucilaginosa	True
+Actinomyces_Actinomyces_haliotis	Actinomyces	haliotis	binomial	Actinomyces	Actinomyces haliotis	True
+Lactobacillus_Lactobacillus_murinus	Lactobacillus	murinus	binomial	Lactobacillus	Lactobacillus murinus	True
+Dietzia_uncultured_bacterium	Dietzia		genus_only	Dietzia	Dietzia sp.	True
+Sutterella_metagenome	Sutterella		genus_only	Sutterella	Sutterella sp.	True
+Staphylococcus_Staphylococcus_carnosus_subsp._carnosus	Staphylococcus	carnosus	binomial	Staphylococcus	Staphylococcus carnosus	True
+Ruminococcaceae_UCG-013_uncultured_Firmicutes_bacterium	Ruminococcaceae UCG-013		genus_only	Ruminococcaceae UCG-013	Ruminococcaceae UCG-013 sp.	True
+Ruminococcaceae_UCG-007_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Erysipelotrichaceae_UCG-004_gut_metagenome	Erysipelotrichaceae		genus_only	Erysipelotrichaceae	Erysipelotrichaceae sp.	False
+Murdochiella_Murdochiella_massiliensis	Murdochiella	massiliensis	binomial	Murdochiella	Murdochiella massiliensis	True
+Parasutterella_Burkholderiales_bacterium_YL45	Parasutterella		genus_only	Parasutterella	Parasutterella sp.	True
+Succiniclasticum_gut_metagenome	Succiniclasticum		genus_only	Succiniclasticum	Succiniclasticum sp.	True
+Bacteroides_Bacteroides_sp._Marseille-P3108	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Gemmobacter_uncultured_bacterium	Gemmobacter		genus_only	Gemmobacter	Gemmobacter sp.	True
+Parabacteroides_Parabacteroides_sp._MC_17	Parabacteroides		genus_only	Parabacteroides	Parabacteroides sp.	True
+Ignavigranum_uncultured_bacterium	Ignavigranum		genus_only	Ignavigranum	Ignavigranum sp.	True
+Alistipes_Alistipes_sp._CHKCI003	Alistipes		genus_only	Alistipes	Alistipes sp.	True
+Candidatus_Saccharimonas_uncultured_bacterium			unclassified	unclassified	unclassified	False
+Lachnoclostridium_5_uncultured_bacterium	Lachnoclostridium 5		genus_only	Lachnoclostridium 5	Lachnoclostridium 5 sp.	True
+Acetoanaerobium_uncultured_bacterium	Acetoanaerobium		genus_only	Acetoanaerobium	Acetoanaerobium sp.	True
+Elusimicrobium_uncultured_bacterium	Elusimicrobium		genus_only	Elusimicrobium	Elusimicrobium sp.	True
+GCA-900066225_Massilimaliae_massiliensis	GCA-900066225		genus_only	GCA-900066225	GCA-900066225 sp.	True
+Corynebacterium_1_Corynebacterium_casei	Corynebacterium 1	casei	binomial	Corynebacterium 1	Corynebacterium 1 casei	True
+Slackia_unidentified	Slackia		genus_only	Slackia	Slackia sp.	True
+Parabacteroides_Parabacteroides_faecis	Parabacteroides	faecis	binomial	Parabacteroides	Parabacteroides faecis	True
+Gelidibacter_uncultured_bacterium	Gelidibacter		genus_only	Gelidibacter	Gelidibacter sp.	True
+Akkermansia_unidentified	Akkermansia		genus_only	Akkermansia	Akkermansia sp.	True
+Megamonas_Megamonas_funiformis_YIT_11815	Megamonas	funiformis	binomial	Megamonas	Megamonas funiformis	True
+Roseovarius_uncultured_bacterium	Roseovarius		genus_only	Roseovarius	Roseovarius sp.	True
+Anaerofustis_unidentified	Anaerofustis		genus_only	Anaerofustis	Anaerofustis sp.	True
+Parasutterella_uncultured_bacterium	Parasutterella		genus_only	Parasutterella	Parasutterella sp.	True
+Eubacterium_coprostanoligenes_group_uncultured_Clostridium_sp.	Eubacterium		genus_only	Eubacterium	Eubacterium sp.	True
+Tyzzerella_uncultured_Firmicutes_bacterium	Tyzzerella		genus_only	Tyzzerella	Tyzzerella sp.	True
+GCA-900066225_unidentified	GCA-900066225		genus_only	GCA-900066225	GCA-900066225 sp.	True
+Staphylococcus_Staphylococcus_sciuri	Staphylococcus	sciuri	binomial	Staphylococcus	Staphylococcus sciuri	True
+Pseudomonas_uncultured_bacterium	Pseudomonas		genus_only	Pseudomonas	Pseudomonas sp.	True
+Jeotgalibaca_uncultured_bacterium	Jeotgalibaca		genus_only	Jeotgalibaca	Jeotgalibaca sp.	True
+Johnsonella_uncultured_Lachnospiraceae_bacterium	Johnsonella		genus_only	Johnsonella	Johnsonella sp.	True
+Eubacterium_nodatum_group_Ihubacter_massiliensis	Eubacterium	nodatum	binomial	Eubacterium	Eubacterium nodatum	True
+Pseudoflavonifractor_uncultured_organism	Pseudoflavonifractor		genus_only	Pseudoflavonifractor	Pseudoflavonifractor sp.	True
+Coriobacteriaceae_UCG-002_uncultured_bacterium	Coriobacteriaceae		genus_only	Coriobacteriaceae	Coriobacteriaceae sp.	False
+Desulfovibrio_Desulfovibrio_desulfuricans_subsp._desulfuricans	Desulfovibrio	desulfuricans	binomial	Desulfovibrio	Desulfovibrio desulfuricans	True
+Sutterella_Duodenibacillus_massiliensis	Sutterella		genus_only	Sutterella	Sutterella sp.	True
+Lachnospiraceae_UCG-008_uncultured_organism	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Catabacter_Christensenella_timonensis	Catabacter		genus_only	Catabacter	Catabacter sp.	True
+Ruminococcus_gauvreauii_group_Ruminococcus_gauvreauii	Ruminococcus	gauvreauii	binomial	Ruminococcus	Ruminococcus gauvreauii	True
+Ezakiella_Ezakiella_massiliensis	Ezakiella	massiliensis	binomial	Ezakiella	Ezakiella massiliensis	True
+Ruminococcus_1_uncultured_rumen_bacterium	Ruminococcus 1		genus_only	Ruminococcus	Ruminococcus sp.	True
+Macrococcus_uncultured_bacterium	Macrococcus		genus_only	Macrococcus	Macrococcus sp.	True
+Collinsella_Collinsella_aerofaciens	Collinsella	aerofaciens	binomial	Collinsella	Collinsella aerofaciens	True
+Barnesiella_Barnesiella_viscericola_DSM_18177	Barnesiella	viscericola	binomial	Barnesiella	Barnesiella viscericola	True
+Subdoligranulum_human_gut_metagenome	Subdoligranulum		genus_only	Subdoligranulum	Subdoligranulum sp.	True
+Ruminococcaceae_UCG-014_uncultured_organism	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+uncultured_intestinal_bacterium_CG19-1			unclassified	unclassified	unclassified	False
+Dechlorobacter_uncultured_bacterium	Dechlorobacter		genus_only	Dechlorobacter	Dechlorobacter sp.	True
+Ruminiclostridium_metagenome	Ruminiclostridium		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Parascardovia_Parascardovia_denticolens_F0305	Parascardovia	denticolens	binomial	Parascardovia	Parascardovia denticolens	True
+DNF00809_uncultured_bacterium	DNF00809		genus_only	DNF00809	DNF00809 sp.	False
+Herbaspirillum_Herbaspirillum_huttiense_subsp._huttiense	Herbaspirillum	huttiense	binomial	Herbaspirillum	Herbaspirillum huttiense	True
+Albirhodobacter_Pararhodobacter_sp._M90	Albirhodobacter		genus_only	Albirhodobacter	Albirhodobacter sp.	True
+Lachnospiraceae_FCS020_group_uncultured_bacterium	Lachnospiraceae FCS020 group		genus_only	Lachnospiraceae FCS020 group	Lachnospiraceae FCS020 group sp.	True
+Eubacterium_xylanophilum_group_uncultured_bacterium	Eubacterium	xylanophilum group	group	Eubacterium	Eubacterium xylanophilum group	True
+Ruminiclostridium_6_uncultured_bacterium	Ruminiclostridium 6		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Ruminococcaceae_UCG-005_uncultured_Clostridiales_bacterium	Ruminococcaceae UCG-005		genus_only	Ruminococcaceae UCG-005	Ruminococcaceae UCG-005 sp.	True
+uncultured_uncultured_Bacillus_sp.			unclassified	unclassified	unclassified	False
+Actinomyces_Actinomyces_cardiffensis_F0333	Actinomyces	cardiffensis	binomial	Actinomyces	Actinomyces cardiffensis	True
+Lactobacillus_Lactobacillus_vaginalis	Lactobacillus	vaginalis	binomial	Lactobacillus	Lactobacillus vaginalis	True
+Actinomyces_uncultured_bacterium	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Tyzzerella_3_uncultured_bacterium	Tyzzerella 3		genus_only	Tyzzerella	Tyzzerella sp.	True
+Actinobacillus_Actinobacillus_pleuropneumoniae_MCCM_00189	Actinobacillus	pleuropneumoniae	binomial	Actinobacillus	Actinobacillus pleuropneumoniae	True
+Campylobacter_Campylobacter_upsaliensis_RM3195	Campylobacter	upsaliensis	binomial	Campylobacter	Campylobacter upsaliensis	True
+Sporosarcina_Sporosarcina_sp._HW10C2	Sporosarcina		genus_only	Sporosarcina	Sporosarcina sp.	True
+Veillonella_uncultured_organism	Veillonella		genus_only	Veillonella	Veillonella sp.	True
+Ruminococcus_gnavus_group_Ruminococcus_gnavus_CC55_001C	Ruminococcus	gnavus	binomial	Ruminococcus	Ruminococcus gnavus	True
+Koukoulia_uncultured_bacterium	Koukoulia		genus_only	Koukoulia	Koukoulia sp.	True
+Neisseria_uncultured_bacterium	Neisseria		genus_only	Neisseria	Neisseria sp.	True
+Lachnoanaerobaculum_uncultured_bacterium	Lachnoanaerobaculum		genus_only	Lachnoanaerobaculum	Lachnoanaerobaculum sp.	True
+Erysipelotrichaceae_UCG-004_uncultured_bacterium	Erysipelotrichaceae		genus_only	Erysipelotrichaceae	Erysipelotrichaceae sp.	False
+Cryptobacterium_Cryptobacterium_curtum_DSM_15641	Cryptobacterium	curtum	binomial	Cryptobacterium	Cryptobacterium curtum	True
+Gemmobacter_Gemmobacter_sp._TLA-12	Gemmobacter		genus_only	Gemmobacter	Gemmobacter sp.	True
+Rikenella_uncultured_bacterium	Rikenella		genus_only	Rikenella	Rikenella sp.	True
+Sphingorhabdus_uncultured_bacterium	Sphingorhabdus		genus_only	Sphingorhabdus	Sphingorhabdus sp.	True
+Campylobacter_Campylobacter_gracilis	Campylobacter	gracilis	binomial	Campylobacter	Campylobacter gracilis	True
+Corynebacterium_Corynebacterium_durum	Corynebacterium	durum	binomial	Corynebacterium	Corynebacterium durum	True
+Blautia_uncultured_Lachnospiraceae_bacterium	Blautia		genus_only	Blautia	Blautia sp.	True
+Bacteroides_Bacteroides_caecigallinarum	Bacteroides	caecigallinarum	binomial	Bacteroides	Bacteroides caecigallinarum	True
+Alistipes_Alistipes_timonensis_JC136	Alistipes	timonensis	binomial	Alistipes	Alistipes timonensis	True
+Actinobacillus_uncultured_bacterium	Actinobacillus		genus_only	Actinobacillus	Actinobacillus sp.	True
+Clostridium_sensu_stricto_1_Clostridium_sp._ND2	Clostridium sensu stricto 1		genus_only	Clostridium sensu stricto 1	Clostridium sensu stricto 1 sp.	True
+Prevotella_Prevotella_disiens_JCM_6334_=_ATCC_29426	Prevotella	disiens	binomial	Prevotella	Prevotella disiens	True
+GCA-900066755_uncultured_Clostridium_sp.	GCA-900066755		genus_only	GCA-900066755	GCA-900066755 sp.	True
+Klebsiella_Klebsiella_variicola	Klebsiella	variicola	binomial	Klebsiella	Klebsiella variicola	True
+Brevundimonas_Brevundimonas_diminuta	Brevundimonas	diminuta	binomial	Brevundimonas	Brevundimonas diminuta	True
+Myroides_Myroides_sp._TF3-37	Myroides		genus_only	Myroides	Myroides sp.	True
+Franconibacter_Franconibacter_pulveris_1160	Franconibacter	pulveris	binomial	Franconibacter	Franconibacter pulveris	True
+Murdochiella_uncultured_bacterium	Murdochiella		genus_only	Murdochiella	Murdochiella sp.	True
+Helicobacter_unidentified	Helicobacter		genus_only	Helicobacter	Helicobacter sp.	True
+Collinsella_Collinsella_sp._Marseille-P3740	Collinsella		genus_only	Collinsella	Collinsella sp.	True
+Collinsella_Collinsella_phocaeensis	Collinsella	phocaeensis	binomial	Collinsella	Collinsella phocaeensis	True
+Succinivibrio_uncultured_Succinivibrio_sp.	Succinivibrio		genus_only	Succinivibrio	Succinivibrio sp.	True
+Peptoniphilus_Peptoniphilus_sp._KHD5	Peptoniphilus		genus_only	Peptoniphilus	Peptoniphilus sp.	True
+Bacteroides_Bacteroides_sp._3_2_5	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Allobaculum_uncultured_bacterium	Allobaculum		genus_only	Allobaculum	Allobaculum sp.	True
+Oscillibacter_metagenome	Oscillibacter		genus_only	Oscillibacter	Oscillibacter sp.	True
+candidate_division_TM7_single-cell_isolate_TM7a_candidate_division_TM7_single-cell_isolate_TM7a			unclassified	unclassified	unclassified	False
+Eubacterium_coprostanoligenes_group_uncultured_Clostridiales_bacterium	Eubacterium		genus_only	Eubacterium	Eubacterium sp.	True
+uncultured_Pseudoflavonifractor_sp._Marseille-P3106			unclassified	unclassified	unclassified	False
+Pusillimonas_uncultured_bacterium	Pusillimonas		genus_only	Pusillimonas	Pusillimonas sp.	True
+Kocuria_Kocuria_kristinae	Kocuria	kristinae	binomial	Kocuria	Kocuria kristinae	True
+Erysipelatoclostridium_Massiliomicrobiota_timonensis	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+Candidatus_Saccharimonas_TM7_phylum_sp._oral_clone_CW040	Candidatus Saccharimonas		genus_only	Candidatus Saccharimonas	Candidatus Saccharimonas sp.	True
+Anaerofilum_uncultured_bacterium	Anaerofilum		genus_only	Anaerofilum	Anaerofilum sp.	True
+Anaerofustis_uncultured_bacterium	Anaerofustis		genus_only	Anaerofustis	Anaerofustis sp.	True
+Laribacter_Laribacter_hongkongensis_DSM_14985	Laribacter	hongkongensis	binomial	Laribacter	Laribacter hongkongensis	True
+Phascolarctobacterium_wallaby_gut_metagenome	Phascolarctobacterium	wallaby	binomial	Phascolarctobacterium	Phascolarctobacterium wallaby	True
+Ruminococcaceae_UCG-014_uncultured_Firmicutes_bacterium	Ruminococcaceae UCG-014		genus_only	Ruminococcaceae UCG-014	Ruminococcaceae UCG-014 sp.	True
+Erysipelotrichaceae_UCG-009_uncultured_rumen_bacterium	Erysipelotrichaceae		genus_only	Erysipelotrichaceae	Erysipelotrichaceae sp.	False
+Ruminiclostridium_unidentified	Ruminiclostridium		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Macellibacteroides_uncultured_bacterium	Macellibacteroides		genus_only	Macellibacteroides	Macellibacteroides sp.	True
+Lachnoclostridium_Clostridiaceae_bacterium_DJF_B063	Lachnoclostridium		genus_only	Lachnoclostridium	Lachnoclostridium sp.	True
+Lysobacter_uncultured_bacterium	Lysobacter		genus_only	Lysobacter	Lysobacter sp.	True
+Ruminococcaceae_UCG-011_uncultured_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Pseudoglutamicibacter_Pseudoglutamicibacter_albus_DNF00011	Pseudoglutamicibacter	albus	binomial	Pseudoglutamicibacter	Pseudoglutamicibacter albus	True
+Arenibacter_uncultured_bacterium	Arenibacter		genus_only	Arenibacter	Arenibacter sp.	True
+Acinetobacter_Acinetobacter_haemolyticus	Acinetobacter	haemolyticus	binomial	Acinetobacter	Acinetobacter haemolyticus	True
+Gemella_Gemella_asaccharolytica	Gemella	asaccharolytica	binomial	Gemella	Gemella asaccharolytica	True
+Butyricicoccus_Butyricicoccus_sp._N15.MGS-46	Butyricicoccus		genus_only	Butyricicoccus	Butyricicoccus sp.	True
+Christensenellaceae_R-7_group_bacterium_enrichment_culture_clone_RB7c	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+uncultured_Ruminococcus_sp._YE281			unclassified	unclassified	unclassified	False
+Clostridium_sensu_stricto_11_Clostridium_ihumii_AP5	Clostridium sensu stricto 11	ihumii	binomial	Clostridium sensu stricto 11	Clostridium sensu stricto 11 ihumii	True
+Prevotellaceae_UCG-004_uncultured_bacterium	Prevotellaceae		genus_only	Prevotellaceae	Prevotellaceae sp.	False
+Lawsonella_uncultured_bacterium	Lawsonella		genus_only	Lawsonella	Lawsonella sp.	True
+Mycoplasma_Mycoplasma_hominis	Mycoplasma	hominis	binomial	Mycoplasma	Mycoplasma hominis	True
+Facklamia_metagenome	Facklamia		genus_only	Facklamia	Facklamia sp.	True
+Anaerotruncus_uncultured_bacterium	Anaerotruncus		genus_only	Anaerotruncus	Anaerotruncus sp.	True
+Marinobacter_Marinobacter_litoralis	Marinobacter	litoralis	binomial	Marinobacter	Marinobacter litoralis	True
+Enterorhabdus_mouse_gut_metagenome	Enterorhabdus	mouse	binomial	Enterorhabdus	Enterorhabdus mouse	True
+uncultured_Rhodobacter_sp._CC-LY189			unclassified	unclassified	unclassified	False
+Rothia_Rothia_dentocariosa	Rothia	dentocariosa	binomial	Rothia	Rothia dentocariosa	True
+Lactobacillus_uncultured_Lactobacillaceae_bacterium	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Leucobacter_uncultured_bacterium	Leucobacter		genus_only	Leucobacter	Leucobacter sp.	True
+Pseudomonas_bacterium_endosymbiont_of_Onthophagus_Taurus	Pseudomonas		genus_only	Pseudomonas	Pseudomonas sp.	True
+Treponema_2_Treponema_porcinum	Treponema 2	porcinum	binomial	Treponema 2	Treponema 2 porcinum	True
+Denitrobacterium_Eggerthellaceae_bacterium_AT8	Denitrobacterium		genus_only	Denitrobacterium	Denitrobacterium sp.	True
+Idiomarina_uncultured_bacterium	Idiomarina		genus_only	Idiomarina	Idiomarina sp.	True
+Angelakisella_Angelakisella_massiliensis	Angelakisella	massiliensis	binomial	Angelakisella	Angelakisella massiliensis	True
+Staphylococcus_Staphylococcus_sp._M210	Staphylococcus		genus_only	Staphylococcus	Staphylococcus sp.	True
+Anaerobiospirillum_Anaerobiospirillum_sp._3J102	Anaerobiospirillum		genus_only	Anaerobiospirillum	Anaerobiospirillum sp.	True
+Bulleidia_unidentified	Bulleidia		genus_only	Bulleidia	Bulleidia sp.	True
+Luteibacter_uncultured_bacterium	Luteibacter		genus_only	Luteibacter	Luteibacter sp.	True
+Cloacibacillus_Cloacibacillus_evryensis_DSM_19522	Cloacibacillus	evryensis	binomial	Cloacibacillus	Cloacibacillus evryensis	True
+Gardnerella_Gardnerella_vaginalis_00703Bmash	Gardnerella	vaginalis	binomial	Gardnerella	Gardnerella vaginalis	True
+Oceanimonas_Oceanimonas_smirnovii	Oceanimonas	smirnovii	binomial	Oceanimonas	Oceanimonas smirnovii	True
+horsej-a03_uncultured_bacterium	horsej-a03		genus_only	horsej-a03	horsej-a03 sp.	False
+Ruminococcaceae_V9D2013_group_uncultured_rumen_bacterium	Ruminococcaceae V9D2013 group		genus_only	Ruminococcaceae V9D2013 group	Ruminococcaceae V9D2013 group sp.	True
+Christensenellaceae_R-7_group_uncultured_Clostridia_bacterium	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+uncultured_Ruminococcus_sp._ID1			unclassified	unclassified	unclassified	False
+Lactococcus_uncultured_bacterium	Lactococcus		genus_only	Lactococcus	Lactococcus sp.	True
+Acinetobacter_Acinetobacter_baumannii	Acinetobacter	baumannii	binomial	Acinetobacter	Acinetobacter baumannii	True
+Neisseria_uncultured_Neisseria_sp.	Neisseria		genus_only	Neisseria	Neisseria sp.	True
+Kocuria_Kocuria_rhizophila	Kocuria	rhizophila	binomial	Kocuria	Kocuria rhizophila	True
+UBA1819_Ruthenibacterium_lactatiformans	UBA1819		genus_only	UBA1819	UBA1819 sp.	False
+Aquamicrobium_uncultured_bacterium	Aquamicrobium		genus_only	Aquamicrobium	Aquamicrobium sp.	True
+Anaerovorax_Anaerovorax_sp._Marseille-P3303	Anaerovorax		genus_only	Anaerovorax	Anaerovorax sp.	True
+Rhodococcus_Rhodococcus_hoagii	Rhodococcus	hoagii	binomial	Rhodococcus	Rhodococcus hoagii	True
+Lachnospiraceae_UCG-002_uncultured_bacterium	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Prevotellaceae_UCG-001_uncultured_rumen_bacterium	Prevotellaceae		genus_only	Prevotellaceae	Prevotellaceae sp.	False
+Prevotella_7_uncultured_Bacteroidetes_bacterium	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+RumEn_M2_uncultured_archaeon			unclassified	unclassified	unclassified	False
+Brevibacterium_Brevibacterium_ravenspurgense	Brevibacterium	ravenspurgense	binomial	Brevibacterium	Brevibacterium ravenspurgense	True
+CHKCI001_uncultured_organism	CHKCI001		genus_only	CHKCI001	CHKCI001 sp.	False
+Erysipelothrix_unidentified	Erysipelothrix		genus_only	Erysipelothrix	Erysipelothrix sp.	True
+Ruminococcaceae_UCG-013_uncultured_rumen_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Lactococcus_Lactococcus_raffinolactis_NBRC_100932	Lactococcus	raffinolactis	binomial	Lactococcus	Lactococcus raffinolactis	True
+Lachnospira_human_gut_metagenome	Lachnospira		genus_only	Lachnospira	Lachnospira sp.	True
+Lactobacillus_Lactobacillus_reuteri	Lactobacillus	reuteri	binomial	Lactobacillus	Lactobacillus reuteri	True
+Aliidiomarina_uncultured_bacterium	Aliidiomarina		genus_only	Aliidiomarina	Aliidiomarina sp.	True
+ASF356_uncultured_bacterium	ASF356		genus_only	ASF356	ASF356 sp.	True
+Corynebacterium_1_Corynebacterium_glutamicum	Corynebacterium 1	glutamicum	binomial	Corynebacterium 1	Corynebacterium 1 glutamicum	True
+Caldicoprobacter_uncultured_bacterium	Caldicoprobacter		genus_only	Caldicoprobacter	Caldicoprobacter sp.	True
+Cardiobacterium_uncultured_bacterium	Cardiobacterium		genus_only	Cardiobacterium	Cardiobacterium sp.	True
+Lachnospiraceae_UCG-008_Ruminococcus_sp._CE2	Lachnospiraceae UCG-008		genus_only	Lachnospiraceae UCG-008	Lachnospiraceae UCG-008 sp.	True
+Parapusillimonas_uncultured_bacterium	Parapusillimonas		genus_only	Parapusillimonas	Parapusillimonas sp.	True
+Ruminococcaceae_UCG-014_Clostridiales_bacterium_canine_oral_taxon_100	Ruminococcaceae UCG-014		genus_only	Ruminococcaceae UCG-014	Ruminococcaceae UCG-014 sp.	True
+Mobiluncus_Mobiluncus_curtisii_subsp._curtisii_ATCC_35241	Mobiluncus	curtisii	binomial	Mobiluncus	Mobiluncus curtisii	True
+Negativicoccus_uncultured_bacterium	Negativicoccus		genus_only	Negativicoccus	Negativicoccus sp.	True
+Family_XIII_AD3011_group_gut_metagenome	Family XIII AD3011 group		genus_only	Family XIII AD3011 group	Family XIII AD3011 group sp.	True
+Tyzzerella_4_uncultured_organism	Tyzzerella 4		genus_only	Tyzzerella	Tyzzerella sp.	True
+Ruminococcus_torques_group_Ruminococcus_sp._AT10	Ruminococcus		genus_only	Ruminococcus	Ruminococcus sp.	True
+Limnobacter_uncultured_bacterium	Limnobacter		genus_only	Limnobacter	Limnobacter sp.	True
+Lactobacillus_Drosophila_kikkawai	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Subdoligranulum_uncultured_organism	Subdoligranulum		genus_only	Subdoligranulum	Subdoligranulum sp.	True
+Faecalibacterium_Faecalibacterium_sp._canine_oral_taxon_147	Faecalibacterium		genus_only	Faecalibacterium	Faecalibacterium sp.	True
+Oblitimonas_Oblitimonas_alkaliphila	Oblitimonas	alkaliphila	binomial	Oblitimonas	Oblitimonas alkaliphila	True
+Ulvibacter_uncultured_bacterium	Ulvibacter		genus_only	Ulvibacter	Ulvibacter sp.	False
+Leuconostoc_Leuconostoc_mesenteroides	Leuconostoc	mesenteroides	binomial	Leuconostoc	Leuconostoc mesenteroides	True
+Eubacterium_eligens_group_uncultured_organism	Eubacterium	eligens group	group	Eubacterium	Eubacterium eligens group	True
+Millionella_Millionella_massiliensis	Millionella	massiliensis	binomial	Millionella	Millionella massiliensis	True
+Syntrophococcus_uncultured_bacterium	Syntrophococcus		genus_only	Syntrophococcus	Syntrophococcus sp.	True
+Uruburuella_metagenome	Uruburuella		genus_only	Uruburuella	Uruburuella sp.	True
+Lactobacillus_Lactobacillus_brevis	Lactobacillus	brevis	binomial	Lactobacillus	Lactobacillus brevis	True
+Coprobacillus_Coprobacillus_cateniformis_JCM_10604	Coprobacillus	cateniformis	binomial	Coprobacillus	Coprobacillus cateniformis	True
+Actinomyces_Actinomyces_timonensis_DSM_23838	Actinomyces	timonensis	binomial	Actinomyces	Actinomyces timonensis	True
+Comamonas_Acidovorax_sp._OES15	Comamonas		genus_only	Comamonas	Comamonas sp.	True
+Ruminococcaceae_UCG-010_uncultured_rumen_bacterium	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Sphingobacterium_uncultured_bacterium	Sphingobacterium		genus_only	Sphingobacterium	Sphingobacterium sp.	True
+Paracoccus_uncultured_bacterium	Paracoccus		genus_only	Paracoccus	Paracoccus sp.	True
+Christensenellaceae_R-7_group_uncultured_Christensenellaceae_bacterium	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Peptoniphilus_Clostridiales_bacterium_KA00134	Peptoniphilus		genus_only	Peptoniphilus	Peptoniphilus sp.	True
+Ignatzschineria_uncultured_Xylella_sp.	Ignatzschineria		genus_only	Ignatzschineria	Ignatzschineria sp.	True
+Lactobacillus_Lactobacillus_iners_AB-1	Lactobacillus	iners	binomial	Lactobacillus	Lactobacillus iners	True
+Jeotgalibaca_Jeotgalibaca_dankookensis	Jeotgalibaca	dankookensis	binomial	Jeotgalibaca	Jeotgalibaca dankookensis	True
+Coprococcus_2_Coprococcus_sp._DJF_B005	Coprococcus 2		genus_only	Coprococcus	Coprococcus sp.	True
+Prevotella_9_uncultured_Wautersiella_sp.	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Dorea_Dorea_longicatena	Dorea	longicatena	binomial	Dorea	Dorea longicatena	True
+XBB1006_uncultured_bacterium	XBB1006		genus_only	XBB1006	XBB1006 sp.	False
+Ruminiclostridium_uncultured_bacterium	Ruminiclostridium		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Savagea_Savagea_faecisuis	Savagea	faecisuis	binomial	Savagea	Savagea faecisuis	True
+Serratia_Serratia_marcescens	Serratia	marcescens	binomial	Serratia	Serratia marcescens	True
+Corynebacterium_1_bacterium_AIR-NUS-08	Corynebacterium 1		genus_only	Corynebacterium 1	Corynebacterium 1 sp.	True
+Intestinimonas_Intestinimonas_timonensis	Intestinimonas	timonensis	binomial	Intestinimonas	Intestinimonas timonensis	True
+Desulfovibrio_bacterium_'New_Zealand_D'	Desulfovibrio		genus_only	Desulfovibrio	Desulfovibrio sp.	True
+Ornithinimicrobium_uncultured_bacterium	Ornithinimicrobium		genus_only	Ornithinimicrobium	Ornithinimicrobium sp.	True
+Rheinheimera_uncultured_bacterium	Rheinheimera		genus_only	Rheinheimera	Rheinheimera sp.	True
+Ottowia_uncultured_bacterium	Ottowia		genus_only	Ottowia	Ottowia sp.	True
+Sphingopyxis_uncultured_bacterium	Sphingopyxis		genus_only	Sphingopyxis	Sphingopyxis sp.	True
+Galbibacter_Galbibacter_marinus	Galbibacter	marinus	binomial	Galbibacter	Galbibacter marinus	True
+Ruminococcaceae_UCG-002_gut_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Vagococcus_uncultured_bacterium	Vagococcus		genus_only	Vagococcus	Vagococcus sp.	True
+Candidatus_Soleaferrea_Candidatus_Soleaferrea_massiliensis	Candidatus Soleaferrea	massiliensis	binomial	Candidatus Soleaferrea	Candidatus Soleaferrea massiliensis	True
+Paracoccus_Paracoccus_alkenifer	Paracoccus	alkenifer	binomial	Paracoccus	Paracoccus alkenifer	True
+Shuttleworthia_Clostridiales_bacterium_SY8526	Shuttleworthia		genus_only	Shuttleworthia	Shuttleworthia sp.	True
+Eisenbergiella_uncultured_bacterium	Eisenbergiella		genus_only	Eisenbergiella	Eisenbergiella sp.	True
+Atopobium_uncultured_bacterium	Atopobium		genus_only	Atopobium	Atopobium sp.	True
+Lachnospiraceae_UCG-008_uncultured_bacterium	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Ruminococcaceae_UCG-013_uncultured_Ruminococcaceae_bacterium	Ruminococcaceae UCG-013		genus_only	Ruminococcaceae UCG-013	Ruminococcaceae UCG-013 sp.	True
+Butyricimonas_uncultured_bacterium_adhufec84	Butyricimonas		genus_only	Butyricimonas	Butyricimonas sp.	True
+Succinispira_Succinispira_mobilis_DSM_6222	Succinispira	mobilis	binomial	Succinispira	Succinispira mobilis	True
+Sedimentibacter_Sedimentibacter_hongkongensis	Sedimentibacter	hongkongensis	binomial	Sedimentibacter	Sedimentibacter hongkongensis	True
+Corynebacterium_1_unidentified	Corynebacterium 1		genus_only	Corynebacterium 1	Corynebacterium 1 sp.	True
+Negativibacillus_Negativibacillus_massiliensis	Negativibacillus	massiliensis	binomial	Negativibacillus	Negativibacillus massiliensis	True
+Prevotellaceae_NK3B31_group_uncultured_Prevotella_sp.	Prevotellaceae NK3B31 group		genus_only	Prevotellaceae NK3B31 group	Prevotellaceae NK3B31 group sp.	True
+Peptococcus_unidentified	Peptococcus		genus_only	Peptococcus	Peptococcus sp.	True
+CAG-352_uncultured_bacterium	CAG-352		genus_only	CAG-352	CAG-352 sp.	True
+Campylobacter_Campylobacter_ureolyticus_ACS-301-V-Sch3b	Campylobacter	ureolyticus	binomial	Campylobacter	Campylobacter ureolyticus	True
+Coriobacteriaceae_UCG-003_uncultured_bacterium	Coriobacteriaceae		genus_only	Coriobacteriaceae	Coriobacteriaceae sp.	False
+Lautropia_uncultured_bacterium	Lautropia		genus_only	Lautropia	Lautropia sp.	True
+Sneathia_Sneathia_sanguinegens	Sneathia	sanguinegens	binomial	Sneathia	Sneathia sanguinegens	True
+Methanobrevibacter_uncultured_Methanobrevibacter_sp.	Methanobrevibacter		genus_only	Methanobrevibacter	Methanobrevibacter sp.	True
+Eubacterium_ruminantium_group_gut_metagenome	Eubacterium	ruminantium group	group	Eubacterium	Eubacterium ruminantium group	True
+Marinobacter_uncultured_Marinobacter_sp.	Marinobacter		genus_only	Marinobacter	Marinobacter sp.	True
+Anaerococcus_Anaerococcus_lactolyticus_S7-1-13	Anaerococcus	lactolyticus	binomial	Anaerococcus	Anaerococcus lactolyticus	True
+Ruminococcaceae_UCG-014_unidentified_rumen_bacterium_12-124	Ruminococcaceae UCG-014		genus_only	Ruminococcaceae UCG-014	Ruminococcaceae UCG-014 sp.	True
+Clostridium_sp._CAG:306_Clostridium_sp._CAG:306			unclassified	unclassified	unclassified	False
+Escherichia-Shigella_uncultured_Escherichia_sp.	Escherichia-Shigella		genus_only	Escherichia-Shigella	Escherichia-Shigella sp.	True
+Epulopiscium_Niameybacter_massiliensis	Epulopiscium		genus_only	Epulopiscium	Epulopiscium sp.	True
+CAG-352_uncultured_organism	CAG-352		genus_only	CAG-352	CAG-352 sp.	True
+Faecalitalea_uncultured_Firmicutes_bacterium	Faecalitalea		genus_only	Faecalitalea	Faecalitalea sp.	True
+Actinomyces_unidentified	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Paraburkholderia_tropica_Paraburkholderia_tropica	Paraburkholderia	tropica	binomial	Paraburkholderia	Paraburkholderia tropica	False
+Parabacteroides_Parabacteroides_sp._PH5-33	Parabacteroides		genus_only	Parabacteroides	Parabacteroides sp.	True
+Corynebacterium_1_Corynebacterium_pseudodiphtheriticum	Corynebacterium 1	pseudodiphtheriticum	binomial	Corynebacterium 1	Corynebacterium 1 pseudodiphtheriticum	True
+Campylobacter_Campylobacter_concisus	Campylobacter	concisus	binomial	Campylobacter	Campylobacter concisus	True
+Holdemanella_metagenome	Holdemanella		genus_only	Holdemanella	Holdemanella sp.	True
+Intestinimonas_uncultured_Clostridiales_bacterium	Intestinimonas		genus_only	Intestinimonas	Intestinimonas sp.	True
+Pseudochrobactrum_uncultured_bacterium	Pseudochrobactrum		genus_only	Pseudochrobactrum	Pseudochrobactrum sp.	True
+Eubacterium_brachy_group_Eubacterium_brachy_ATCC_33089	Eubacterium	brachy	binomial	Eubacterium	Eubacterium brachy	True
+BD1-7_clade_uncultured_bacterium	BD1-7		genus_only	BD1-7	BD1-7 sp.	False
+Marvinbryantia_uncultured_organism	Marvinbryantia		genus_only	Marvinbryantia	Marvinbryantia sp.	True
+Truepera_uncultured_bacterium	Truepera		genus_only	Truepera	Truepera sp.	True
+Lactobacillus_Lactobacillus_rhamnosus	Lactobacillus	rhamnosus	binomial	Lactobacillus	Lactobacillus rhamnosus	True
+Bacteroides_Bacteroides_caecicola	Bacteroides	caecicola	binomial	Bacteroides	Bacteroides caecicola	True
+uncultured_Thermomicrobia_bacterium_uncultured_Thermomicrobia_bacterium			unclassified	unclassified	unclassified	False
+Eggerthella_Eggerthella_lenta_DSM_2243	Eggerthella	lenta	binomial	Eggerthella	Eggerthella lenta	True
+Ruminococcaceae_UCG-002_Trichuris_trichiura_(human_whipworm)	Ruminococcaceae UCG-002		genus_only	Ruminococcaceae UCG-002	Ruminococcaceae UCG-002 sp.	True
+Phocaeicola_Phocaeicola_abscessus_CCUG_55929	Phocaeicola	abscessus	binomial	Phocaeicola	Phocaeicola abscessus	True
+Marvinbryantia_uncultured_Clostridium_sp.	Marvinbryantia		genus_only	Marvinbryantia	Marvinbryantia sp.	True
+Enorma_Enorma_phocaeensis	Enorma	phocaeensis	binomial	Enorma	Enorma phocaeensis	True
+Lachnoclostridium_Clostridiales_bacterium_VE202-15	Lachnoclostridium		genus_only	Lachnoclostridium	Lachnoclostridium sp.	True
+GCA-900066755_uncultured_bacterium	GCA-900066755		genus_only	GCA-900066755	GCA-900066755 sp.	True
+uncultured_uncultured_beta_proteobacterium			unclassified	unclassified	unclassified	False
+Sanguibacteroides_Gabonibacter_timonensis	Sanguibacteroides		genus_only	Sanguibacteroides	Sanguibacteroides sp.	True
+Ruminococcaceae_UCG-005_wallaby_gut_metagenome	Ruminococcaceae UCG-005	wallaby	binomial	Ruminococcaceae UCG-005	Ruminococcaceae UCG-005 wallaby	True
+Moryella_Moryella_indoligenes	Moryella	indoligenes	binomial	Moryella	Moryella indoligenes	True
+Anaerococcus_Anaerococcus_vaginalis	Anaerococcus	vaginalis	binomial	Anaerococcus	Anaerococcus vaginalis	True
+Escherichia-Shigella_uncultured_proteobacterium	Escherichia-Shigella		genus_only	Escherichia-Shigella	Escherichia-Shigella sp.	True
+Escherichia-Shigella_uncultured_organism	Escherichia-Shigella		genus_only	Escherichia-Shigella	Escherichia-Shigella sp.	True
+Barnesiella_gut_metagenome	Barnesiella		genus_only	Barnesiella	Barnesiella sp.	True
+Pasteurella_uncultured_bacterium	Pasteurella		genus_only	Pasteurella	Pasteurella sp.	True
+Thauera_uncultured_bacterium	Thauera		genus_only	Thauera	Thauera sp.	True
+CAG-352_uncultured_Ruminococcus_sp.	CAG-352		genus_only	CAG-352	CAG-352 sp.	True
+Z20_uncultured_bacterium	Z20		genus_only	Z20	Z20 sp.	False
+Chujaibacter_uncultured_bacterium	Chujaibacter		genus_only	Chujaibacter	Chujaibacter sp.	True
+Actinomyces_Actinomyces_massiliensis_4401292	Actinomyces	massiliensis	binomial	Actinomyces	Actinomyces massiliensis	True
+Stenotrophomonas_Stenotrophomonas_ginsengisoli	Stenotrophomonas	ginsengisoli	binomial	Stenotrophomonas	Stenotrophomonas ginsengisoli	True
+Oxalobacter_uncultured_bacterium	Oxalobacter		genus_only	Oxalobacter	Oxalobacter sp.	True
+Fastidiosipila_uncultured_Clostridium_sp.	Fastidiosipila		genus_only	Fastidiosipila	Fastidiosipila sp.	True
+Lachnospiraceae_UCG-004_uncultured_organism	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Petrimonas_uncultured_bacterium	Petrimonas		genus_only	Petrimonas	Petrimonas sp.	True
+Lacticigenium_uncultured_bacterium	Lacticigenium		genus_only	Lacticigenium	Lacticigenium sp.	True
+Cellulosilyticum_Cellulosilyticum_ruminicola_JCM_14822	Cellulosilyticum	ruminicola	binomial	Cellulosilyticum	Cellulosilyticum ruminicola	True
+Lachnoclostridium_uncultured_Clostridium_sp.	Lachnoclostridium		genus_only	Lachnoclostridium	Lachnoclostridium sp.	True
+Thermomonas_uncultured_bacterium	Thermomonas		genus_only	Thermomonas	Thermomonas sp.	True
+Murdochiella_Levyella_massiliensis	Murdochiella		genus_only	Murdochiella	Murdochiella sp.	True
+Acinetobacter_Acinetobacter_venetianus	Acinetobacter	venetianus	binomial	Acinetobacter	Acinetobacter venetianus	True
+Slackia_Slackia_piriformis_YIT_12062	Slackia	piriformis	binomial	Slackia	Slackia piriformis	True
+Thiopseudomonas_Pseudomonas_sp._RCB285	Thiopseudomonas		genus_only	Thiopseudomonas	Thiopseudomonas sp.	True
+Dielma_Traorella_massiliensis	Dielma		genus_only	Dielma	Dielma sp.	True
+Alloscardovia_Bifidobacterium_sp._oral_strain_H6-M4	Alloscardovia		genus_only	Alloscardovia	Alloscardovia sp.	True
+F0332_unidentified	F0332		genus_only	F0332	F0332 sp.	False
+Desulfovibrio_Desulfovibrio_termitidis_HI1	Desulfovibrio	termitidis	binomial	Desulfovibrio	Desulfovibrio termitidis	True
+Ruminococcaceae_UCG-013_uncultured_Clostridium_sp.	Ruminococcaceae UCG-013		genus_only	Ruminococcaceae UCG-013	Ruminococcaceae UCG-013 sp.	True
+Ruminococcaceae_UCG-003_gut_metagenome	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Flavobacterium_bacterium_7B4	Flavobacterium		genus_only	Flavobacterium	Flavobacterium sp.	True
+Marinobacter_Marinobacter_sp.	Marinobacter		genus_only	Marinobacter	Marinobacter sp.	True
+Aequorivita_uncultured_bacterium	Aequorivita		genus_only	Aequorivita	Aequorivita sp.	True
+Lactobacillus_Lactobacillus_acidophilus	Lactobacillus	acidophilus	binomial	Lactobacillus	Lactobacillus acidophilus	True
+Stomatobaculum_uncultured_bacterium	Stomatobaculum		genus_only	Stomatobaculum	Stomatobaculum sp.	True
+Alloprevotella_uncultured_Bacteroidales_bacterium	Alloprevotella		genus_only	Alloprevotella	Alloprevotella sp.	True
+Halomonas_Halomonas_sp._X28	Halomonas		genus_only	Halomonas	Halomonas sp.	True
+Catenibacterium_metagenome	Catenibacterium		genus_only	Catenibacterium	Catenibacterium sp.	True
+Varibaculum_uncultured_bacterium	Varibaculum		genus_only	Varibaculum	Varibaculum sp.	True
+Ruminococcus_gauvreauii_group_uncultured_organism	Ruminococcus	gauvreauii group	group	Ruminococcus	Ruminococcus gauvreauii group	True
+Paenalcaligenes_Alcaligenes_faecalis	Paenalcaligenes		genus_only	Paenalcaligenes	Paenalcaligenes sp.	True
+Castellaniella_uncultured_bacterium	Castellaniella		genus_only	Castellaniella	Castellaniella sp.	True
+Hydrogenoanaerobacterium_uncultured_bacterium	Hydrogenoanaerobacterium		genus_only	Hydrogenoanaerobacterium	Hydrogenoanaerobacterium sp.	True
+Rubellimicrobium_uncultured_bacterium	Rubellimicrobium		genus_only	Rubellimicrobium	Rubellimicrobium sp.	True
+Lactobacillus_Lactobacillus_sakei	Lactobacillus	sakei	binomial	Lactobacillus	Lactobacillus sakei	True
+Fusicatenibacter_uncultured_bacterium	Fusicatenibacter		genus_only	Fusicatenibacter	Fusicatenibacter sp.	True
+Haoranjiania_uncultured_bacterium	Haoranjiania		genus_only	Haoranjiania	Haoranjiania sp.	True
+Ruminococcaceae_UCG-013_uncultured_organism	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Eubacterium_ventriosum_group_human_gut_metagenome	Eubacterium	ventriosum group	group	Eubacterium	Eubacterium ventriosum group	True
+uncultured_uncultured_Allobaculum_sp.			unclassified	unclassified	unclassified	False
+Bacteroides_Bacteroides_neonati	Bacteroides	neonati	binomial	Bacteroides	Bacteroides neonati	True
+Angelakisella_uncultured_bacterium	Angelakisella		genus_only	Angelakisella	Angelakisella sp.	True
+Pusillimonas_Pusillimonas_sp._10-C-6	Pusillimonas		genus_only	Pusillimonas	Pusillimonas sp.	True
+Erysipelatoclostridium_Clostridiales_bacterium_CHKCI006	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+Phreatobacter_uncultured_bacterium	Phreatobacter		genus_only	Phreatobacter	Phreatobacter sp.	True
+Lachnospiraceae_ND3007_group_metagenome	Lachnospiraceae ND3007 group		genus_only	Lachnospiraceae ND3007 group	Lachnospiraceae ND3007 group sp.	True
+Solobacterium_metagenome	Solobacterium		genus_only	Solobacterium	Solobacterium sp.	True
+Kosakonia_Enterobacter_sp._gx-148	Kosakonia		genus_only	Kosakonia	Kosakonia sp.	True
+Nitrosomonas_uncultured_bacterium	Nitrosomonas		genus_only	Nitrosomonas	Nitrosomonas sp.	True
+Cloacibacterium_uncultured_bacterium	Cloacibacterium		genus_only	Cloacibacterium	Cloacibacterium sp.	True
+Enteractinococcus_uncultured_bacterium	Enteractinococcus		genus_only	Enteractinococcus	Enteractinococcus sp.	True
+Eubacterium_eligens_group_Eubacterium_eligens_ATCC_27750	Eubacterium	eligens	binomial	Eubacterium	Eubacterium eligens	True
+uncultured_Coprococcus_sp._HPP0074			unclassified	unclassified	unclassified	False
+Proteocatella_uncultured_bacterium	Proteocatella		genus_only	Proteocatella	Proteocatella sp.	True
+Gallicola_Peptostreptococcaceae_bacterium_SK031	Gallicola		genus_only	Gallicola	Gallicola sp.	True
+Actinomyces_Mycobacterium_tuberculosis	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Salinicoccus_uncultured_bacterium	Salinicoccus		genus_only	Salinicoccus	Salinicoccus sp.	True
+Gillisia_uncultured_Antarcticimonas_sp.	Gillisia		genus_only	Gillisia	Gillisia sp.	True
+Empedobacter_Empedobacter_stercoris	Empedobacter	stercoris	binomial	Empedobacter	Empedobacter stercoris	True
+Comamonas_uncultured_Comamonas_sp.	Comamonas		genus_only	Comamonas	Comamonas sp.	True
+Merdibacter_Merdibacter_massiliensis	Merdibacter	massiliensis	binomial	Merdibacter	Merdibacter massiliensis	True
+Ipomoea_batatas_(sweet_potato)_Ipomoea_batatas_(sweet_potato)	Ipomoea	batatas	binomial	Ipomoea	Ipomoea batatas	False
+Pseudomonas_Blattella_germanica_(German_cockroach)	Pseudomonas		genus_only	Pseudomonas	Pseudomonas sp.	True
+Roseburia_Roseburia_sp._831b	Roseburia		genus_only	Roseburia	Roseburia sp.	True
+Aestuariicella_uncultured_bacterium	Aestuariicella		genus_only	Aestuariicella	Aestuariicella sp.	True
+Selenomonas_3_uncultured_bacterium	Selenomonas 3		genus_only	Selenomonas 3	Selenomonas 3 sp.	True
+Fusicatenibacter_Fusicatenibacter_saccharivorans	Fusicatenibacter	saccharivorans	binomial	Fusicatenibacter	Fusicatenibacter saccharivorans	True
+Ruminococcaceae_NK4A214_group_uncultured_Clostridiales_bacterium	Ruminococcaceae NK4A214 group		genus_only	Ruminococcaceae NK4A214 group	Ruminococcaceae NK4A214 group sp.	True
+uncultured_Luteimonas_sp._JM171			unclassified	unclassified	unclassified	False
+Paracoccus_uncultured_Paracoccus_sp.	Paracoccus		genus_only	Paracoccus	Paracoccus sp.	True
+Fusobacterium_unidentified	Fusobacterium		genus_only	Fusobacterium	Fusobacterium sp.	True
+uncultured_uncultured_rumen_bacterium_4C0d-17			unclassified	unclassified	unclassified	False
+Brumimicrobium_uncultured_bacterium	Brumimicrobium		genus_only	Brumimicrobium	Brumimicrobium sp.	True
+unidentified_unidentified			unclassified	unclassified	unclassified	False
+Bosea_uncultured_bacterium	Bosea		genus_only	Bosea	Bosea sp.	True
+Advenella_uncultured_bacterium	Advenella		genus_only	Advenella	Advenella sp.	True
+Actinomyces_Actinomyces_sp._oral_taxon_414	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Taibaiella_uncultured_bacterium	Taibaiella		genus_only	Taibaiella	Taibaiella sp.	True
+Flavobacterium_Flavobacterium_sp._enrichment_culture_clone_SA_NR2_1	Flavobacterium		genus_only	Flavobacterium	Flavobacterium sp.	True
+Verticia_uncultured_bacterium	Verticia		genus_only	Verticia	Verticia sp.	True
+Candidatus_Saccharimonas_uncultured_rumen_bacterium			unclassified	unclassified	unclassified	False
+Pelagibacterium_uncultured_bacterium	Pelagibacterium		genus_only	Pelagibacterium	Pelagibacterium sp.	True
+Cetobacterium_Oryzias_latipes_(Japanese_medaka)	Cetobacterium		genus_only	Cetobacterium	Cetobacterium sp.	True
+Corynebacterium_Corynebacterium_humireducens_NBRC_106098_=_DSM_45392	Corynebacterium	humireducens	binomial	Corynebacterium	Corynebacterium humireducens	True
+Breznakia_Breznakia_pachnodae	Breznakia	pachnodae	binomial	Breznakia	Breznakia pachnodae	True
+uncultured_Clostridia_bacterium_uncultured_Clostridia_bacterium			unclassified	unclassified	unclassified	False
+Guggenheimella_uncultured_bacterium	Guggenheimella		genus_only	Guggenheimella	Guggenheimella sp.	True
+Halomonas_uncultured_bacterium	Halomonas		genus_only	Halomonas	Halomonas sp.	True
+Actinomyces_Actinomyces_sp._oral_taxon_448_str._F0400	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Oligella_urethralis_DNF00040	Oligella	urethralis	binomial	Oligella	Oligella urethralis	True
+Agathobacter_metagenome	Agathobacter		genus_only	Agathobacter	Agathobacter sp.	True
+Ammopiptanthus_mongolicus_Ammopiptanthus_mongolicus	Ammopiptanthus	mongolicus	binomial	Ammopiptanthus	Ammopiptanthus mongolicus	False
+Carnobacterium_uncultured_bacterium	Carnobacterium		genus_only	Carnobacterium	Carnobacterium sp.	True
+Nitrococcus_uncultured_bacterium	Nitrococcus		genus_only	Nitrococcus	Nitrococcus sp.	True
+Acholeplasma_Acholeplasma_laidlawii_PG-8A	Acholeplasma	laidlawii	binomial	Acholeplasma	Acholeplasma laidlawii	True
+Ornithobacterium_uncultured_bacterium	Ornithobacterium		genus_only	Ornithobacterium	Ornithobacterium sp.	True
+Ruminococcus_2_uncultured_Ruminococcaceae_bacterium	Ruminococcus 2		genus_only	Ruminococcus	Ruminococcus sp.	True
+Faecalibacterium_uncultured_Clostridiaceae_bacterium	Faecalibacterium		genus_only	Faecalibacterium	Faecalibacterium sp.	True
+Ruminococcus_torques_group_Ruminococcus_torques_ATCC_27756	Ruminococcus	torques	binomial	Ruminococcus	Ruminococcus torques	True
+Murdochiella_Kallipyga_gabonensis	Murdochiella		genus_only	Murdochiella	Murdochiella sp.	True
+Parvibacter_uncultured_bacterium	Parvibacter		genus_only	Parvibacter	Parvibacter sp.	True
+uncultured_Bacteroidales_bacterium_uncultured_Bacteroidales_bacterium			unclassified	unclassified	unclassified	False
+Propionivibrio_uncultured_bacterium	Propionivibrio		genus_only	Propionivibrio	Propionivibrio sp.	True
+Marinobacter_uncultured_bacterium	Marinobacter		genus_only	Marinobacter	Marinobacter sp.	True
+Moheibacter_Moheibacter_stercoris	Moheibacter	stercoris	binomial	Moheibacter	Moheibacter stercoris	True
+Paeniclostridium_uncultured_bacterium	Paeniclostridium		genus_only	Paeniclostridium	Paeniclostridium sp.	True
+Coprococcus_3_Coprococcus_comes	Coprococcus 3	comes	binomial	Coprococcus	Coprococcus comes	True
+Pseudomonas_Pseudomonas_sp._X-a5	Pseudomonas		genus_only	Pseudomonas	Pseudomonas sp.	True
+Trueperella_uncultured_bacterium	Trueperella		genus_only	Trueperella	Trueperella sp.	True
+Erysipelothrix_uncultured_Erysipelothrix_sp.	Erysipelothrix		genus_only	Erysipelothrix	Erysipelothrix sp.	True
+Lactobacillus_Lactobacillus_sp._SRP85	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+uncultured_Chishuiella_sp._YIM_102668			unclassified	unclassified	unclassified	False
+Tyzzerella_4_Tyzzerella_sp._Marseille-P3062	Tyzzerella 4		genus_only	Tyzzerella	Tyzzerella sp.	True
+Porphyromonadaceae_bacterium_C941_Porphyromonadaceae_bacterium_C941	Porphyromonadaceae		genus_only	Porphyromonadaceae	Porphyromonadaceae sp.	False
+Barnesiella_unidentified	Barnesiella		genus_only	Barnesiella	Barnesiella sp.	True
+uncultured_uncultured_Clostridiales_bacterium			unclassified	unclassified	unclassified	False
+Helcococcus_uncultured_bacterium	Helcococcus		genus_only	Helcococcus	Helcococcus sp.	True
+Selenomonas_4_uncultured_bacterium	Selenomonas 4		genus_only	Selenomonas 4	Selenomonas 4 sp.	True
+Dialister_Dialister_sp._oral_clone_FY011	Dialister		genus_only	Dialister	Dialister sp.	True
+Peptoclostridium_Clostridium_sp._TO-931	Peptoclostridium		genus_only	Peptoclostridium	Peptoclostridium sp.	True
+Actinomyces_Actinomyces_gerencseriae_DSM_6844	Actinomyces	gerencseriae	binomial	Actinomyces	Actinomyces gerencseriae	True
+Flaviflexus_uncultured_bacterium	Flaviflexus		genus_only	Flaviflexus	Flaviflexus sp.	True
+Clostridium_sensu_stricto_13_uncultured_Clostridiaceae_bacterium	Clostridium sensu stricto 13		genus_only	Clostridium sensu stricto 13	Clostridium sensu stricto 13 sp.	True
+Vitreoscilla_Vitreoscilla_stercoraria_DSM_513	Vitreoscilla	stercoraria	binomial	Vitreoscilla	Vitreoscilla stercoraria	True
+Murdochiella_unidentified_marine_bacterioplankton	Murdochiella		genus_only	Murdochiella	Murdochiella sp.	True
+Corynebacterium_1_Corynebacterium_falsenii	Corynebacterium 1	falsenii	binomial	Corynebacterium 1	Corynebacterium 1 falsenii	True
+Anaerobiospirillum_uncultured_bacterium	Anaerobiospirillum		genus_only	Anaerobiospirillum	Anaerobiospirillum sp.	True
+Butyricimonas_Butyricimonas_virosa	Butyricimonas	virosa	binomial	Butyricimonas	Butyricimonas virosa	True
+Desulfovibrio_Desulfovibrio_sp._enrichment_culture_clone_Jdgsrb034	Desulfovibrio		genus_only	Desulfovibrio	Desulfovibrio sp.	True
+Weissella_Weissella_viridescens	Weissella	viridescens	binomial	Weissella	Weissella viridescens	True
+Lactobacillus_Lactobacillus_kefiri	Lactobacillus	kefiri	binomial	Lactobacillus	Lactobacillus kefiri	True
+Corynebacterium_1_Corynebacterium_urealyticum	Corynebacterium 1	urealyticum	binomial	Corynebacterium 1	Corynebacterium 1 urealyticum	True
+Erysipelatoclostridium_bacterium_NLAE-zl-G241	Erysipelatoclostridium		genus_only	Erysipelatoclostridium	Erysipelatoclostridium sp.	True
+TM7_phylum_sp._oral_clone_DR034_TM7_phylum_sp._oral_clone_DR034	TM7		genus_only	TM7	TM7 sp.	False
+Neisseria_Neisseria_elongata_subsp._glycolytica_ATCC_29315	Neisseria	elongata	binomial	Neisseria	Neisseria elongata	True
+Eubacterium_hallii_group_uncultured_organism	Eubacterium	hallii group	group	Eubacterium	Eubacterium hallii group	True
+Acinetobacter_Acinetobacter_seohaensis	Acinetobacter	seohaensis	binomial	Acinetobacter	Acinetobacter seohaensis	True
+Porphyromonas_Porphyromonas_gingivalis_TDC60	Porphyromonas	gingivalis	binomial	Porphyromonas	Porphyromonas gingivalis	True
+uncultured_gamma_proteobacterium_uncultured_gamma_proteobacterium			unclassified	unclassified	unclassified	False
+Oscillibacter_uncultured_Clostridiales_bacterium	Oscillibacter		genus_only	Oscillibacter	Oscillibacter sp.	True
+Nosocomiicoccus_uncultured_bacterium	Nosocomiicoccus		genus_only	Nosocomiicoccus	Nosocomiicoccus sp.	True
+Curvibacter_uncultured_bacterium	Curvibacter		genus_only	Curvibacter	Curvibacter sp.	True
+Mailhella_uncultured_bacterium	Mailhella		genus_only	Mailhella	Mailhella sp.	True
+W5053_Neofamilia_massiliensis	W5053		genus_only	W5053	W5053 sp.	False
+Leptotrichia_Leptotrichia_sp._oral_clone_IK040	Leptotrichia		genus_only	Leptotrichia	Leptotrichia sp.	True
+Streptococcus_Streptococcus_parauberis	Streptococcus	parauberis	binomial	Streptococcus	Streptococcus parauberis	True
+Jeotgalicoccus_Jeotgalicoccus_sp._M3T9B12	Jeotgalicoccus		genus_only	Jeotgalicoccus	Jeotgalicoccus sp.	True
+Membranicola_uncultured_bacterium	Membranicola		genus_only	Membranicola	Membranicola sp.	True
+CAG-56_metagenome	CAG-56		genus_only	CAG-56	CAG-56 sp.	True
+Anaerococcus_uncultured_Anaerococcus_sp.	Anaerococcus		genus_only	Anaerococcus	Anaerococcus sp.	True
+Proteiniclasticum_uncultured_bacterium	Proteiniclasticum		genus_only	Proteiniclasticum	Proteiniclasticum sp.	True
+Eubacterium_hallii_group_metagenome	Eubacterium	hallii group	group	Eubacterium	Eubacterium hallii group	True
+Prevotella_9_Prevotellaceae_bacterium_DJF_LS10	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Arcobacter_Arcobacter_thereius	Arcobacter	thereius	binomial	Arcobacter	Arcobacter thereius	True
+Methylobacterium_uncultured_bacterium	Methylobacterium		genus_only	Methylobacterium	Methylobacterium sp.	True
+Pleomorphomonas_uncultured_bacterium	Pleomorphomonas		genus_only	Pleomorphomonas	Pleomorphomonas sp.	True
+Anaerosporobacter_Anaerosporobacter_mobilis	Anaerosporobacter	mobilis	binomial	Anaerosporobacter	Anaerosporobacter mobilis	True
+Negativicoccus_Tissierellia_bacterium_S5-A11	Negativicoccus		genus_only	Negativicoccus	Negativicoccus sp.	True
+Glutamicibacter_uncultured_bacterium	Glutamicibacter		genus_only	Glutamicibacter	Glutamicibacter sp.	True
+Idiomarina_Idiomarina_woesei	Idiomarina	woesei	binomial	Idiomarina	Idiomarina woesei	True
+Aggregatibacter_Azospirillum_sp._51_20	Aggregatibacter		genus_only	Aggregatibacter	Aggregatibacter sp.	True
+Leptotrichia_Leptotrichia_sp._oral_clone_FP036	Leptotrichia		genus_only	Leptotrichia	Leptotrichia sp.	True
+hydrothermal_vent_metagenome_hydrothermal_vent_metagenome	hydrothermal		genus_only	hydrothermal	hydrothermal sp.	False
+Dolosigranulum_uncultured_bacterium	Dolosigranulum		genus_only	Dolosigranulum	Dolosigranulum sp.	True
+Gordonibacter_Gordonibacter_sp._Marseille-P2775	Gordonibacter		genus_only	Gordonibacter	Gordonibacter sp.	True
+Pelomonas_uncultured_bacterium	Pelomonas		genus_only	Pelomonas	Pelomonas sp.	True
+uncultured_Lentisphaerae_bacterium_uncultured_Lentisphaerae_bacterium			unclassified	unclassified	unclassified	False
+Cerasicoccus_uncultured_bacterium	Cerasicoccus		genus_only	Cerasicoccus	Cerasicoccus sp.	True
+Niabella_uncultured_bacterium	Niabella		genus_only	Niabella	Niabella sp.	True
+Hydrogenophaga_uncultured_bacterium	Hydrogenophaga		genus_only	Hydrogenophaga	Hydrogenophaga sp.	True
+Propionibacterium_Propionibacterium_acidifaciens_DSM_21887	Propionibacterium	acidifaciens	binomial	Propionibacterium	Propionibacterium acidifaciens	True
+Aequorivita_uncultured_Flavobacteriia_bacterium	Aequorivita		genus_only	Aequorivita	Aequorivita sp.	True
+Methanobrevibacter_Methanobrevibacter_wolinii_SH	Methanobrevibacter	wolinii	binomial	Methanobrevibacter	Methanobrevibacter wolinii	True
+Sphaerochaeta_uncultured_spirochete	Sphaerochaeta		genus_only	Sphaerochaeta	Sphaerochaeta sp.	True
+Campylobacter_Campylobacter_rectus	Campylobacter	rectus	binomial	Campylobacter	Campylobacter rectus	True
+Lysobacter_uncultured_Lysobacter_sp.	Lysobacter		genus_only	Lysobacter	Lysobacter sp.	True
+Rothia_Mycobacterium_abscessus_subsp._bolletii	Rothia		genus_only	Rothia	Rothia sp.	True
+Eubacterium_saphenum_group_Eubacterium_sp._oral_clone_FX028	Eubacterium		genus_only	Eubacterium	Eubacterium sp.	True
+Aequorivita_uncultured_Bacteroidetes_bacterium	Aequorivita		genus_only	Aequorivita	Aequorivita sp.	True
+Pusillimonas_Pusillimonas_noertemannii_BS8	Pusillimonas	noertemannii	binomial	Pusillimonas	Pusillimonas noertemannii	True
+Candidatus_Methanomethylophilus_Methanoculleus_sp._CAG:1088	Candidatus Methanomethylophilus		genus_only	Candidatus Methanomethylophilus	Candidatus Methanomethylophilus sp.	True
+Porphyromonas_Porphyromonas_endodontalis	Porphyromonas	endodontalis	binomial	Porphyromonas	Porphyromonas endodontalis	True
+Thiopseudomonas_uncultured_prokaryote	Thiopseudomonas		genus_only	Thiopseudomonas	Thiopseudomonas sp.	True
+Weissella_Weissella_ghanensis	Weissella	ghanensis	binomial	Weissella	Weissella ghanensis	True
+Brevibacillus_Brevibacillus_agri	Brevibacillus	agri	binomial	Brevibacillus	Brevibacillus agri	True
+Lactobacillus_Lactobacillus_panis	Lactobacillus	panis	binomial	Lactobacillus	Lactobacillus panis	True
+Streptococcus_Streptococcus_mutans_UA159-FR	Streptococcus	mutans	binomial	Streptococcus	Streptococcus mutans	True
+Corynebacterium_uncultured_bacterium	Corynebacterium		genus_only	Corynebacterium	Corynebacterium sp.	True
+Lactobacillus_Lactobacillus_acetotolerans_DSM_20749_=_JCM_3825	Lactobacillus	acetotolerans	binomial	Lactobacillus	Lactobacillus acetotolerans	True
+Mitsuokella_Mitsuokella_jalaludinii	Mitsuokella	jalaludinii	binomial	Mitsuokella	Mitsuokella jalaludinii	True
+Oceanimonas_Oceanimonas_sp._XT-3	Oceanimonas		genus_only	Oceanimonas	Oceanimonas sp.	True
+Anaerosporobacter_Clostridiales_bacterium_77-5d	Anaerosporobacter		genus_only	Anaerosporobacter	Anaerosporobacter sp.	True
+Luteimonas_Luteimonas_tolerans	Luteimonas	tolerans	binomial	Luteimonas	Luteimonas tolerans	True
+Pajaroellobacter_uncultured_bacterium	Pajaroellobacter		genus_only	Pajaroellobacter	Pajaroellobacter sp.	True
+Erysipelotrichaceae_UCG-004_unidentified_rumen_bacterium_RFN74	Erysipelotrichaceae UCG-004		genus_only	Erysipelotrichaceae UCG-004	Erysipelotrichaceae UCG-004 sp.	True
+Nesterenkonia_Nesterenkonia_sp._A-7A	Nesterenkonia		genus_only	Nesterenkonia	Nesterenkonia sp.	True
+Christensenellaceae_R-7_group_Clostridiales_bacterium_canine_oral_taxon_386	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Gallicola_Lagierella_massiliensis	Gallicola		genus_only	Gallicola	Gallicola sp.	True
+Streptococcus_Streptococcus_dysgalactiae_subsp._equisimilis_GGS_124	Streptococcus	dysgalactiae	binomial	Streptococcus	Streptococcus dysgalactiae	True
+Candidatus_Methanoplasma_uncultured_archaeon			unclassified	unclassified	unclassified	False
+Kocuria_Kocuria_pelophila	Kocuria	pelophila	binomial	Kocuria	Kocuria pelophila	True
+Luteimonas_uncultured_gamma_proteobacterium	Luteimonas		genus_only	Luteimonas	Luteimonas sp.	True
+Peptoniphilus_uncultured_organism	Peptoniphilus		genus_only	Peptoniphilus	Peptoniphilus sp.	True
+Merdibacter_Clostridiales_bacterium_10-3b	Merdibacter		genus_only	Merdibacter	Merdibacter sp.	True
+Luteibacter_uncultured_gamma_proteobacterium	Luteibacter		genus_only	Luteibacter	Luteibacter sp.	True
+Porphyromonas_uncultured_bacterium	Porphyromonas		genus_only	Porphyromonas	Porphyromonas sp.	True
+Anaeroplasma_uncultured_bacterium	Anaeroplasma		genus_only	Anaeroplasma	Anaeroplasma sp.	True
+Subdoligranulum_bacterium_ic1395	Subdoligranulum		genus_only	Subdoligranulum	Subdoligranulum sp.	True
+Pusillimonas_uncultured_compost_bacterium	Pusillimonas		genus_only	Pusillimonas	Pusillimonas sp.	True
+Streptococcus_uncultured_bacterium	Streptococcus		genus_only	Streptococcus	Streptococcus sp.	True
+Ruminococcaceae_NK4A214_group_uncultured_Firmicutes_bacterium	Ruminococcaceae NK4A214 group		genus_only	Ruminococcaceae NK4A214 group	Ruminococcaceae NK4A214 group sp.	True
+Myroides_Myroides_sp.	Myroides		genus_only	Myroides	Myroides sp.	True
+Simplicispira_metagenome	Simplicispira		genus_only	Simplicispira	Simplicispira sp.	True
+Senegalimassilia_unidentified	Senegalimassilia		genus_only	Senegalimassilia	Senegalimassilia sp.	True
+Libanicoccus_uncultured_bacterium	Libanicoccus		genus_only	Libanicoccus	Libanicoccus sp.	True
+Atopobium_Atopobium_deltae	Atopobium	deltae	binomial	Atopobium	Atopobium deltae	True
+Leuconostoc_Leuconostoc_fallax	Leuconostoc	fallax	binomial	Leuconostoc	Leuconostoc fallax	True
+Dechloromonas_uncultured_bacterium	Dechloromonas		genus_only	Dechloromonas	Dechloromonas sp.	True
+Eubacterium_oxidoreducens_group_uncultured_organism	Eubacterium	oxidoreducens group	group	Eubacterium	Eubacterium oxidoreducens group	True
+Salinisphaera_Salinisphaera_halophila	Salinisphaera	halophila	binomial	Salinisphaera	Salinisphaera halophila	True
+Ruminococcaceae_UCG-014_uncultured_Acetivibrio_sp.	Ruminococcaceae UCG-014		genus_only	Ruminococcaceae UCG-014	Ruminococcaceae UCG-014 sp.	True
+Haemophilus_Haemophilus_haemolyticus	Haemophilus	haemolyticus	binomial	Haemophilus	Haemophilus haemolyticus	True
+Hafnia-Obesumbacterium_uncultured_bacterium	Hafnia-Obesumbacterium		genus_only	Hafnia-Obesumbacterium	Hafnia-Obesumbacterium sp.	False
+Selenomonas_3_Selenomonas_sp._oral_taxon_478	Selenomonas 3		genus_only	Selenomonas 3	Selenomonas 3 sp.	True
+Halomonas_Halomonas_sp._PV1	Halomonas		genus_only	Halomonas	Halomonas sp.	True
+Arenimonas_bacterium_CYCU-0215	Arenimonas		genus_only	Arenimonas	Arenimonas sp.	True
+Clostridium_sensu_stricto_1_uncultured_Firmicutes_bacterium	Clostridium sensu stricto 1		genus_only	Clostridium sensu stricto 1	Clostridium sensu stricto 1 sp.	True
+Butyricicoccus_uncultured_Firmicutes_bacterium	Butyricicoccus		genus_only	Butyricicoccus	Butyricicoccus sp.	True
+Clostridium_sensu_stricto_1_uncultured_Clostridium_sp.	Clostridium sensu stricto 1		genus_only	Clostridium sensu stricto 1	Clostridium sensu stricto 1 sp.	True
+Idiomarina_Idiomarina_sp._UDC525	Idiomarina		genus_only	Idiomarina	Idiomarina sp.	True
+Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium_uncultured_bacterium	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium		genus_only	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium	Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium sp.	False
+Asteroleplasma_uncultured_bacterium	Asteroleplasma		genus_only	Asteroleplasma	Asteroleplasma sp.	True
+Leuconostoc_uncultured_bacterium	Leuconostoc		genus_only	Leuconostoc	Leuconostoc sp.	True
+Lactobacillus_mouse_gut_metagenome	Lactobacillus	mouse	binomial	Lactobacillus	Lactobacillus mouse	True
+Asteroleplasma_metagenome	Asteroleplasma		genus_only	Asteroleplasma	Asteroleplasma sp.	True
+Actinomyces_uncultured_Actinobacteridae_bacterium	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Cellvibrio_uncultured_bacterium	Cellvibrio		genus_only	Cellvibrio	Cellvibrio sp.	True
+Neisseria_unidentified	Neisseria		genus_only	Neisseria	Neisseria sp.	True
+Actinomyces_Actinomyces_viscosus	Actinomyces	viscosus	binomial	Actinomyces	Actinomyces viscosus	True
+Pricia_uncultured_Flavobacteriia_bacterium	Pricia		genus_only	Pricia	Pricia sp.	True
+F0332_uncultured_bacterium	F0332		genus_only	F0332	F0332 sp.	False
+Kocuria_Kocuria_sp._CC-LTT-1	Kocuria		genus_only	Kocuria	Kocuria sp.	True
+Amphibacillus_uncultured_bacterium	Amphibacillus		genus_only	Amphibacillus	Amphibacillus sp.	True
+Subdoligranulum_uncultured_Ruminococcaceae_bacterium	Subdoligranulum		genus_only	Subdoligranulum	Subdoligranulum sp.	True
+Prevotella_7_Prevotella_sp._E7_34	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Aequorivita_uncultured_bacterium_GR-Sh1-5	Aequorivita		genus_only	Aequorivita	Aequorivita sp.	True
+Candidatus_Soleaferrea_Ruminococcaceae_bacterium_Marseille-P2935	Candidatus Soleaferrea		genus_only	Candidatus Soleaferrea	Candidatus Soleaferrea sp.	True
+Anaerostipes_metagenome	Anaerostipes		genus_only	Anaerostipes	Anaerostipes sp.	True
+Aequorivita_unidentified_marine_bacterioplankton	Aequorivita		genus_only	Aequorivita	Aequorivita sp.	True
+Tissierella_Tissierella_creatinini	Tissierella	creatinini	binomial	Tissierella	Tissierella creatinini	True
+Natronincola_uncultured_bacterium	Natronincola		genus_only	Natronincola	Natronincola sp.	True
+Alkaliphilus_uncultured_bacterium	Alkaliphilus		genus_only	Alkaliphilus	Alkaliphilus sp.	True
+Ruminococcus_gauvreauii_group_unidentified	Ruminococcus	gauvreauii group	group	Ruminococcus	Ruminococcus gauvreauii group	True
+Harryflintia_uncultured_bacterium	Harryflintia		genus_only	Harryflintia	Harryflintia sp.	True
+Dialister_unidentified	Dialister		genus_only	Dialister	Dialister sp.	True
+Prevotella_Prevotella_oris_F0302	Prevotella	oris	binomial	Prevotella	Prevotella oris	True
+Pyramidobacter_Pacaella_massiliensis	Pyramidobacter		genus_only	Pyramidobacter	Pyramidobacter sp.	True
+Pseudopropionibacterium_uncultured_bacterium	Pseudopropionibacterium		genus_only	Pseudopropionibacterium	Pseudopropionibacterium sp.	True
+Candidatus_Soleaferrea_uncultured_Firmicutes_bacterium	Candidatus Soleaferrea		genus_only	Candidatus Soleaferrea	Candidatus Soleaferrea sp.	True
+Arcanobacterium_Arcanobacterium_haemolyticum_DSM_20595	Arcanobacterium	haemolyticum	binomial	Arcanobacterium	Arcanobacterium haemolyticum	True
+Lachnospiraceae_UCG-003_gut_metagenome	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Terrisporobacter_uncultured_Clostridium_sp.	Terrisporobacter		genus_only	Terrisporobacter	Terrisporobacter sp.	True
+Chryseobacterium_uncultured_Bacteroidetes_bacterium	Chryseobacterium		genus_only	Chryseobacterium	Chryseobacterium sp.	True
+Huakuichenia_Huakuichenia_soli	Huakuichenia	soli	binomial	Huakuichenia	Huakuichenia soli	True
+Eubacterium_coprostanoligenes_group_uncultured_Ruminococcaceae_bacterium	Eubacterium		genus_only	Eubacterium	Eubacterium sp.	True
+Sphaerochaeta_uncultured_bacterium	Sphaerochaeta		genus_only	Sphaerochaeta	Sphaerochaeta sp.	True
+FukuN18_freshwater_group_metagenome	FukuN18 freshwater group		genus_only	FukuN18 freshwater group	FukuN18 freshwater group sp.	True
+Eubacterium_xylanophilum_group_uncultured_organism	Eubacterium	xylanophilum group	group	Eubacterium	Eubacterium xylanophilum group	True
+Acholeplasma_Acholeplasma_axanthum_ATCC_25176	Acholeplasma	axanthum	binomial	Acholeplasma	Acholeplasma axanthum	True
+DSSF69_uncultured_bacterium	DSSF69		genus_only	DSSF69	DSSF69 sp.	False
+Denitrobacterium_Denitrobacterium_detoxificans	Denitrobacterium	detoxificans	binomial	Denitrobacterium	Denitrobacterium detoxificans	True
+Dokdonella_metagenome	Dokdonella		genus_only	Dokdonella	Dokdonella sp.	True
+Timonella_Timonella_senegalensis_JC301	Timonella	senegalensis	binomial	Timonella	Timonella senegalensis	True
+uncultured_Telmatobacter_sp._uncultured_Telmatobacter_sp.			unclassified	unclassified	unclassified	False
+Acinetobacter_Acinetobacter_rudis_CIP_110305	Acinetobacter	rudis	binomial	Acinetobacter	Acinetobacter rudis	True
+Aequorivita_Aequorivita_viscosa	Aequorivita	viscosa	binomial	Aequorivita	Aequorivita viscosa	True
+Halomonas_uncultured_gamma_proteobacterium	Halomonas		genus_only	Halomonas	Halomonas sp.	True
+Bergeyella_Chryseobacterium_sp.	Bergeyella		genus_only	Bergeyella	Bergeyella sp.	True
+Mogibacterium_Ileibacterium_massiliense	Mogibacterium		genus_only	Mogibacterium	Mogibacterium sp.	True
+Deinococcus_Deinococcus_sp._Antarctic_IS15	Deinococcus		genus_only	Deinococcus	Deinococcus sp.	True
+Faecalitalea_Eubacterium_sp._3_1_31	Faecalitalea		genus_only	Faecalitalea	Faecalitalea sp.	True
+Flaviflexus_Flaviflexus_huanghaiensis	Flaviflexus	huanghaiensis	binomial	Flaviflexus	Flaviflexus huanghaiensis	True
+Clostridium_sensu_stricto_12_uncultured_bacterium	Clostridium sensu stricto 12		genus_only	Clostridium sensu stricto 12	Clostridium sensu stricto 12 sp.	True
+Bordetella_uncultured_Bordetella_sp.	Bordetella		genus_only	Bordetella	Bordetella sp.	True
+Lautropia_unidentified	Lautropia		genus_only	Lautropia	Lautropia sp.	True
+Enteractinococcus_Enteractinococcus_viverrae	Enteractinococcus	viverrae	binomial	Enteractinococcus	Enteractinococcus viverrae	True
+Tissierella_uncultured_Tissierella_sp.	Tissierella		genus_only	Tissierella	Tissierella sp.	True
+Methanocorpusculum_uncultured_archaeon	Methanocorpusculum		genus_only	Methanocorpusculum	Methanocorpusculum sp.	True
+Porphyromonas_Porphyromonadaceae_bacterium_FC4	Porphyromonas		genus_only	Porphyromonas	Porphyromonas sp.	True
+Parapusillimonas_uncultured_beta_proteobacterium	Parapusillimonas		genus_only	Parapusillimonas	Parapusillimonas sp.	True
+uncultured_Chroococcus_sp._VP2-04c			unclassified	unclassified	unclassified	False
+Cellulosilyticum_Clostridium_lentocellum_DSM_5427	Cellulosilyticum		genus_only	Cellulosilyticum	Cellulosilyticum sp.	True
+Mogibacterium_Mogibacterium_timidum	Mogibacterium	timidum	binomial	Mogibacterium	Mogibacterium timidum	True
+Legionella_uncultured_bacterium	Legionella		genus_only	Legionella	Legionella sp.	True
+Veillonella_bacterium_RA2114	Veillonella		genus_only	Veillonella	Veillonella sp.	True
+Mogibacterium_uncultured_Eubacteriaceae_bacterium	Mogibacterium		genus_only	Mogibacterium	Mogibacterium sp.	True
+uncultured_Clostridium_sp._Culture-1			unclassified	unclassified	unclassified	False
+Collinsella_Collinsella_ihuae	Collinsella	ihuae	binomial	Collinsella	Collinsella ihuae	True
+Lactobacillus_Apis_florea_(little_honeybee)	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Candidatus_Nitrosotenuis_marine_metagenome			unclassified	unclassified	unclassified	False
+Ruminococcaceae_NK4A214_group_metagenome	Ruminococcaceae NK4A214 group		genus_only	Ruminococcaceae NK4A214 group	Ruminococcaceae NK4A214 group sp.	True
+Clavibacter_Clavibacter_michiganensis_subsp._michiganensis	Clavibacter	michiganensis	binomial	Clavibacter	Clavibacter michiganensis	True
+Acinetobacter_uncultured_bacterium	Acinetobacter		genus_only	Acinetobacter	Acinetobacter sp.	True
+Sphingobium_uncultured_Sphingomonas_sp.	Sphingobium		genus_only	Sphingobium	Sphingobium sp.	True
+Marvinbryantia_metagenome	Marvinbryantia		genus_only	Marvinbryantia	Marvinbryantia sp.	True
+Sphingobacterium_unidentified	Sphingobacterium		genus_only	Sphingobacterium	Sphingobacterium sp.	True
+Ferruginibacter_uncultured_bacterium	Ferruginibacter		genus_only	Ferruginibacter	Ferruginibacter sp.	True
+Morganella_Morganella_morganii_subsp._morganii	Morganella	morganii	binomial	Morganella	Morganella morganii	True
+Pseudoclavibacter_Pseudoclavibacter_sp._CFCC_11305	Pseudoclavibacter		genus_only	Pseudoclavibacter	Pseudoclavibacter sp.	True
+Prevotella_6_unidentified	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Prevotellaceae_UCG-003_Alloprevotella_sp._feline_oral_taxon_309	Prevotellaceae UCG-003		genus_only	Prevotellaceae UCG-003	Prevotellaceae UCG-003 sp.	True
+Selenomonas_uncultured_bacterium	Selenomonas		genus_only	Selenomonas	Selenomonas sp.	True
+Lachnospiraceae_UCG-004_uncultured_Clostridium_sp.	Lachnospiraceae UCG-004		genus_only	Lachnospiraceae UCG-004	Lachnospiraceae UCG-004 sp.	True
+Myroides_Myroides_sp._122B	Myroides		genus_only	Myroides	Myroides sp.	True
+Actinomyces_Actinomyces_ihumii	Actinomyces	ihumii	binomial	Actinomyces	Actinomyces ihumii	True
+Lactobacillus_Lactobacillus_crispatus	Lactobacillus	crispatus	binomial	Lactobacillus	Lactobacillus crispatus	True
+Clostridium_innocuum_group_Erysipelotrichaceae_bacterium_21_3	Clostridium		genus_only	Clostridium	Clostridium sp.	False
+Phyllobacterium_uncultured_bacterium	Phyllobacterium		genus_only	Phyllobacterium	Phyllobacterium sp.	True
+Bergeyella_Bergeyella_sp._AF14	Bergeyella		genus_only	Bergeyella	Bergeyella sp.	True
+Ornithinicoccus_uncultured_bacterium	Ornithinicoccus		genus_only	Ornithinicoccus	Ornithinicoccus sp.	True
+Peptoniphilus_Peptoniphilus_sp._BV3C26	Peptoniphilus		genus_only	Peptoniphilus	Peptoniphilus sp.	True
+Bacillus_Bacillus_sp._FJAT-27916	Bacillus		genus_only	Bacillus	Bacillus sp.	True
+Lactobacillus_Lactobacillus_sp._oral_taxon_052	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Jonquetella_Jonquetella_anthropi_DSM_22815	Jonquetella	anthropi	binomial	Jonquetella	Jonquetella anthropi	True
+Escherichia-Shigella_uncultured_bacterium	Escherichia-Shigella		genus_only	Escherichia-Shigella	Escherichia-Shigella sp.	True
+Salinimicrobium_uncultured_bacterium	Salinimicrobium		genus_only	Salinimicrobium	Salinimicrobium sp.	True
+Idiomarina_Idiomarina_homiensis	Idiomarina	homiensis	binomial	Idiomarina	Idiomarina homiensis	True
+Pseudohongiella_Pseudohongiella_sp._SCS-49	Pseudohongiella		genus_only	Pseudohongiella	Pseudohongiella sp.	True
+Rubellimicrobium_uncultured_alpha_proteobacterium	Rubellimicrobium		genus_only	Rubellimicrobium	Rubellimicrobium sp.	True
+Fastidiosipila_uncultured_Clostridiales_bacterium	Fastidiosipila		genus_only	Fastidiosipila	Fastidiosipila sp.	True
+Chryseobacterium_Chryseobacterium_chengduensis	Chryseobacterium	chengduensis	binomial	Chryseobacterium	Chryseobacterium chengduensis	True
+Stenotrophomonas_Stenotrophomonas_sp._SY4C	Stenotrophomonas		genus_only	Stenotrophomonas	Stenotrophomonas sp.	True
+Piscicoccus_Piscicoccus_intestinalis_NBRC_104926	Piscicoccus	intestinalis	binomial	Piscicoccus	Piscicoccus intestinalis	True
+Desulfovibrio_uncultured_proteobacterium	Desulfovibrio		genus_only	Desulfovibrio	Desulfovibrio sp.	True
+Reyranella_uncultured_bacterium	Reyranella		genus_only	Reyranella	Reyranella sp.	True
+Phocea_uncultured_bacterium	Phocea		genus_only	Phocea	Phocea sp.	True
+Aquabacterium_uncultured_Xylella_sp.	Aquabacterium		genus_only	Aquabacterium	Aquabacterium sp.	True
+Streptococcus_Streptococcus_uberis	Streptococcus	uberis	binomial	Streptococcus	Streptococcus uberis	True
+Cuneatibacter_Cuneatibacter_caecimuris	Cuneatibacter	caecimuris	binomial	Cuneatibacter	Cuneatibacter caecimuris	True
+Mucispirillum_Mucispirillum_schaedleri	Mucispirillum	schaedleri	binomial	Mucispirillum	Mucispirillum schaedleri	True
+uncultured_uncultured_Comamonadaceae_bacterium			unclassified	unclassified	unclassified	False
+Corynebacterium_Corynebacterium_pyruviciproducens_ATCC_BAA-1742	Corynebacterium	pyruviciproducens	binomial	Corynebacterium	Corynebacterium pyruviciproducens	True
+Prevotella_7_Prevotella_denticola_DSM_20614_=_JCM_13449	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Facklamia_Facklamia_ignava_CCUG_37419	Facklamia	ignava	binomial	Facklamia	Facklamia ignava	True
+Blastopirellula_uncultured_bacterium	Blastopirellula		genus_only	Blastopirellula	Blastopirellula sp.	True
+Tissierella_uncultured_feedlot_manure_bacterium_B1	Tissierella		genus_only	Tissierella	Tissierella sp.	True
+Anaerofustis_uncultured_organism	Anaerofustis		genus_only	Anaerofustis	Anaerofustis sp.	True
+Ruminococcus_1_uncultured_organism	Ruminococcus 1		genus_only	Ruminococcus	Ruminococcus sp.	True
+Myroides_uncultured_compost_bacterium	Myroides		genus_only	Myroides	Myroides sp.	True
+Prevotellaceae_UCG-001_uncultured_Bacteroidales_bacterium	Prevotellaceae UCG-001		genus_only	Prevotellaceae UCG-001	Prevotellaceae UCG-001 sp.	True
+Holdemanella_human_gut_metagenome	Holdemanella		genus_only	Holdemanella	Holdemanella sp.	True
+Actinomyces_uncultured_Actinomycetales_bacterium	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Proteiniphilum_bacterium_NLAE-zl-G91	Proteiniphilum		genus_only	Proteiniphilum	Proteiniphilum sp.	True
+Propioniciclava_uncultured_bacterium	Propioniciclava		genus_only	Propioniciclava	Propioniciclava sp.	True
+uncultured_Terrimonas_sp._16-45A			unclassified	unclassified	unclassified	False
+uncultured_Actinomycetales_bacterium_uncultured_Actinomycetales_bacterium			unclassified	unclassified	unclassified	False
+Oceanobacillus_uncultured_bacterium	Oceanobacillus		genus_only	Oceanobacillus	Oceanobacillus sp.	True
+Rhodovastum_uncultured_bacterium	Rhodovastum		genus_only	Rhodovastum	Rhodovastum sp.	True
+Xuhuaishuia_Rhodobacteraceae_bacterium	Xuhuaishuia		genus_only	Xuhuaishuia	Xuhuaishuia sp.	True
+Candidatus_Alysiosphaera_uncultured_alpha_proteobacterium			unclassified	unclassified	unclassified	False
+Halioglobus_uncultured_gamma_proteobacterium	Halioglobus		genus_only	Halioglobus	Halioglobus sp.	True
+Epulopiscium_uncultured_bacterium	Epulopiscium		genus_only	Epulopiscium	Epulopiscium sp.	True
+Nordella_uncultured_bacterium	Nordella		genus_only	Nordella	Nordella sp.	True
+Geobacillus_Geobacillus_stearothermophilus	Geobacillus	stearothermophilus	binomial	Geobacillus	Geobacillus stearothermophilus	True
+Blastococcus_uncultured_bacterium	Blastococcus		genus_only	Blastococcus	Blastococcus sp.	True
+Erysipelothrix_uncultured_organism	Erysipelothrix		genus_only	Erysipelothrix	Erysipelothrix sp.	True
+Parvimonas_uncultured_organism	Parvimonas		genus_only	Parvimonas	Parvimonas sp.	True
+Deinococcus_Deinococcus_radiodurans	Deinococcus	radiodurans	binomial	Deinococcus	Deinococcus radiodurans	True
+Ruminococcaceae_V9D2013_group_uncultured_bacterium	Ruminococcaceae V9D2013 group		genus_only	Ruminococcaceae V9D2013 group	Ruminococcaceae V9D2013 group sp.	True
+Bacteroides_Mediterranea_massiliensis	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Flexilinea_Chloroflexi_bacterium_oral_taxon_439_isolate_Chl2	Flexilinea		genus_only	Flexilinea	Flexilinea sp.	True
+Megasphaera_unidentified	Megasphaera		genus_only	Megasphaera	Megasphaera sp.	True
+Coprococcus_1_uncultured_bacterium	Coprococcus 1		genus_only	Coprococcus	Coprococcus sp.	True
+Dysgonomonas_Blattella_germanica_(German_cockroach)	Dysgonomonas		genus_only	Dysgonomonas	Dysgonomonas sp.	True
+uncultured_uncultured_Sphingobacteriales_bacterium			unclassified	unclassified	unclassified	False
+Massilia_uncultured_bacterium	Massilia		genus_only	Massilia	Massilia sp.	True
+Paraclostridium_uncultured_Clostridium_sp.	Paraclostridium		genus_only	Paraclostridium	Paraclostridium sp.	True
+Deinococcus_Deinococcus_swuensis	Deinococcus	swuensis	binomial	Deinococcus	Deinococcus swuensis	True
+Nesterenkonia_Nesterenkonia_sp._JS3	Nesterenkonia		genus_only	Nesterenkonia	Nesterenkonia sp.	True
+Shimwellia_Shimwellia_blattae_DSM_4481_=_NBRC_105725	Shimwellia	blattae	binomial	Shimwellia	Shimwellia blattae	True
+Corynebacterium_Corynebacterium_humireducens	Corynebacterium	humireducens	binomial	Corynebacterium	Corynebacterium humireducens	True
+Erysipelatoclostridium_Erysipelatoclostridium_ramosum	Erysipelatoclostridium	ramosum	binomial	Erysipelatoclostridium	Erysipelatoclostridium ramosum	True
+Actinomyces_metagenome	Actinomyces		genus_only	Actinomyces	Actinomyces sp.	True
+Weeksella_Weeksella_virosa_DSM_16922	Weeksella	virosa	binomial	Weeksella	Weeksella virosa	True
+Erysipelotrichaceae_UCG-010_uncultured_bacterium	Erysipelotrichaceae		genus_only	Erysipelotrichaceae	Erysipelotrichaceae sp.	False
+uncultured_Xenorhabdus_nematophila			unclassified	unclassified	unclassified	False
+uncultured_uncultured_Terrimonas_sp.			unclassified	unclassified	unclassified	False
+Delftia_uncultured_bacterium	Delftia		genus_only	Delftia	Delftia sp.	True
+Ruminiclostridium_6_Eubacterium_siraeum_DSM_15702	Ruminiclostridium 6		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Jeotgalibaca_Trichococcus_sp._CY-44	Jeotgalibaca		genus_only	Jeotgalibaca	Jeotgalibaca sp.	True
+Kurthia_Kurthia_massiliensis	Kurthia	massiliensis	binomial	Kurthia	Kurthia massiliensis	True
+Novosphingobium_uncultured_alpha_proteobacterium	Novosphingobium		genus_only	Novosphingobium	Novosphingobium sp.	True
+Marivirga_Marivirga_tractuosa_DSM_4126	Marivirga	tractuosa	binomial	Marivirga	Marivirga tractuosa	True
+Oceaniovalibus_Oceaniovalibus_guishaninsula_JLT2003	Oceaniovalibus	guishaninsula	binomial	Oceaniovalibus	Oceaniovalibus guishaninsula	True
+Rhodanobacter_uncultured_bacterium	Rhodanobacter		genus_only	Rhodanobacter	Rhodanobacter sp.	True
+Prevotella_7_Massiliprevotella_massiliensis	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Candidatus_Saccharibacteria_oral_taxon_TM7x_Candidatus_Saccharibacteria_oral_taxon_TM7x			unclassified	unclassified	unclassified	False
+Sarcina_swine_fecal_bacterium_SD-Pec5	Sarcina		genus_only	Sarcina	Sarcina sp.	True
+GCA-900066575_uncultured_Clostridium_sp.	GCA-900066575		genus_only	GCA-900066575	GCA-900066575 sp.	True
+Kocuria_Kocuria_marina	Kocuria	marina	binomial	Kocuria	Kocuria marina	True
+Arenimonas_uncultured_bacterium	Arenimonas		genus_only	Arenimonas	Arenimonas sp.	True
+Anaerosporobacter_uncultured_organism	Anaerosporobacter		genus_only	Anaerosporobacter	Anaerosporobacter sp.	True
+Brevibacterium_Brevibacterium_samyangense	Brevibacterium	samyangense	binomial	Brevibacterium	Brevibacterium samyangense	True
+Lactobacillus_Lactobacillus_nagelii_DSM_13675	Lactobacillus	nagelii	binomial	Lactobacillus	Lactobacillus nagelii	True
+Helcococcus_Helcococcus_seattlensis	Helcococcus	seattlensis	binomial	Helcococcus	Helcococcus seattlensis	True
+Comamonas_uncultured_bacterium	Comamonas		genus_only	Comamonas	Comamonas sp.	True
+Acidovorax_uncultured_bacterium	Acidovorax		genus_only	Acidovorax	Acidovorax sp.	True
+Ruminiclostridium_uncultured_organism	Ruminiclostridium		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Vogesella_uncultured_bacterium	Vogesella		genus_only	Vogesella	Vogesella sp.	True
+Ruminococcus_torques_group_Dorea_longicatena	Ruminococcus	torques	binomial	Ruminococcus	Ruminococcus torques	True
+Acholeplasma_Acholeplasma_modicum	Acholeplasma	modicum	binomial	Acholeplasma	Acholeplasma modicum	True
+Methyloversatilis_uncultured_Methyloversatilis_sp.	Methyloversatilis		genus_only	Methyloversatilis	Methyloversatilis sp.	True
+Bacillus_Bacillus_cytotoxicus_NVH_391-98	Bacillus	cytotoxicus	binomial	Bacillus	Bacillus cytotoxicus	True
+Acidovorax_Simplicispira_sp._enrichment_culture	Acidovorax		genus_only	Acidovorax	Acidovorax sp.	True
+Phenylobacterium_uncultured_bacterium	Phenylobacterium		genus_only	Phenylobacterium	Phenylobacterium sp.	True
+Ruminococcaceae_UCG-008_uncultured_Ruminococcaceae_bacterium	Ruminococcaceae UCG-008		genus_only	Ruminococcaceae UCG-008	Ruminococcaceae UCG-008 sp.	True
+Sedimentibacter_uncultured_Sedimentibacter_sp.	Sedimentibacter		genus_only	Sedimentibacter	Sedimentibacter sp.	True
+Aequorivita_uncultured_Flavobacteriaceae_bacterium	Aequorivita		genus_only	Aequorivita	Aequorivita sp.	True
+Sandaracinobacter_uncultured_bacterium	Sandaracinobacter		genus_only	Sandaracinobacter	Sandaracinobacter sp.	True
+Lactobacillus_Lactobacillus_shenzhenensis_LY-73	Lactobacillus	shenzhenensis	binomial	Lactobacillus	Lactobacillus shenzhenensis	True
+Roseobacter_clade_CHAB-I-5_lineage_uncultured_bacterium	Roseobacter		genus_only	Roseobacter	Roseobacter sp.	False
+Lactobacillus_Lactobacillus_manihotivorans	Lactobacillus	manihotivorans	binomial	Lactobacillus	Lactobacillus manihotivorans	True
+Desulfonispora_Desulfonispora_thiosulfatigenes_DSM_11270	Desulfonispora	thiosulfatigenes	binomial	Desulfonispora	Desulfonispora thiosulfatigenes	True
+uncultured_uncultured_bacterium_SA35			unclassified	unclassified	unclassified	False
+Balneola_uncultured_Bacteroidetes_bacterium	Balneola		genus_only	Balneola	Balneola sp.	True
+Neochlamydia_metagenome	Neochlamydia		genus_only	Neochlamydia	Neochlamydia sp.	True
+Pseudomonas_Pseudomonas_sp._LB5	Pseudomonas		genus_only	Pseudomonas	Pseudomonas sp.	True
+Aestuariimicrobium_uncultured_bacterium	Aestuariimicrobium		genus_only	Aestuariimicrobium	Aestuariimicrobium sp.	True
+uncultured_bacterium_oral_clone_BE109_uncultured_bacterium_oral_clone_BE109			unclassified	unclassified	unclassified	False
+Nocardioides_uncultured_actinobacterium	Nocardioides		genus_only	Nocardioides	Nocardioides sp.	True
+Methanobrevibacter_unidentified	Methanobrevibacter		genus_only	Methanobrevibacter	Methanobrevibacter sp.	True
+Dysgonomonas_uncultured_bacterium	Dysgonomonas		genus_only	Dysgonomonas	Dysgonomonas sp.	True
+Roseburia_unidentified	Roseburia		genus_only	Roseburia	Roseburia sp.	True
+Ruminococcus_1_Bacteroidetes_bacterium_ADurb.BinA104	Ruminococcus 1		genus_only	Ruminococcus	Ruminococcus sp.	True
+Sphingobacterium_Flavobacterium_sp._Xb-5	Sphingobacterium		genus_only	Sphingobacterium	Sphingobacterium sp.	True
+Asaccharobacter_uncultured_bacterium	Asaccharobacter		genus_only	Asaccharobacter	Asaccharobacter sp.	True
+Eubacterium_saphenum_group_unidentified	Eubacterium	saphenum group	group	Eubacterium	Eubacterium saphenum group	True
+Catonella_uncultured_bacterium	Catonella		genus_only	Catonella	Catonella sp.	True
+Lachnospiraceae_FCS020_group_uncultured_prokaryote	Lachnospiraceae FCS020 group		genus_only	Lachnospiraceae FCS020 group	Lachnospiraceae FCS020 group sp.	True
+Enterococcus_uncultured_Lactobacillales_bacterium	Enterococcus		genus_only	Enterococcus	Enterococcus sp.	True
+Moheibacter_uncultured_bacterium	Moheibacter		genus_only	Moheibacter	Moheibacter sp.	True
+Rhodopirellula_planctomycete_str._337	Rhodopirellula	planctomycete	binomial	Rhodopirellula	Rhodopirellula planctomycete	True
+Desulfobulbus_uncultured_bacterium	Desulfobulbus		genus_only	Desulfobulbus	Desulfobulbus sp.	True
+Roseibacillus_uncultured_Verrucomicrobia_bacterium	Roseibacillus		genus_only	Roseibacillus	Roseibacillus sp.	True
+Eikenella_uncultured_bacterium	Eikenella		genus_only	Eikenella	Eikenella sp.	True
+Anaerovorax_uncultured_bacterium	Anaerovorax		genus_only	Anaerovorax	Anaerovorax sp.	True
+Ruminococcus_torques_group_human_gut_metagenome	Ruminococcus	torques group	group	Ruminococcus	Ruminococcus torques group	True
+Pseudomonas_Pseudomonas_oryzihabitans	Pseudomonas	oryzihabitans	binomial	Pseudomonas	Pseudomonas oryzihabitans	True
+Leptotrichia_uncultured_Leptotrichia_sp.	Leptotrichia		genus_only	Leptotrichia	Leptotrichia sp.	True
+Hymenobacter_Hymenobacter_sp._PDD-47b-5	Hymenobacter		genus_only	Hymenobacter	Hymenobacter sp.	True
+Truepera_uncultured_endolithic_bacterium	Truepera		genus_only	Truepera	Truepera sp.	True
+Bacteroides_uncultured_Bacteroidaceae_bacterium	Bacteroides		genus_only	Bacteroides	Bacteroides sp.	True
+Nocardioides_Nocardioides_sp._PBT33-2	Nocardioides		genus_only	Nocardioides	Nocardioides sp.	True
+Flavobacterium_Flavobacterium_marinum	Flavobacterium	marinum	binomial	Flavobacterium	Flavobacterium marinum	True
+Kosakonia_Kosakonia_cowanii	Kosakonia	cowanii	binomial	Kosakonia	Kosakonia cowanii	True
+Candidatus_Odyssella_Candidatus_Odyssella_thessalonicensis_L13	Candidatus Odyssella	thessalonicensis	binomial	Candidatus Odyssella	Candidatus Odyssella thessalonicensis	True
+Noviherbaspirillum_uncultured_bacterium	Noviherbaspirillum		genus_only	Noviherbaspirillum	Noviherbaspirillum sp.	True
+Clostridium_sensu_stricto_3_uncultured_bacterium	Clostridium sensu stricto 3		genus_only	Clostridium sensu stricto 3	Clostridium sensu stricto 3 sp.	True
+Gracilimonas_uncultured_bacterium	Gracilimonas		genus_only	Gracilimonas	Gracilimonas sp.	True
+Pelagibius_uncultured_bacterium	Pelagibius		genus_only	Pelagibius	Pelagibius sp.	True
+Sneathiella_uncultured_bacterium	Sneathiella		genus_only	Sneathiella	Sneathiella sp.	True
+Alloiococcus_uncultured_bacterium	Alloiococcus		genus_only	Alloiococcus	Alloiococcus sp.	True
+Weissella_uncultured_Lactobacillus_sp.	Weissella		genus_only	Weissella	Weissella sp.	True
+Lactobacillus_Lactobacillus_equicursoris_66c	Lactobacillus	equicursoris	binomial	Lactobacillus	Lactobacillus equicursoris	True
+Chryseobacterium_Chryseobacterium_sp._M2T8B9	Chryseobacterium		genus_only	Chryseobacterium	Chryseobacterium sp.	True
+Silvanigrella_metagenome	Silvanigrella		genus_only	Silvanigrella	Silvanigrella sp.	True
+Paenibacillus_Paenibacillus_sp._Cip11	Paenibacillus		genus_only	Paenibacillus	Paenibacillus sp.	True
+Lactobacillus_gut_metagenome	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Lawsonella_Lawsonella_clevelandensis	Lawsonella	clevelandensis	binomial	Lawsonella	Lawsonella clevelandensis	True
+uncultured_uncultured_gamma_proteobacterium			unclassified	unclassified	unclassified	False
+Thioalkalimicrobium_Thioalkalimicrobium_cyclicum_ALM1	Thioalkalimicrobium	cyclicum	binomial	Thioalkalimicrobium	Thioalkalimicrobium cyclicum	True
+Prevotella_9_Prevotellaceae_bacterium_DJF_RP17	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Lachnospiraceae_AC2044_group_uncultured_bacterium	Lachnospiraceae AC2044 group		genus_only	Lachnospiraceae AC2044 group	Lachnospiraceae AC2044 group sp.	True
+Dietzia_Dietzia_timorensis	Dietzia	timorensis	binomial	Dietzia	Dietzia timorensis	True
+Brevibacterium_Brevibacterium_sp._M1-12	Brevibacterium		genus_only	Brevibacterium	Brevibacterium sp.	True
+Prevotella_7_Prevotella_dentalis_DSM_3688	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Chlamydia_Chlamydia_trachomatis	Chlamydia	trachomatis	binomial	Chlamydia	Chlamydia trachomatis	True
+Propioniciclava_gut_metagenome	Propioniciclava		genus_only	Propioniciclava	Propioniciclava sp.	True
+uncultured_uncultured_Pusillimonas_sp.			unclassified	unclassified	unclassified	False
+Prevotellaceae_UCG-001_uncultured_Prevotellaceae_bacterium	Prevotellaceae UCG-001		genus_only	Prevotellaceae UCG-001	Prevotellaceae UCG-001 sp.	True
+Ruminiclostridium_9_gut_metagenome	Ruminiclostridium 9		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Solirubrobacter_uncultured_bacterium	Solirubrobacter		genus_only	Solirubrobacter	Solirubrobacter sp.	True
+Harryflintia_uncultured_Clostridiaceae_bacterium	Harryflintia		genus_only	Harryflintia	Harryflintia sp.	True
+Ruminiclostridium_Clostridium_merdae	Ruminiclostridium		genus_only	Ruminiclostridium	Ruminiclostridium sp.	True
+Zymobacter_Zymobacter_palmae	Zymobacter	palmae	binomial	Zymobacter	Zymobacter palmae	True
+Fretibacterium_uncultured_Synergistetes_bacterium	Fretibacterium		genus_only	Fretibacterium	Fretibacterium sp.	True
+Alkanindiges_Alkanindiges_sp._H1	Alkanindiges		genus_only	Alkanindiges	Alkanindiges sp.	True
+Flexilinea_Anaerolineae_bacterium_feline_oral_taxon_333	Flexilinea		genus_only	Flexilinea	Flexilinea sp.	True
+Prosthecobacter_uncultured_bacterium	Prosthecobacter		genus_only	Prosthecobacter	Prosthecobacter sp.	True
+Aliicoccus_uncultured_Jeotgalibacillus_sp.	Aliicoccus		genus_only	Aliicoccus	Aliicoccus sp.	True
+Pseudohongiella_metagenome	Pseudohongiella		genus_only	Pseudohongiella	Pseudohongiella sp.	True
+Aggregatibacter_unidentified	Aggregatibacter		genus_only	Aggregatibacter	Aggregatibacter sp.	True
+Actinomyces_Actinomyces_urinae	Actinomyces	urinae	binomial	Actinomyces	Actinomyces urinae	True
+Cutibacterium_Propionibacterium_sp._KPL2000	Cutibacterium		genus_only	Cutibacterium	Cutibacterium sp.	True
+Guggenheimella_uncultured_Clostridiales_bacterium	Guggenheimella		genus_only	Guggenheimella	Guggenheimella sp.	True
+Prevotella_Prevotella_oralis_HGA0225	Prevotella	oralis	binomial	Prevotella	Prevotella oralis	True
+Lactobacillus_Lactobacillus_dextrinicus_DSM_20335	Lactobacillus	dextrinicus	binomial	Lactobacillus	Lactobacillus dextrinicus	True
+Wolbachia_Wolbachia_endosymbiont_of_Diaphorina_citri	Wolbachia		genus_only	Wolbachia	Wolbachia sp.	True
+Algoriphagus_uncultured_bacterium	Algoriphagus		genus_only	Algoriphagus	Algoriphagus sp.	True
+uncultured_Thiobacillus_sp._uncultured_Thiobacillus_sp.			unclassified	unclassified	unclassified	False
+Tetragenococcus_bacterium_Te18A	Tetragenococcus		genus_only	Tetragenococcus	Tetragenococcus sp.	True
+Ruminococcaceae_UCG-008_Intestinibacillus_massiliensis	Ruminococcaceae UCG-008		genus_only	Ruminococcaceae UCG-008	Ruminococcaceae UCG-008 sp.	True
+Fastidiosipila_Clostridiales_bacterium_CAT_12a	Fastidiosipila		genus_only	Fastidiosipila	Fastidiosipila sp.	True
+Blastopirellula_uncultured_Planctomycetaceae_bacterium	Blastopirellula		genus_only	Blastopirellula	Blastopirellula sp.	True
+Planctomicrobium_uncultured_bacterium	Planctomicrobium		genus_only	Planctomicrobium	Planctomicrobium sp.	True
+uncultured_planctomycete_uncultured_planctomycete			unclassified	unclassified	unclassified	False
+Listeria_Listeria_monocytogenes	Listeria	monocytogenes	binomial	Listeria	Listeria monocytogenes	True
+Leptospira_uncultured_Spirochaetales_bacterium	Leptospira		genus_only	Leptospira	Leptospira sp.	True
+Ruminococcaceae_UCG-014_uncultured_Escherichia_sp.	Ruminococcaceae UCG-014		genus_only	Ruminococcaceae UCG-014	Ruminococcaceae UCG-014 sp.	True
+Ruminococcaceae_NK4A214_group_Lachnospiraceae_bacterium_19gly4	Ruminococcaceae NK4A214 group		genus_only	Ruminococcaceae NK4A214 group	Ruminococcaceae NK4A214 group sp.	True
+Alkanindiges_uncultured_bacterium	Alkanindiges		genus_only	Alkanindiges	Alkanindiges sp.	True
+Lachnospiraceae_NK4A136_group_human_gut_metagenome	Lachnospiraceae NK4A136 group		genus_only	Lachnospiraceae NK4A136 group	Lachnospiraceae NK4A136 group sp.	True
+uncultured_beta_proteobacterium_HTCC333			unclassified	unclassified	unclassified	False
+Bdellovibrio_Bdellovibrio_exovorus_JSS	Bdellovibrio	exovorus	binomial	Bdellovibrio	Bdellovibrio exovorus	True
+Vulcaniibacterium_uncultured_bacterium	Vulcaniibacterium		genus_only	Vulcaniibacterium	Vulcaniibacterium sp.	True
+Zoogloea_uncultured_bacterium	Zoogloea		genus_only	Zoogloea	Zoogloea sp.	True
+Mesorhizobium_uncultured_bacterium	Mesorhizobium		genus_only	Mesorhizobium	Mesorhizobium sp.	True
+Phreatobacter_bacterium_YEK0313	Phreatobacter		genus_only	Phreatobacter	Phreatobacter sp.	True
+Corynebacterium_1_Corynebacterium_sp._YIM_101645	Corynebacterium 1		genus_only	Corynebacterium 1	Corynebacterium 1 sp.	True
+Pedobacter_uncultured_Bacteroidetes_bacterium	Pedobacter		genus_only	Pedobacter	Pedobacter sp.	True
+Thermicanus_uncultured_bacterium	Thermicanus		genus_only	Thermicanus	Thermicanus sp.	True
+Chromohalobacter_sp._SS9	Chromohalobacter		genus_only	Chromohalobacter	Chromohalobacter sp.	False
+OLB8_uncultured_bacterium	OLB8		genus_only	OLB8	OLB8 sp.	False
+Leadbetterella_uncultured_bacterium	Leadbetterella		genus_only	Leadbetterella	Leadbetterella sp.	True
+Patulibacter_uncultured_bacterium	Patulibacter		genus_only	Patulibacter	Patulibacter sp.	True
+Cnuella_takakiae	Cnuella	takakiae	binomial	Cnuella	Cnuella takakiae	True
+Brachybacterium_uncultured_bacterium	Brachybacterium		genus_only	Brachybacterium	Brachybacterium sp.	True
+Prevotellaceae_NK3B31_group_gut_metagenome	Prevotellaceae NK3B31 group		genus_only	Prevotellaceae NK3B31 group	Prevotellaceae NK3B31 group sp.	True
+Ruminococcus_sp._W22	Ruminococcus		genus_only	Ruminococcus	Ruminococcus sp.	True
+Candidatus_Stoquefichus_uncultured_bacterium			unclassified	unclassified	unclassified	False
+Eubacterium_coprostanoligenes_group_Eubacteriaceae_bacterium	Eubacterium	coprostanoligenes group	group	Eubacterium	Eubacterium coprostanoligenes group	True
+Sphingomonas_uncultured_Sphingomonadaceae_bacterium	Sphingomonas		genus_only	Sphingomonas	Sphingomonas sp.	True
+Actinomyces_hongkongensis	Actinomyces	hongkongensis	binomial	Actinomyces	Actinomyces hongkongensis	True
+Dongia_uncultured_bacterium	Dongia		genus_only	Dongia	Dongia sp.	True
+Finegoldia_magna	Finegoldia	magna	binomial	Finegoldia	Finegoldia magna	True
+Blastocatella_uncultured_bacterium	Blastocatella		genus_only	Blastocatella	Blastocatella sp.	True
+Bauldia_uncultured_bacterium	Bauldia		genus_only	Bauldia	Bauldia sp.	True
+Lactococcus_sp._F9	Lactococcus		genus_only	Lactococcus	Lactococcus sp.	True
+Blastomonas_uncultured_bacterium	Blastomonas		genus_only	Blastomonas	Blastomonas sp.	True
+Megasphaera_elsdenii	Megasphaera	elsdenii	binomial	Megasphaera	Megasphaera elsdenii	True
+Olsenella_uncultured_rumen_bacterium	Olsenella		genus_only	Olsenella	Olsenella sp.	True
+Christensenellaceae_R-7_group_uncultured_Spirochaetales_bacterium	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Mariniradius_uncultured_Bacteroidetes_bacterium	Mariniradius		genus_only	Mariniradius	Mariniradius sp.	True
+Pelagibacterium_uncultured_alpha_proteobacterium	Pelagibacterium		genus_only	Pelagibacterium	Pelagibacterium sp.	True
+Atopobium_sp._oral_taxon_810_str._F0209	Atopobium		genus_only	Atopobium	Atopobium sp.	True
+uncultured_uncultured_endolithic_bacterium			unclassified	unclassified	unclassified	False
+Brumimicrobium_uncultured_compost_bacterium	Brumimicrobium		genus_only	Brumimicrobium	Brumimicrobium sp.	True
+Deinococcus_antarcticus	Deinococcus	antarcticus	binomial	Deinococcus	Deinococcus antarcticus	True
+Paenibacillus_Paenibacillus_sp._75H	Paenibacillus		genus_only	Paenibacillus	Paenibacillus sp.	True
+Chthoniobacter_uncultured_bacterium	Chthoniobacter		genus_only	Chthoniobacter	Chthoniobacter sp.	True
+Desulfuromonas_Desulfuromonas_sp._WB3	Desulfuromonas		genus_only	Desulfuromonas	Desulfuromonas sp.	True
+Monoraphidium_neglectum_Monoraphidium_neglectum	Monoraphidium neglectum		genus_only	Monoraphidium neglectum	Monoraphidium neglectum sp.	True
+Pedobacter_uncultured_bacterium	Pedobacter		genus_only	Pedobacter	Pedobacter sp.	True
+Victivallis_uncultured_Lentisphaerae_bacterium	Victivallis		genus_only	Victivallis	Victivallis sp.	True
+SWB02_uncultured_bacterium	SWB02		genus_only	SWB02	SWB02 sp.	False
+Allisonella_metagenome	Allisonella		genus_only	Allisonella	Allisonella sp.	True
+Criibacterium_bergeronii	Criibacterium bergeronii		genus_only	Criibacterium bergeronii	Criibacterium bergeronii sp.	True
+Quadrisphaera_uncultured_bacterium	Quadrisphaera		genus_only	Quadrisphaera	Quadrisphaera sp.	True
+Peptostreptococcus_russellii	Peptostreptococcus	russellii	binomial	Peptostreptococcus	Peptostreptococcus russellii	True
+Acinetobacter_ursingii_NIPH_706	Acinetobacter	ursingii	binomial	Acinetobacter	Acinetobacter ursingii	True
+Deinococcus_unidentified	Deinococcus		genus_only	Deinococcus	Deinococcus sp.	True
+Gulosibacter_uncultured_bacterium	Gulosibacter		genus_only	Gulosibacter	Gulosibacter sp.	True
+Luteococcus_uncultured_bacterium	Luteococcus		genus_only	Luteococcus	Luteococcus sp.	True
+Veillonella_montpellierensis	Veillonella	montpellierensis	binomial	Veillonella	Veillonella montpellierensis	True
+Fructobacillus_tropaeoli	Fructobacillus	tropaeoli	binomial	Fructobacillus	Fructobacillus tropaeoli	True
+Dielma_uncultured_bacterium	Dielma		genus_only	Dielma	Dielma sp.	True
+Pseudomonas_sp.	Pseudomonas		genus_only	Pseudomonas	Pseudomonas sp.	True
+Deinococcus_radiophilus	Deinococcus	radiophilus	binomial	Deinococcus	Deinococcus radiophilus	True
+Coprobacter_fastidiosus_NSB1	Coprobacter	fastidiosus	binomial	Coprobacter	Coprobacter fastidiosus	True
+Asinibacterium_sp._OR53	Asinibacterium		genus_only	Asinibacterium	Asinibacterium sp.	True
+Family_XIII_UCG-001_uncultured_Anaerovorax_sp.	Family XIII UCG-001		genus_only	Family XIII UCG-001	Family XIII UCG-001 sp.	True
+Sulfurospirillum_uncultured_bacterium	Sulfurospirillum		genus_only	Sulfurospirillum	Sulfurospirillum sp.	True
+Butyrivibrio_gut_metagenome	Butyrivibrio		genus_only	Butyrivibrio	Butyrivibrio sp.	True
+Capnocytophaga_unidentified	Capnocytophaga		genus_only	Capnocytophaga	Capnocytophaga sp.	True
+uncultured_uncultured_Xanthomonadaceae_bacterium			unclassified	unclassified	unclassified	False
+Fastidiosipila_bacterium_str._Rauti	Fastidiosipila		genus_only	Fastidiosipila	Fastidiosipila sp.	True
+uncultured_uncultured_Desulfovibrionales_bacterium			unclassified	unclassified	unclassified	False
+Lachnospiraceae_AC2044_group_uncultured_organism	Lachnospiraceae AC2044 group		genus_only	Lachnospiraceae AC2044 group	Lachnospiraceae AC2044 group sp.	True
+Ruminococcaceae_UCG-010_uncultured_Clostridiales_bacterium	Ruminococcaceae UCG-010		genus_only	Ruminococcaceae UCG-010	Ruminococcaceae UCG-010 sp.	True
+Thauera_uncultured_Rhodocyclaceae_bacterium	Thauera		genus_only	Thauera	Thauera sp.	True
+Tropheryma_whipplei_TW08/27	Tropheryma	whipplei	binomial	Tropheryma	Tropheryma whipplei	True
+Christensenellaceae_R-7_group_Clostridiales_bacterium_canine_oral_taxon_222	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Pseudofulvimonas_uncultured_bacterium	Pseudofulvimonas		genus_only	Pseudofulvimonas	Pseudofulvimonas sp.	True
+uncultured_uncultured_alpha_proteobacterium			unclassified	unclassified	unclassified	False
+Chroococcidiopsis_SAG_2023_uncultured_bacterium	Chroococcidiopsis		genus_only	Chroococcidiopsis	Chroococcidiopsis sp.	False
+Eubacterium_nodatum_group_uncultured_organism	Eubacterium	nodatum group	group	Eubacterium	Eubacterium nodatum group	True
+Leptotrichia_Leptotrichia_sp._oral_taxon_847	Leptotrichia		genus_only	Leptotrichia	Leptotrichia sp.	True
+Haemophilus_unidentified	Haemophilus		genus_only	Haemophilus	Haemophilus sp.	True
+Anaerovibrio_uncultured_Veillonellaceae_bacterium	Anaerovibrio		genus_only	Anaerovibrio	Anaerovibrio sp.	True
+Lactobacillus_senioris	Lactobacillus	senioris	binomial	Lactobacillus	Lactobacillus senioris	True
+Clostridium_sp._Marseille-P3244	Clostridium		genus_only	Clostridium	Clostridium sp.	False
+_Granulicatella_sp._BB-11	Granulicatella		genus_only	Granulicatella	Granulicatella sp.	True
+Rudaeicoccus_suwonensis	Rudaeicoccus	suwonensis	binomial	Rudaeicoccus	Rudaeicoccus suwonensis	True
+Bifidobacterium_avesanii	Bifidobacterium	avesanii	binomial	Bifidobacterium	Bifidobacterium avesanii	True
+Ottowia_metagenome	Ottowia		genus_only	Ottowia	Ottowia sp.	True
+Sphingomonas_yunnanensis	Sphingomonas	yunnanensis	binomial	Sphingomonas	Sphingomonas yunnanensis	True
+Pediococcus_uncultured_Bacillus_sp.	Pediococcus		genus_only	Pediococcus	Pediococcus sp.	True
+Pseudomonas_psychrophila	Pseudomonas	psychrophila	binomial	Pseudomonas	Pseudomonas psychrophila	True
+Nelumbo_nucifera	Nelumbo nucifera		genus_only	Nelumbo nucifera	Nelumbo nucifera sp.	True
+Brevibacterium_senegalense	Brevibacterium	senegalense	binomial	Brevibacterium	Brevibacterium senegalense	True
+Moryella_sp._KHD1	Moryella		genus_only	Moryella	Moryella sp.	True
+Aliihoeflea_sp._2WW	Aliihoeflea		genus_only	Aliihoeflea	Aliihoeflea sp.	True
+Bacillus_sp._W25(2008)	Bacillus		genus_only	Bacillus	Bacillus sp.	True
+Rubrivirga_uncultured_bacterium	Rubrivirga		genus_only	Rubrivirga	Rubrivirga sp.	True
+Olsenella_Olsenella_uli_DSM_7084	Olsenella	uli	binomial	Olsenella	Olsenella uli	True
+W5053_rumen_bacterium_NC-34	W5053		genus_only	W5053	W5053 sp.	False
+Deinococcus_bacterium_1227R	Deinococcus		genus_only	Deinococcus	Deinococcus sp.	True
+Anaerofustis_uncultured_Eubacteriaceae_bacterium	Anaerofustis		genus_only	Anaerofustis	Anaerofustis sp.	True
+Leuconostoc_unidentified	Leuconostoc		genus_only	Leuconostoc	Leuconostoc sp.	True
+Faecalibacterium_metagenome	Faecalibacterium		genus_only	Faecalibacterium	Faecalibacterium sp.	True
+Mycobacterium_abscessus_subsp._abscessus	Mycobacterium	abscessus	binomial	Mycobacterium	Mycobacterium abscessus	True
+Sediminibacterium_sp._C3	Sediminibacterium		genus_only	Sediminibacterium	Sediminibacterium sp.	True
+Polaribacter_huanghezhanensis_Polaribacter_sp._USW115	Polaribacter		genus_only	Polaribacter	Polaribacter sp.	False
+Candidatus_Filomicrobium_marinum			unclassified	unclassified	unclassified	False
+Megaira_uncultured_bacterium	Megaira		genus_only	Megaira	Megaira sp.	False
+uncultured_Alphaproteobacteria_bacterium_33-17			unclassified	unclassified	unclassified	False
+Aquicella_uncultured_bacterium	Aquicella		genus_only	Aquicella	Aquicella sp.	True
+Marinicella_Marinicella_litoralis	Marinicella	litoralis	binomial	Marinicella	Marinicella litoralis	True
+Fontimonas_uncultured_bacterium	Fontimonas		genus_only	Fontimonas	Fontimonas sp.	True
+Arcanobacterium_urinimassiliense	Arcanobacterium	urinimassiliense	binomial	Arcanobacterium	Arcanobacterium urinimassiliense	True
+Cloacibacterium_sp.	Cloacibacterium		genus_only	Cloacibacterium	Cloacibacterium sp.	True
+Cardiobacterium_sp._canine_oral_taxon_176	Cardiobacterium		genus_only	Cardiobacterium	Cardiobacterium sp.	True
+Faecalicoccus_acidiformans	Faecalicoccus	acidiformans	binomial	Faecalicoccus	Faecalicoccus acidiformans	True
+Zantedeschia_aethiopica	Zantedeschia aethiopica		genus_only	Zantedeschia aethiopica	Zantedeschia aethiopica sp.	True
+Elizabethkingia_meningoseptica	Elizabethkingia	meningoseptica	binomial	Elizabethkingia	Elizabethkingia meningoseptica	True
+Tyzzerella_uncultured_organism	Tyzzerella		genus_only	Tyzzerella	Tyzzerella sp.	True
+Altererythrobacter_uncultured_alpha_proteobacterium	Altererythrobacter		genus_only	Altererythrobacter	Altererythrobacter sp.	True
+Verticia_uncultured_beta_proteobacterium	Verticia		genus_only	Verticia	Verticia sp.	True
+Treponema_refringens	Treponema	refringens	binomial	Treponema	Treponema refringens	False
+Chryseolinea_uncultured_Bacteroidetes_bacterium	Chryseolinea		genus_only	Chryseolinea	Chryseolinea sp.	True
+Pedobacter_uncultured_Pedobacter_sp.	Pedobacter		genus_only	Pedobacter	Pedobacter sp.	True
+uncultured_Chloroflexi_bacterium			unclassified	unclassified	unclassified	False
+Symbiodinium_sp._A1	Symbiodinium		genus_only	Symbiodinium	Symbiodinium sp.	False
+Bdellovibrio_bacteriovorus_W	Bdellovibrio	bacteriovorus	binomial	Bdellovibrio	Bdellovibrio bacteriovorus	True
+Dermatophilus_sp._AD3	Dermatophilus		genus_only	Dermatophilus	Dermatophilus sp.	True
+Odoribacter_laneus_YIT_12061	Odoribacter	laneus	binomial	Odoribacter	Odoribacter laneus	True
+Dokdonella_uncultured_bacterium	Dokdonella		genus_only	Dokdonella	Dokdonella sp.	True
+Ruminococcaceae_UCG-009_unidentified	Ruminococcaceae		genus_only	Ruminococcaceae	Ruminococcaceae sp.	False
+Chroococcidiopsis_thermalis_PCC_7203	Chroococcidiopsis	thermalis	binomial	Chroococcidiopsis	Chroococcidiopsis thermalis	False
+Silanimonas_uncultured_bacterium	Silanimonas		genus_only	Silanimonas	Silanimonas sp.	True
+Selenomonas_sp._oral_taxon_140	Selenomonas		genus_only	Selenomonas	Selenomonas sp.	True
+Aquaspirillum_sp._411	Aquaspirillum		genus_only	Aquaspirillum	Aquaspirillum sp.	True
+Delftia_uncultured_Comamonas_sp.	Delftia		genus_only	Delftia	Delftia sp.	True
+Corynebacterium_1_uncultured_bacterium	Corynebacterium 1		genus_only	Corynebacterium 1	Corynebacterium 1 sp.	True
+Anaerococcus_tetradius	Anaerococcus	tetradius	binomial	Anaerococcus	Anaerococcus tetradius	True
+Propionicicella_uncultured_bacterium	Propionicicella		genus_only	Propionicicella	Propionicicella sp.	True
+Aggregatibacter_aphrophilus_ATCC_33389	Aggregatibacter	aphrophilus	binomial	Aggregatibacter	Aggregatibacter aphrophilus	True
+Litorimonas_uncultured_bacterium	Litorimonas		genus_only	Litorimonas	Litorimonas sp.	True
+Arcobacter_butzleri_RM4018	Arcobacter	butzleri	binomial	Arcobacter	Arcobacter butzleri	True
+Lactobacillus_equigenerosi	Lactobacillus	equigenerosi	binomial	Lactobacillus	Lactobacillus equigenerosi	True
+Gordonia_uncultured_bacterium	Gordonia		genus_only	Gordonia	Gordonia sp.	True
+Gallicola_uncultured_bacterium	Gallicola		genus_only	Gallicola	Gallicola sp.	True
+Syzygium_luehmannii	Syzygium luehmannii		genus_only	Syzygium luehmannii	Syzygium luehmannii sp.	True
+Clostridium_orbiscindens_1_3_50AFAA	Clostridium	orbiscindens	binomial	Clostridium	Clostridium orbiscindens	False
+Lactobacillus_sp._KC45b	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Moheibacter_uncultured_compost_bacterium	Moheibacter		genus_only	Moheibacter	Moheibacter sp.	True
+Corynebacterium_1_Corynebacterium_sp._NML98-0116	Corynebacterium 1		genus_only	Corynebacterium 1	Corynebacterium 1 sp.	True
+Eggerthella_sp._YY7918	Eggerthella		genus_only	Eggerthella	Eggerthella sp.	True
+Paenibacillus_sp._YN15	Paenibacillus		genus_only	Paenibacillus	Paenibacillus sp.	True
+Intestinimonas_uncultured_organism	Intestinimonas		genus_only	Intestinimonas	Intestinimonas sp.	True
+Peptoniphilus_sp._KHD4	Peptoniphilus		genus_only	Peptoniphilus	Peptoniphilus sp.	True
+Parafilimonas_metagenome	Parafilimonas		genus_only	Parafilimonas	Parafilimonas sp.	True
+Nannocystis_pusilla	Nannocystis	pusilla	binomial	Nannocystis	Nannocystis pusilla	True
+Sphingobium_sp.	Sphingobium		genus_only	Sphingobium	Sphingobium sp.	True
+Leptotrichia_wadei_F0279	Leptotrichia	wadei	binomial	Leptotrichia	Leptotrichia wadei	True
+Anaeromyxobacter_uncultured_bacterium	Anaeromyxobacter		genus_only	Anaeromyxobacter	Anaeromyxobacter sp.	True
+Bogoriella_uncultured_bacterium	Bogoriella		genus_only	Bogoriella	Bogoriella sp.	True
+Sphingobium_sp._R4-368-1	Sphingobium		genus_only	Sphingobium	Sphingobium sp.	True
+Bdellovibrio_sp._ETB	Bdellovibrio		genus_only	Bdellovibrio	Bdellovibrio sp.	True
+Hungatella_uncultured_organism	Hungatella		genus_only	Hungatella	Hungatella sp.	True
+Lachnospiraceae_UCG-006_uncultured_bacterium	Lachnospiraceae		genus_only	Lachnospiraceae	Lachnospiraceae sp.	False
+Streptococcus_sanguinis	Streptococcus	sanguinis	binomial	Streptococcus	Streptococcus sanguinis	True
+Prevotella_intermedia	Prevotella	intermedia	binomial	Prevotella	Prevotella intermedia	True
+Granulicatella_sp._oral_clone_ASCG05	Granulicatella		genus_only	Granulicatella	Granulicatella sp.	True
+Johnsonella_uncultured_bacterium	Johnsonella		genus_only	Johnsonella	Johnsonella sp.	True
+Moryella_uncultured_organism	Moryella		genus_only	Moryella	Moryella sp.	True
+Lachnospiraceae_UCG-004_uncultured_Lachnospiraceae_bacterium	Lachnospiraceae UCG-004		genus_only	Lachnospiraceae UCG-004	Lachnospiraceae UCG-004 sp.	True
+Lactobacillus_coryniformis_subsp._coryniformis	Lactobacillus	coryniformis	binomial	Lactobacillus	Lactobacillus coryniformis	True
+Syntrophomonas_uncultured_Syntrophomonadaceae_bacterium	Syntrophomonas		genus_only	Syntrophomonas	Syntrophomonas sp.	True
+Bacteroides_finegoldii	Bacteroides	finegoldii	binomial	Bacteroides	Bacteroides finegoldii	True
+Fluviicola_uncultured_bacterium	Fluviicola		genus_only	Fluviicola	Fluviicola sp.	True
+Pseudoxanthomonas_uncultured_bacterium	Pseudoxanthomonas		genus_only	Pseudoxanthomonas	Pseudoxanthomonas sp.	True
+Tissierellia_bacterium_KA00581	Tissierellia		genus_only	Tissierellia	Tissierellia sp.	False
+Methylophaga_uncultured_bacterium	Methylophaga		genus_only	Methylophaga	Methylophaga sp.	True
+Dubosiella_uncultured_bacterium	Dubosiella		genus_only	Dubosiella	Dubosiella sp.	True
+Leptotrichia_sp._oral_clone_GT018	Leptotrichia		genus_only	Leptotrichia	Leptotrichia sp.	True
+Nocardioides_uncultured_bacterium	Nocardioides		genus_only	Nocardioides	Nocardioides sp.	True
+Geminicoccus_uncultured_bacterium	Geminicoccus		genus_only	Geminicoccus	Geminicoccus sp.	True
+Chryseolinea_uncultured_bacterium	Chryseolinea		genus_only	Chryseolinea	Chryseolinea sp.	True
+Gemmatirosa_uncultured_bacterium	Gemmatirosa		genus_only	Gemmatirosa	Gemmatirosa sp.	True
+Porphyromonas_sp._oral_clone_HF001	Porphyromonas		genus_only	Porphyromonas	Porphyromonas sp.	True
+Capnocytophaga_granulosa	Capnocytophaga	granulosa	binomial	Capnocytophaga	Capnocytophaga granulosa	True
+Leptotrichia_sp._oral_clone_EI022	Leptotrichia		genus_only	Leptotrichia	Leptotrichia sp.	True
+Coprococcus_1_metagenome	Coprococcus 1		genus_only	Coprococcus	Coprococcus sp.	True
+Tissierella_uncultured_Firmicutes_bacterium	Tissierella		genus_only	Tissierella	Tissierella sp.	True
+Muricauda_uncultured_bacterium	Muricauda		genus_only	Muricauda	Muricauda sp.	True
+Lysobacter_uncultured_Xanthomonadaceae_bacterium	Lysobacter		genus_only	Lysobacter	Lysobacter sp.	True
+Caulobacter_uncultured_bacterium	Caulobacter		genus_only	Caulobacter	Caulobacter sp.	True
+Scardovia_inopinata_JCM_12537	Scardovia	inopinata	binomial	Scardovia	Scardovia inopinata	True
+Marmoricola_uncultured_bacterium	Marmoricola		genus_only	Marmoricola	Marmoricola sp.	True
+Bacillus_uncultured_bacterium	Bacillus		genus_only	Bacillus	Bacillus sp.	True
+Kingella_uncultured_bacterium	Kingella		genus_only	Kingella	Kingella sp.	True
+Christensenellaceae_R-7_group_uncultured_Firmicutes_bacterium	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Fournierella_massiliensis	Fournierella	massiliensis	binomial	Fournierella	Fournierella massiliensis	True
+Prevotella_ihumii	Prevotella	ihumii	binomial	Prevotella	Prevotella ihumii	True
+Rothia_uncultured_organism	Rothia		genus_only	Rothia	Rothia sp.	True
+Prevotella_sp._oral_clone_ASCD07	Prevotella		genus_only	Prevotella	Prevotella sp.	True
+Tannerella_forsythia_3313	Tannerella	forsythia	binomial	Tannerella	Tannerella forsythia	True
+Streptococcus_sp._oral_clone_ASCC01	Streptococcus		genus_only	Streptococcus	Streptococcus sp.	True
+Lachnospira_uncultured_organism	Lachnospira		genus_only	Lachnospira	Lachnospira sp.	True
+Propionibacter_sp._oral_clone_HE018	Propionibacter		genus_only	Propionibacter	Propionibacter sp.	False
+Lactobacillus_sp._JCM_8676	Lactobacillus		genus_only	Lactobacillus	Lactobacillus sp.	True
+Nitrosomonas_sp.	Nitrosomonas		genus_only	Nitrosomonas	Nitrosomonas sp.	True
+PMMR1_uncultured_Caulobacter_sp.	PMMR1		genus_only	PMMR1	PMMR1 sp.	False
+Acidovorax_sp._TSWCW24	Acidovorax		genus_only	Acidovorax	Acidovorax sp.	True
+Luteimonas_uncultured_Xanthomonas_sp.	Luteimonas		genus_only	Luteimonas	Luteimonas sp.	True
+Sphingomonas_aerophila	Sphingomonas	aerophila	binomial	Sphingomonas	Sphingomonas aerophila	True
+Caulobacter_vibrioides	Caulobacter	vibrioides	binomial	Caulobacter	Caulobacter vibrioides	True
+Microlunatus_uncultured_bacterium	Microlunatus		genus_only	Microlunatus	Microlunatus sp.	True
+Actinomyces_meyeri	Actinomyces	meyeri	binomial	Actinomyces	Actinomyces meyeri	True
+Negativibacillus_uncultured_organism	Negativibacillus		genus_only	Negativibacillus	Negativibacillus sp.	True
+Devosia_crocina	Devosia	crocina	binomial	Devosia	Devosia crocina	True
+Christensenellaceae_R-7_group_uncultured_sludge_bacterium	Christensenellaceae R-7 group		genus_only	Christensenellaceae R-7 group	Christensenellaceae R-7 group sp.	True
+Tetragenococcus_halophilus_NBRC_12172	Tetragenococcus	halophilus	binomial	Tetragenococcus	Tetragenococcus halophilus	True
+Clostridium_sp._KLE_1755	Clostridium		genus_only	Clostridium	Clostridium sp.	False
+Nesterenkonia_sp._GY074	Nesterenkonia		genus_only	Nesterenkonia	Nesterenkonia sp.	True
+Capnocytophaga_uncultured_bacterium	Capnocytophaga		genus_only	Capnocytophaga	Capnocytophaga sp.	True
+uncultured_uncultured_Flavobacteriia_bacterium			unclassified	unclassified	unclassified	False
+Arcobacter_skirrowii_CCUG_10374	Arcobacter	skirrowii	binomial	Arcobacter	Arcobacter skirrowii	True
+Pseudonocardia_uncultured_bacterium	Pseudonocardia		genus_only	Pseudonocardia	Pseudonocardia sp.	True
+Ohtaekwangia_metagenome	Ohtaekwangia		genus_only	Ohtaekwangia	Ohtaekwangia sp.	True
+Sphingoaurantiacus_uncultured_bacterium	Sphingoaurantiacus		genus_only	Sphingoaurantiacus	Sphingoaurantiacus sp.	True
+Nosocomiicoccus_sp._HMSC067E10	Nosocomiicoccus		genus_only	Nosocomiicoccus	Nosocomiicoccus sp.	True
+Lactobacillus_saerimneri	Lactobacillus	saerimneri	binomial	Lactobacillus	Lactobacillus saerimneri	True
+Dialister_uncultured_Dialister_sp.	Dialister		genus_only	Dialister	Dialister sp.	True
+Staphylococcus_sp.	Staphylococcus		genus_only	Staphylococcus	Staphylococcus sp.	True
+Aeromonas_sp.	Aeromonas		genus_only	Aeromonas	Aeromonas sp.	True
+uncultured_Stella_sp.			unclassified	unclassified	unclassified	False

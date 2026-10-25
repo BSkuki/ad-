@@ -1,0 +1,30 @@
+--- X01: TITLE:"The Microbiota-Gut-Brain Axis" AND JOURNAL:"Physiological reviews"  (1 hits)
+    31460832 | The Microbiota-Gut-Brain Axis. | Physiological reviews 2019;99(4):1877-2013 | doi:10.1152/physrev.00018.2018 | Cryan JF, O'Riordan KJ, Cowan CSM, Sandhu KV,
+--- X02: TITLE:"Gut microbiome pattern reflects healthy ageing and predicts survival in humans" AND JOURNAL:"Nature metabolism"  (2 hits)
+    33731896 | Author Correction: Gut microbiome pattern reflects healthy ageing and predicts survival in huma | Nature metabolism 2021;3(4):586 | doi:10.1038/s42255-021-00377-9 | Wilmanski T, Diener C, Rappaport N, Patwardha
+    33619379 | Gut microbiome pattern reflects healthy ageing and predicts survival in humans. | Nature metabolism 2021;3(2):274-286 | doi:10.1038/s42255-021-00348-0 | Wilmanski T, Diener C, Rappaport N, Patwardha
+--- X03: TITLE:"Controlling the false discovery rate"  (5 hits)
+    42005823 | Controlling the False Discovery Rate in DIF Detection With e-Values: Evidence From Multidimensi | Educational and psychological measurement 2026;():00131644261433236 | doi:10.1177/00131644261433236 | Huang S, Goretzko D.
+     | Controlling the False Discovery Rate in DIF Detection with e-Values: Evidence from Multidimensi |  2026;(): | doi:10.31234/osf.io/dfyp6_v1 | HUANG S, Goretzko D.
+     | A procedure for controlling the false discovery rate of  <i>de novo</i>  peptide sequencing |  2025;(): | doi:10.1101/2025.09.12.675837 | Sanders J, Noble WS, Keich U.
+    37122134 | Controlling the false-discovery rate when identifying the subgroup benefiting from treatment. | Clinical trials (London, England) 2023;20(4):394-404 | doi:10.1177/17407745231169300 | Schnell PM.
+     | Improving power while controlling the false discovery rate when only a subset of peptides are r |  2020;(): | doi:10.1101/2020.10.20.347278 | Lin A, Plubell DL, Keich U, Noble WS.
+--- X04: TITLE:"Microbiome and Alzheimer" AND TITLE:"meta-analysis"  (0 hits)
+--- X05: TITLE:"longevity" AND TITLE:"gut microbiota" AND TITLE:"Bama"  (0 hits)
+--- X06: TITLE:"gut microbiota" AND TITLE:"Alzheimer" AND TITLE:"Chinese" AND TITLE:"cohort"  (0 hits)
+--- X07: TITLE:"Alterations in the gut microbiome" AND TITLE:"Alzheimer" AND TITLE:"meta-analysis"  (0 hits)
+--- X08: TITLE:"Effect of Probiotic Supplementation" AND TITLE:"Alzheimer"  (0 hits)
+--- X09: TITLE:"Hodgkin-Huxley"  (5 hits)
+     | From Hodgkin-Huxley to Pretrained Neural Inference AI |  2026;(): | doi:10.64898/2026.07.13.738120 | Zhang Y, Han D, Lv Z, Ren F, Wang Y, Yang Y, 
+    42571115 | Acetylcholine enhances deviance detection in Hodgkin-Huxley neuronal networks. | Cognitive neurodynamics 2026;20(1):153 | doi:10.1007/s11571-026-10522-3 | Fang F, Huang ZG, Chao ZC.
+    42371975 | Neuronal excitability and parameter variability in the Hodgkin-Huxley model. | PLoS computational biology 2026;22(6):e1014458 | doi:10.1371/journal.pcbi.1014458 | Korngreen A.
+     | Improving the Hodgkin-Huxley Models of Ionic Conductance and Action Potential Generation |  2026;(): | doi:10.64898/2026.08.04.742717 | Djioua M.
+     | Physical Inconsistencies in the Hodgkin-Huxley Model at the Nanoscale |  2026;(): | doi:10.20944/preprints202603.0870.v2 | Delalande B, Tamagawa H, Matveev V.
+--- X10: TITLE:"dada2" AND TITLE:"amplicon"  (5 hits)
+    42745553 | RAPID: an interactive R/Shiny platform for end-to-end 16S rRNA and ITS amplicon sequence analys | Bioinformatics (Oxford, England) 2026;42(9):btag688 | doi:10.1093/bioinformatics/btag688 | Kapoor B, Cregger MA, Hamilton J, Mead A, Ran
+    41696351 | Optimization of DADA2 in QIIME2 for improving fidelity in 16S rRNA V4 amplicon data analysis. | Biology methods & protocols 2026;11(1):bpag002 | doi:10.1093/biomethods/bpag002 | Singh MG, Wahengbam R.
+     | RAPID: an interactive R/Shiny platform for end-to-end 16S rRNA and ITS amplicon sequence analys |  2026;(): | doi:10.64898/2026.05.05.723040 | Kapoor B, Cregger MA, Ranjan P.
+     | Optimization of denoising and filtering parameters of DADA2 for QIIME2 amplicon metagenomics da |  2025;(): | doi:10.1101/2025.06.24.661437 | Singh MG, Wahengbam R.
+    35963148 | Amplicon sequence variant-based meiofaunal community composition revealed by DADA2 tool is comp | Marine genomics 2022;65():100980 | doi:10.1016/j.margen.2022.100980 | Harbuzov Z, Farberova V, Tom M, Pallavicini A
+
+wrote refs_verified2.json (18 records)

@@ -1,0 +1,179 @@
+=== 段落 ===
+[P013][Heading 1] 大学生创新训练项目申报书
+[P016][Normal] 项目编号
+[P017][Normal] 项目名称   基于类脑智能计算建模的天麻素调控癫痫模型HH神经元离子通道的研究
+[P018][Normal] 项目负责人    徐赫    联系电话 18877145801
+[P019][Normal] 所在学院            肿瘤医学院
+[P020][Normal] 学    号  20235010249  专业班级  临床医学2302班
+[P021][Normal] 指导教师    夏爽     联系电话
+[P022][Normal] E-mail
+[P023][Normal] 申请日期
+[P024][Normal] 起止年月
+[P025][Normal] ××××大学
+[P026][Normal] 填  写  说  明
+[P028][Normal] 1.本申请书所列各项内容均须实事求是，认真填写，表达明确严谨，简明扼要
+[P029][Normal] 2.申请人可以是个人，也可为创新团队，首页只填负责人。“项目编号”一栏不填。
+[P030][Normal] 3.本申请书为大16开本（A4），左侧装订成册。可网上下载、自行复印或加页，但格式、内容、大小均须与原件一致。
+[P031][Normal] 4.负责人所在学院认真审核, 经初评和答辩，签署意见后，将申请书（一式两份）报送××××大学项目管理办公室。
+[P032][Normal] 5. 创新训练项目每个项目参与学生一般不超过5人。
+[P035][Normal] 一、基本情况
+[P036][Normal] 二、立项依据（可加页）
+[P038][Normal] 三、经费预算（单位：元）
+[P040][Normal] 四、指导教师意见
+[P041][Normal] 五、院系大学生创新创业训练计划专家组意见
+[P042][Normal] 六、学校大学生创新创业训练计划专家组意见
+
+=== 表格（合并单元格已去重） ===
+
+### TABLE 0: 16 行 x 16 列
+  R00: 项目名称 | 基于类脑智能计算建模的天麻素调控癫痫模型HH神经元离子通道的研究
+  R01: 项目期限 | 一年期/二年期
+  R02: 起止时间 | 年    月至       年    月
+  R03: 所属专业类 | ·
+  R04: 姓名 | 性别 | 学号 | 民族 | 出生年月 | 所在学院 | 专业班级 | 联系电话 | 手机 | E-mail | 项目中的分工 | 是否负责人
+  R05: · | · | · | · | · | · | · | · | · | · | · | ·
+  R06: · | · | · | · | · | · | · | · | · | · | · | ·
+  R07: · | · | · | · | · | · | · | · | · | · | · | ·
+  R08: · | · | · | · | · | · | · | · | · | · | · | ·
+  R09: 指导教师姓名 | 单位 | 职称/职务 | 手机 | E-mail
+  R10: · | · | · | · | ·
+  R11: · | · | · | · | ·
+  R12: 项目简介 | 神经计算建模是神经系统结构、功能与机制研究的核心方法，通过融合数学建模、物理分析和计算机仿真等多学科手段，通过揭示大脑信息处理的底层计算逻辑，为类脑智能领域的突破性发展提供关键理论支撑。本项目运用神经计算建模技术，对神经元离子通道、药物、突触以及神经网络进行建模，复现并研究天麻素治疗癫痫的作用机制。
+  R13: 负责人曾经参与科研的情况 | ·
+  R14: 指导教师承担科研课题情况 | ·
+  R15: 指导教师对本项目的支持情况 | ·
+
+### TABLE 1: 1 行 x 1 列
+  R00: 研究目的 / 运用神经计算基础理论与方法论，基于 Python 的神经系统建模技术，对正常与癫痫的神经元、神经网络进行建模，复现天麻素对神经元与神经网络的影响，探索天麻素治疗癫痫的机制，为广西人工智能发展与临床癫痫治疗提供新思路。 /  / 研究内容 / 1. 将神经元膜电位和膜离子通道建模为物理模型，细胞膜简化为电容，离子浓度差简化为电源，离子通道简化为电阻，可得出电缆模型。 / 图1 神经元细胞膜的物理模型 / 在神经元细胞膜上，有： / ⇒ / 由于 / 则 / 再结合离子通道开放的数学模型，联立方程组推导可得： / 即可对神经元进行数学建模（对应经典的HH神经元模型） /  / 2. 查阅文献找到正常/癫痫神经元的离子通道参数、离子电导，通过本地部署的brainpy构建HH神经元模型，引入自定义的钠钾氯离子通道参数，并添加GABA受体影响氯离子电导。经过调试，模拟出正常和异常癫痫的神经元的放电状态。 /  / 图2 利用brainpy构建GABA和离子通道模型 / 3. 通过文献查阅，找到天麻素对神经元离子通道和GABA的影响，在已构建的神经元模型上复现其对单神经元的影响，并对比正常神经元、癫痫放电状态神经元、以及癫痫时用药的神经元的放电模式的不同。 / 4. 引入突触模型，构建神经网络，在神经网络层面复现天麻素对神经网络的影响，复现其对于癫痫的治疗作用，探究其治疗癫痫的作用机制 / 5. 反复修改参数模拟不同种类癫痫受天麻素的影响，将得出的结果与生物实验、临床实验进行对比，分析天麻素在癫痫治疗的作用机制。 /  /  / 国、内外研究现状和发展动态 / 癫痫是一种以反复、自发性发作为特征的慢性神经系统疾病，全球患病人数超过5000万。尽管抗癫痫药物和手术治疗已取得显著进展，仍有约30%的患者对现有治疗手段反应不佳，发展为药物难治性癫痫。癫痫发作的本质是神经元集群异常同步放电导致的脑网络动态失衡，这一过程涉及从离子通道动力学到全脑网络传播的多重时空尺度，单一的实验手段难以完整揭示其复杂机制[1]。 / 神经计算建模通过数学方程描述神经系统的动力学行为，为理解癫痫这一"动力学疾病"提供了理论框架。近年来，随着计算能力的提升、多模态神经影像数据的积累以及机器学习技术的发展，计算建模已从单纯的机制研究扩展到临床辅助决策、治疗策略优化、可穿戴设备研发等转化应用领域。 / 目前，癫痫的计算模型根据其所描述的生物学尺度可划分为微观、中观和宏观三个层次，不同层次的模型在生物逼真度和计算复杂性之间各有侧重。 / 微观模型聚焦于神经元水平的电活动机制，以Hodgkin-Huxley模型为奠基性工作[12]。该模型通过描述钠、钾离子通道的门控动力学，精确复现了动作电位的产生和传播过程。在癫痫研究中，离子通道基因突变导致的神经元兴奋性异常是重要的致病机制之一，基于Hodgkin-Huxley形式的生物物理模型被广泛用于模拟通道病变对神经元放电模式的影响。 / 近年来，研究者进一步将离子浓度动力学纳入模型。Krishnan和Bazhenov的综述系统梳理了离子动力学在癫痫发作中的作用，指出细胞外钾离子积累和细胞内氯离子稳态失衡在癫痫发作起始和维持中起关键作用[13]。Cressman等人构建的包含钠、钾离子动力学的单神经元模型，成功模拟了从正常放电到发作期去极化阻滞的相变过程[14]。Ullah等人进一步将模型扩展至网络和胶质细胞层面，揭示了胶质细胞钾离子缓冲功能异常对网络兴奋性的影响[15]。这些微观模型为理解抗癫痫药物的作用靶点和耐药机制提供了理论依据[2,9]。 / 中观模型描述局部神经集群的平均放电活动，其核心假设是局部神经元群体可被视为一个功能单元。这类模型在生物细节和计算效率之间取得平衡，特别适合模拟脑电图（EEG）等宏观记录信号的产生机制[16,18]。 / 经典的神经群模型包括Jansen-Rit模型[18]，该模型通过描述兴奋性和抑制性神经元群体的相互作用，成功模拟了EEG信号的节律性活动。Wendling型模型在此基础上引入不同亚型的抑制性中间神经元，能够模拟癫痫样活动的多种频谱特征[17]。Goodfellow等人利用神经群模型研究了发作起始区的网络动力学特征，为致痫区定位提供了新的思路[16]。Destexhe等人建立了包含树突钙通道的丘脑皮层神经元模型，揭示了睡眠纺锤波和棘波产生的机制[19]。Traub等人构建了大规模柱状丘脑皮层网络模型，成功模拟了多种癫痫样放电模式[20]。Meeren等人通过实验与模型结合，证实了失神癫痫的皮层起始灶假说[21]。 / 脉冲神经网络（SNN）作为第三代神经网络模型，以更符合生物现实的方式模拟神经元之间的脉冲通信[3]。与传统的人工神经网络（ANN）相比，SNN具有事件驱动的计算特性和更低的功耗，与神经形态硬件天然兼容。最新的综述研究系统梳理了SNN在癫痫发作检测领域的应用潜力，指出SNN可在维持检测精度的同时显著降低功耗，为可穿戴监测设备的发展奠定基础[3]。 / 宏观模型将全脑视为由多个脑区节点及其解剖连接构成的复杂网络。The Virtual Brain平台是该方向的代表性工作，通过整合个体化的结构磁共振成像（MRI）和弥散张量成像（DTI）数据，构建患者特异性的全脑网络模型[10]。 / 在癫痫建模中，Epileptor模型是一类被广泛采用的抽象发作期动力学模型[10]。该模型通过五个相互耦合的微分方程描述癫痫发作在脑区的起始、维持和终止过程，能够复现从发作间歇期到发作期的动力学相变。Jirsa等人基于该模型提出了“虚拟癫痫患者”（Virtual Epileptic Patient, VEP）概念，通过个体化全脑模型模拟发作传播模式，为致痫区定位提供计算依据[10]。Proix等人进一步将VEP模型应用于53例患者的回顾性研究，验证了其在致痫区定位中的有效性[11]。Wang等人发表于《Nature Computational Science》的最新研究提出了“虚拟脑双胞胎”（Virtual Brain Twin）框架，将模型分辨率提升至皮层顶点水平[4]。 / 计算建模在理解抗癫痫药物作用机制和耐药性方面也发挥着重要作用。Burman等人发表于《Neurobiology of Disease》的最新研究构建了包含氯离子动力学的大规模脉冲神经网络模型，结合临床EEG和实验脑片记录数据，深入探讨了苯二氮䓬类药物在癫痫持续状态（Status Epilepticus, SE）中的耐药机制[2]。该研究发现，GABAAR逆转电位（EGABA）决定了苯二氮䓬类药物的促惊厥或抗惊厥效应，高EGABA可使药物无效甚至产生兴奋性效应。关键在于，锥体神经元（而非中间神经元）的氯离子外排能力是决定SE严重程度和药物反应的主要因素[2]。基于这一机制洞察，研究者提出了根据氯离子动力学指导SE治疗策略的决策框架[6,7]。 / 另一项针对儿童失神癫痫（CAE）的计算模型研究，探讨了神经元组成和额叶皮层连接性对发作缓解的影响[5]。该研究构建了具有分层皮层结构的丘脑皮层模型，发现神经元组成（规则放电RS神经元与内源性爆发IB神经元的比例）关键性地调节了四氢孕酮（ALLO）介导的发作缓解效果，为理解CAE的自发缓解机制和个体化治疗提供了新的视角[5]。Raimondo等人通过基因编码的pH传感器揭示了星形胶质细胞pH动力学与癫痫样活动的紧密耦合[8]。Kaila等人系统综述了阳离子-氯离子共转运体在神经元发育、可塑性和疾病中的作用，为癫痫治疗提供了新的分子靶点[9]。神经甾体对GABAA受体的调节作用也被广泛研究[23,24]，这些研究为开发新型抗癫痫药物提供了理论基础。 / 未来，神经计算建模与癫痫研究的发展趋势包括：1、是多模态数据融合的深化，将基因组学、影像学、电生理数据统一纳入个体化建模框架[22]；2、从有创向无创的诊断技术演进，如TI刺激结合虚拟脑模型有望替代部分侵入性SEEG评估[4]；3、闭环调控策略的发展，将实时发作预测与自适应刺激干预相结合[3]；4、计算建模从研究工具向临床辅助决策系统的转化，最终服务于癫痫患者的精准诊疗[1,10]。 / 综上所述，我们可以得出神经计算建模是研究癫痫发病机制与药物治疗机制、开发抗癫痫药的重要手段，随着计算技术、神经影像和人工智能的持续进步，神经计算建模有望成为癫痫精准医学不可或缺的组成部分。因此，本课题拟通过神经计算建模研究天麻素对神经元、神经网络的作用机制，有望阐明天麻素在癫痫治疗中的机制及其临床意义，以期为临床治疗癫痫提供新的药物和思路。 / 参考文献 / [1] Woldman W, Terry JR. Multilevel Computational Modelling in Epilepsy: Classical Studies and Recent Advances. In: Bhattacharya BS, Chowdhury F, eds. Validating Neuro-Computational Models of Neurological and Psychiatric Disorders. New York: Springer; 2015:161-188. / [2] Burman RJ, et al. Network models incorporating chloride dynamics predict optimal strategies for terminating status epilepticus. Neurobiology of Disease. 2025;212:106966. / [3] Unleashing the potential of spiking neural networks for epileptic seizure detection: A comprehensive review. Neurocomputing. 2024;598:127934. / [4] Wang HE, Dollomaja B, Triebkorn P, et al. Virtual brain twins for stimulation in epilepsy. Nature Computational Science. 2025;5:754-768. / [5] Ahmed S, Campbell SA. Computational modeling of resistance to hormone-mediated remission in childhood absence epilepsy. Frontiers in Computational Neuroscience. 2026;19:1733650. / [6] Trinka E, et al. A definition and classification of status epilepticus--Report of the ILAE Task Force on Classification of Status Epilepticus. Epilepsia. 2015;56(10):1515-1523. / [7] Glauser T, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults: Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Currents. 2016;16(1):48-61. / [8] Raimondo JV, et al. Tight coupling of astrocyte pH dynamics to epileptiform activity revealed by genetically encoded pH sensors. Journal of Neuroscience. 2012;32(50):18285-18295. / [9] Kaila K, et al. Cation-chloride cotransporters in neuronal development, plasticity and disease. Nature Reviews Neuroscience. 2014;15(10):637-654. / [10] Jirsa VK, et al. The Virtual Epileptic Patient: Individualized whole-brain models of epilepsy spread. Neuroimage. 2017;145:377-388. / [11] Proix T, et al. Individual brain structure and modelling predict seizure propagation. Brain. 2017;140(3):641-654. / [12] Hodgkin AL, Huxley AF. A quantitative description of membrane current and its application to conduction and excitation in nerve. Journal of Physiology. 1952;117(4):500-544. / [13] Krishnan GP, Bazhenov M. Ionic dynamics mediate spontaneous termination of seizures and postictal depression. Journal of Neuroscience. 2011;31(24):8870-8882. / [14] Cressman JR, et al. The influence of sodium and potassium dynamics on excitability, seizures and the stability of persistent states: I. Single neuron dynamics. Journal of Computational Neuroscience. 2009;26(2):159-170. / [15] Ullah G, et al. The influence of sodium and potassium dynamics on excitability, seizures and the stability of persistent states: II. Network and glial dynamics. Journal of Computational Neuroscience. 2009;26(2):171-183. / [16] Goodfellow M, et al. Estimation of brain network ictogenicity predicts outcome from epilepsy surgery. Scientific Reports. 2016;6:29215. / [17] Wendling F, et al. Epileptic fast intracerebral EEG activity: evidence for spatial decorrelation at seizure onset. Brain. 2003;126(6):1449-1459. / [18] Jansen BH, Rit VG. Electroencephalogram and visual evoked potential generation in a mathematical model of coupled cortical columns. Biological Cybernetics. 1995;73(4):357-366. / [19] Destexhe A, et al. Dendritic low-threshold calcium currents in thalamic relay cells. Journal of Neuroscience. 1998;18(10):3574-3588. / [20] Traub RD, et al. Single-column thalamocortical network model exhibiting gamma oscillations, sleep spindles, and epileptogenic bursts. Journal of Neurophysiology. 2005;93(4):2194-2232. / [21] Meeren H, et al. Cortical focus drives widespread corticothalamic networks during spontaneous absence seizures in rats. Journal of Neuroscience. 2002;22(4):1480-1495. / [22] Tenney JR, et al. The role of functional neuroimaging in the diagnosis and treatment of epilepsy. Current Neurology and Neuroscience Reports. 2018;18(8):45. / [23] Pinna G, et al. Neurosteroid biosynthesis regulates sexually dimorphic fear and aggressive behavior in mice. Neurochemistry International. 2000;52(4-5):560-570. / [24] Lambert JJ, et al. Neurosteroid modulation of GABAA receptors. International Review of Neurobiology. 2009;86:65-82. /  / 创新点与项目特色 / 	1. 首次将神经计算建模引入到中草药对癫痫治疗作用机制的研究中，通过类脑智能计算复现癫痫神经元与癫痫神经网络的模型，通过brainpy、HH model、synapse model、神经网络等分析天麻素在多种癫痫治疗中的机制，在科学理论上具有显著的创新性。 / 2. 项目着眼于癫痫这一临床常见的神经疾病，从神经计算建模这一新的角度，探讨癫痫的发病机制，寻找天麻素在离子通道、神经网络的作用机制。为探索新的中草药治疗癫痫提供新思路，且目前未见相同研究报道，具有重要的临床价值。 / 项目搭建了神经元、神经网络的模型框架，可为其它药物的机制研究乃至其它药物开发、其它神经疾病治疗提供新的工具和研究思路。 /  /  / 技术路线、拟解决的问题及预期成果 / 1. 技术路线 /  / 2. 拟解决问题 /  (1)天麻素对神经元离子通道的影响及其机制 /  (2)天麻素对癫痫状态神经元和神经网络的作用机制和潜在的临床价值 /  (3) / 项目研究进度安排 /  / 已有基础 / 与本项目有关的研究积累和已取得的成绩 / 1.1前期积累 / AB / C / 图x 单神经元癫痫放电状态的复现 / A, B: 正常和癫痫状态的神经元参数（Na电导升高，刺激电流统一8.0）；C：2000ms运行模拟结果，可见正常神经元仅有单次动作电位，异常神经元不断反复发放动作电位 / AB / C / 图x 单神经元放电模式随GABA的变化 / A, B：构建三个神经元（完整代码），“正常”神经元赋予正常参数，且GABA浓度为正常的100；“癫痫”和“用药后”神经元赋予癫痫参数，其中“癫痫”GABA浓度为异常的50，“用药后”神经元GABA浓度从50逐渐升高至200。可见“正常”神经元仅有单次动作电位；“癫痫”神经元有连续的多次动作电位；“用药后”神经元在初始阶段放电模式接近“癫痫”神经元，而随着GABA浓度上升到100以上，GABA对神经元的抑制作用拮抗了神经元癫痫的异常放电，动作电位的发放频率逐渐降低，最终不再异常产生动作电位。 /  / 已具备的条件，尚缺少的条件及解决方法
+
+### TABLE 2: 3 行 x 3 列
+  R00: 财政拨款 | 学校拨款 | 申请金额合计
+  R01: 例：0（提交时请删除此行） | 6000 | 6000
+  R02: · | · | ·
+
+### TABLE 3: 11 行 x 5 列
+  R00: 开支科目 | 预算经费 | 主要用途 | 阶段下达经费计划（元）
+  R01: 开支科目 | 预算经费 | 主要用途 | 前半阶段 | 后半阶段
+  R02: 1. 业务费 | · | · | · | ·
+  R03: （1）计算、分析、测试费 | · | · | · | ·
+  R04: （2）能源动力费 | · | · | · | ·
+  R05: （3）会议、差旅费 | · | · | · | ·
+  R06: （4）文献检索费 | · | · | · | ·
+  R07: （5）论文出版费 | · | · | · | ·
+  R08: 2. 仪器设备购置费 | · | · | · | ·
+  R09: 3. 实验装置试制费 | · | · | · | ·
+  R10: 4. 材料费 | · | · | · | ·
+
+### TABLE 4: 1 行 x 1 列
+  R00: 导师（签章）： / 年   月   日
+
+### TABLE 5: 1 行 x 1 列
+  R00: 专家组组长（签章）： / 年   月   日
+
+### TABLE 6: 1 行 x 1 列
+  R00: 负责人（签章）： / 年   月   日
+
+### TABLE 7: 18 行 x 15 列
+  R00: · | ·
+  R01: · | ·
+  R02: · | ·
+  R03: · | ·
+  R04: · | · | · | · | · | · | · | · | · | · | · | ·
+  R05: · | · | · | · | · | · | · | · | · | · | · | ·
+  R06: · | · | · | · | · | · | · | · | · | · | · | ·
+  R07: · | · | · | · | · | · | · | · | · | · | · | ·
+  R08: · | · | · | · | · | · | · | · | · | · | · | ·
+  R09: · | · | · | · | ·
+  R10: · | · | · | · | ·
+  R11: · | · | · | · | ·
+  R12: · | · | · | · | ·
+  R13: · | ·
+  R14: · | ·
+  R15: · | ·
+  R16: · | ·
+  R17: · | ·
+
+### TABLE 8: 1 行 x 1 列
+  R00: ·
+
+### TABLE 9: 3 行 x 3 列
+  R00: · | · | ·
+  R01: · | · | ·
+  R02: · | · | ·
+
+### TABLE 10: 10 行 x 5 列
+  R00: · | · | · | ·
+  R01: · | · | · | · | ·
+  R02: · | · | · | · | ·
+  R03: · | · | · | · | ·
+  R04: · | · | · | · | ·
+  R05: · | · | · | · | ·
+  R06: · | · | · | · | ·
+  R07: · | · | · | · | ·
+  R08: · | · | · | · | ·
+  R09: · | · | · | · | ·
+
+### TABLE 11: 1 行 x 1 列
+  R00: ·
+
+### TABLE 12: 1 行 x 1 列
+  R00: ·
+
+### TABLE 13: 1 行 x 1 列
+  R00: ·
+
+### TABLE 14: 1 行 x 1 列
+  R00: ·
+
+### TABLE 15: 18 行 x 16 列
+  R00: · | ·
+  R01: · | ·
+  R02: · | ·
+  R03: · | ·
+  R04: · | · | · | · | · | · | · | · | · | · | · | ·
+  R05: · | · | · | · | · | · | · | · | · | · | · | ·
+  R06: · | · | · | · | · | · | · | · | · | · | · | ·
+  R07: · | · | · | · | · | · | · | · | · | · | · | ·
+  R08: · | · | · | · | · | · | · | · | · | · | · | ·
+  R09: · | · | · | · | ·
+  R10: · | · | · | · | ·
+  R11: · | · | · | · | ·
+  R12: · | · | · | · | ·
+  R13: · | ·
+  R14: · | ·
+  R15: · | ·
+  R16: · | ·
+  R17: · | ·
+
+### TABLE 16: 1 行 x 1 列
+  R00: ·
+
+### TABLE 17: 3 行 x 3 列
+  R00: · | · | ·
+  R01: · | · | ·
+  R02: · | · | ·
+
+### TABLE 18: 11 行 x 5 列
+  R00: · | · | · | ·
+  R01: · | · | · | · | ·
+  R02: · | · | · | · | ·
+  R03: · | · | · | · | ·
+  R04: · | · | · | · | ·
+  R05: · | · | · | · | ·
+  R06: · | · | · | · | ·
+  R07: · | · | · | · | ·
+  R08: · | · | · | · | ·
+  R09: · | · | · | · | ·
+  R10: · | · | · | · | ·
+
+### TABLE 19: 1 行 x 1 列
+  R00: ·
+
+### TABLE 20: 1 行 x 1 列
+  R00: ·
+
+### TABLE 21: 1 行 x 1 列
+  R00: ·
+
+### TABLE 22: 1 行 x 1 列
+  R00: ·

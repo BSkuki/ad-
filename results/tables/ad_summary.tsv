@@ -1,0 +1,4 @@
+cohort	n_samples	n_case	n_ctrl	n_mci	n_genera_tested	n_fdr_sig
+PRJEB86129	102	51	51	0	153	0
+PRJNA1090543	78	39	39	0	94	18
+PRJNA1471705	35	12	11	12	125	0

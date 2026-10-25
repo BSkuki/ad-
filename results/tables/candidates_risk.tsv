@@ -1,0 +1,13 @@
+genus	signature	gmlp_effect	gmlp_se	gmlp_z	fdr_100-117_vs_66-85	status_strata_all_agree	ad_effect	ad_z	fdr	k_cohorts	consistent	I2_pct	n_cohorts_positive	per_cohort_g	score	is_protective_sig	is_risk_sig	protective_concordant	risk_concordant
+CAG-56	centenarian-depleted	-0.448872	0.0781356	-5.74478	7.39365e-08	True	0.128066	0.33912	0.925802	3	False	83.2824	2	PRJEB86129=0.497;PRJNA1090543=-0.520;PRJNA1471705=0.480	3.90034	False	True	False	True
+Holdemanella	aging-like depletion (百岁与青年同向降低)	-0.325984	0.0776883	-4.19605	1.32926e-05	True	0.168405	1.19596	0.778165	3	True	0	3	PRJEB86129=0.310;PRJNA1090543=0.027;PRJNA1471705=0.026	3.73521	False	True	False	True
+[Eubacterium] nodatum group	aging-like depletion (百岁与青年同向降低)	-0.190535	0.077358	-2.46303	0.000141696	True	0.415602	2.29727	0.373422	2	True	0	2	PRJEB86129=0.377;PRJNA1471705=0.591	3.35618	False	True	False	True
+Solobacterium	centenarian-depleted	-0.238838	0.077456	-3.08353	0.000120606	True	0.266042	1.4804	0.686554	2	True	0	2	PRJEB86129=0.257;PRJNA1471705=0.307	3.23836	False	True	False	True
+Streptococcus	aging-like depletion (百岁与青年同向降低)	-0.242451	0.0774642	-3.12985	0.00585287	True	0.106402	0.75725	0.920751	3	True	0	3	PRJEB86129=0.127;PRJNA1090543=0.048;PRJNA1471705=0.214	2.83226	False	True	False	True
+Megasphaera	centenarian-depleted	-0.20797	0.0773908	-2.68727	0.00289836	True	0.119649	0.850239	0.920751	3	False	0	2	PRJEB86129=-0.029;PRJNA1090543=0.242;PRJNA1471705=0.373	2.37251	False	True	False	True
+[Ruminococcus] gauvreauii group	centenarian-depleted	-0.233233	0.0774435	-3.01165	0.000344454	True	0.118158	0.397231	0.925802	2	False	45.48	1	PRJEB86129=-0.088;PRJNA1471705=0.547	2.29533	False	True	False	True
+Lachnospiraceae FCS020 group	centenarian-depleted	-0.198659	0.0773729	-2.56755	0.00383895	False	0.07353	0.410823	0.925802	2	True	0	2	PRJEB86129=0.084;PRJNA1471705=0.029	2.03703	False	True	False	True
+Bifidobacterium	centenarian-depleted	-0.219373	0.0774139	-2.83377	0.00478117	True	0.0679294	0.142382	0.968189	3	False	89.1852	1	PRJEB86129=-0.082;PRJNA1090543=0.984;PRJNA1471705=-0.849	2.03569	False	True	False	True
+Faecalitalea	centenarian-depleted	-0.086986	0.0772219	-1.12644	0.0193099	True	0.238178	1.41038	0.686554	3	True	23.6149	3	PRJEB86129=0.017;PRJNA1090543=0.339;PRJNA1471705=0.710	2.02209	False	True	False	True
+Flavonifractor	centenarian-depleted	-0.143778	0.077284	-1.86039	0.0146929	True	0.0634793	0.372428	0.925802	3	False	25.4101	2	PRJEB86129=-0.173;PRJNA1090543=0.317;PRJNA1471705=0.145	1.58969	False	True	False	True
+Sellimonas	centenarian-depleted	-0.00246823	0.077186	-0.0319777	0.0145378	True	0.0095135	0.0531021	0.973746	2	False	0	1	PRJEB86129=-0.059;PRJNA1471705=0.319	0.301048	False	True	False	True

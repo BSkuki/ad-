@@ -1,0 +1,31 @@
+--- Z01: EXT_ID:40764790  (1 hits)
+    pmid:40764790 | Gut microbiota distinguishes aging hispanics with Alzheimer's disease: associations with cognitive impairment and severity.
+        Sepúlveda-Rivera V, Olivieri-Henry G, Morales-González H, Ruiz-Adames J, Herrero-Rivera C, Rentas-Echeverria A, Cardona-Berdecia V, Soler-Llompart C, Sala-Morales AC, Pérez-Montero G, Blanco-Ruiz E, Godoy-Vitorino F.
+        Scientific reports 2025;15(1):28505 | doi:10.1038/s41598-025-13262-2
+--- Z02: "PRJNA1090543"  (0 hits)
+--- Z03: "PRJNA1471705"  (0 hits)
+--- Z04: "PRJEB86129"  (2 hits)
+    pmid:41879312 | Identifying candidate gut microbiota indicators for Alzheimer's disease through integrated data.
+        Wang J, Liu H, Lai H, Bao Y, Shen M, Li C, Ma L, Wu T, Yang S, Du X, O'Brien TJ, Zhang J, Zhang L.
+        mSystems 2026;11(4):e0175425 | doi:10.1128/msystems.01754-25
+    pmid:40764790 | Gut microbiota distinguishes aging hispanics with Alzheimer's disease: associations with cognitive impairment and severity.
+        Sepúlveda-Rivera V, Olivieri-Henry G, Morales-González H, Ruiz-Adames J, Herrero-Rivera C, Rentas-Echeverria A, Cardona-Berdecia V, Soler-Llompart C, Sala-Morales AC, Pérez-Montero G, Blanco-Ruiz E, Godoy-Vitorino F.
+        Scientific reports 2025;15(1):28505 | doi:10.1038/s41598-025-13262-2
+--- Z05: EXT_ID:42390364  (1 hits)
+    pmid:42390364 | Gut microbiota alterations in Alzheimer's disease and mild cognitive impairment: A systematic review and meta-analysis.
+        Liu Y, Wang X, Huang W, Li R, Zhang H, Jiakesileke S, Zhang P, Petersen JD, Cao W.
+        Journal of Alzheimer's disease : JAD 2026;113(1):49-64 | doi:10.1177/13872877261465913
+--- Z06: EXT_ID:42491419  (1 hits)
+    pmid:42491419 | Microbial keystone taxa and metabolic signatures in centenarians regulate intestinal homeostasis during aging.
+        Lin WC, Zhang C, Lei HH, Cao Z, Gao X, Yu WK, Li XZ, Xiang QW, Zhang ZW, Pang SF, Luo WF, Xie DH, Zhang LM, Chen G.
+        iMeta 2026;5(3):e70134 | doi:10.1002/imt2.70134
+--- Z07: TITLE:"gut microbiome" AND TITLE:"Alzheimer" AND TITLE:"China"  (0 hits)
+--- Z08: TITLE:"Faecalibacterium" AND TITLE:"Alzheimer"  (0 hits)
+--- Z09: TITLE:"longevity" AND TITLE:"gut microbiota" AND TITLE:"Guangxi"  (2 hits)
+    pmid:36726815 | Protection effect of gut microbiota composition and acetate absorption against hypertension-induced damages on the longevity population in Guangxi, China.
+        Zhang Q, Meng N, Liu Y, Zhao H, Zhao Z, Hao D, Li R, Han K, Li H, Ma J, Yu X, Qi Z, Li Q.
+        Frontiers in nutrition 2022;9():1070223 | doi:10.3389/fnut.2022.1070223
+    pmid:37049450 | Longevity-Associated Core Gut Microbiota Mining and Effect of Mediated Probiotic Combinations on Aging Mice: Case Study of a Long-Lived Population in Guangxi, China.
+        Li RD, Zheng WX, Zhang QR, Song Y, Liao YT, Shi FC, Wei XH, Zhou F, Zheng XH, Tan KY, Li QY.
+        Nutrients 2023;15(7):1609 | doi:10.3390/nu15071609
+--- Z10: TITLE:"centenarians" AND TITLE:"gut microbiome" AND TITLE:"signature"  (0 hits)
