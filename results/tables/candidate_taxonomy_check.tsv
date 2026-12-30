@@ -1,0 +1,46 @@
+name	level	kind	ena_taxid	ena_rank	ena_resolved_name	ena_via	uniprot_taxid	uniprot_rank	uniprot_name	resolve_status	flags	lineage	uniprot_approx
+Odoribacter	genus	protective	283168	genus	Odoribacter	scientific-name	283168	genus	Odoribacter	两源均解析		Bacteria; Pseudomonadati; Bacteroidota; Bacteroidia; Bacteroidales; Odoribacteraceae; 	
+Alistipes	genus	protective	239759	genus	Alistipes	scientific-name	239759	genus	Alistipes	两源均解析		Bacteria; Pseudomonadati; Bacteroidota; Bacteroidia; Bacteroidales; Rikenellaceae; 	
+Bacteroides	genus	protective	816	genus	Bacteroides	scientific-name	816	genus	Bacteroides	两源均解析		Bacteria; Pseudomonadati; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; 	
+Butyricimonas	genus	protective	574697	genus	Butyricimonas	scientific-name	574697	genus	Butyricimonas	两源均解析		Bacteria; Pseudomonadati; Bacteroidota; Bacteroidia; Bacteroidales; Odoribacteraceae; 	
+Parabacteroides	genus	protective	375288	genus	Parabacteroides	scientific-name	375288	genus	Parabacteroides	两源均解析		Bacteria; Pseudomonadati; Bacteroidota; Bacteroidia; Bacteroidales; Tannerellaceae; 	
+Intestinibacter	genus	protective	1505657	genus	Intestinibacter	scientific-name	1505657	genus	Intestinibacter	两源均解析		Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Peptostreptococcaceae; 	
+Parasutterella	genus	protective	577310	genus	Parasutterella	scientific-name	577310	genus	Parasutterella	两源均解析		Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Burkholderiales; Sutterellaceae; 	
+Turicibacter	genus	protective	191303	genus	Turicibacter	scientific-name	191303	genus	Turicibacter	两源均解析		Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Turicibacteraceae; 	
+Clostridium sensu stricto 1	genus	protective								**两源均查不到**	非独立分类单元(组/狭义属)		
+Terrisporobacter	genus	protective	1505652	genus	Terrisporobacter	scientific-name	1505652	genus	Terrisporobacter	两源均解析		Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Peptostreptococcaceae; 	
+Barnesiella	genus	protective	397864	genus	Barnesiella	scientific-name	397864	genus	Barnesiella	两源均解析		Bacteria; Pseudomonadati; Bacteroidota; Bacteroidia; Bacteroidales; Barnesiellaceae; 	
+Romboutsia	genus	protective	1501226	genus	Romboutsia	scientific-name	1501226	genus	Romboutsia	两源均解析		Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Peptostreptococcaceae; 	
+CAG-56	genus	risk					1263031	species		仅单源解析	GTDB/SILVA 占位名; 谱系含未培养/未分类节点	unclassified Bacillota	Firmicutes bacterium CAG:56
+Holdemanella	genus	risk	1573535	genus	Holdemanella	scientific-name	1573535	genus	Holdemanella	两源均解析		Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; 	
+[Eubacterium] nodatum group	genus	risk								**两源均查不到**	方括号=分类学争议; 非独立分类单元(组/狭义属)		
+Solobacterium	genus	risk	123375	genus	Solobacterium	scientific-name	123375	genus	Solobacterium	两源均解析		Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; 	
+Streptococcus	genus	risk	1301	genus	Streptococcus	scientific-name	1301	genus	Streptococcus	两源均解析		Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; 	
+Megasphaera	genus	risk	906	genus	Megasphaera	scientific-name	906	genus	Megasphaera	两源均解析		Bacteria; Bacillati; Bacillota; Negativicutes; Veillonellales; Veillonellaceae; 	
+[Ruminococcus] gauvreauii group	genus	risk								**两源均查不到**	方括号=分类学争议; 非独立分类单元(组/狭义属)		
+Lachnospiraceae FCS020 group	genus	risk								**两源均查不到**	GTDB/SILVA 占位名; 非独立分类单元(组/狭义属)		
+Bifidobacterium	genus	risk	1678	genus	Bifidobacterium	scientific-name	1678	genus	Bifidobacterium	两源均解析		Bacteria; Bacillati; Actinomycetota; Actinomycetes; Bifidobacteriales; Bifidobacteriaceae; 	
+Faecalitalea	genus	risk	1573534	genus	Faecalitalea	scientific-name	1573534	genus	Faecalitalea	两源均解析		Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; 	
+Flavonifractor	genus	risk	946234	genus	Flavonifractor	scientific-name	946234	genus	Flavonifractor	两源均解析		Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; 	
+Sellimonas	genus	risk	1769710	genus	Sellimonas	scientific-name	1769710	genus	Sellimonas	两源均解析		Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; 	
+Intestinibacter sp.	species	protective	1965304	species	Intestinibacter sp.	scientific-name	1965304	species	Intestinibacter sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Peptostreptococcaceae; Intestinibacter; 	
+Bacteroides uniformis	species	protective	820	species	Bacteroides uniformis	scientific-name	820	species	Bacteroides uniformis	两源均解析		Bacteria; Pseudomonadati; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; Bacteroides; 	
+Bacteroides thetaiotaomicron	species	protective	818	species	Bacteroides thetaiotaomicron	scientific-name	818	species	Bacteroides thetaiotaomicron	两源均解析		Bacteria; Pseudomonadati; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; Bacteroides; 	
+Turicibacter sp.	species	protective	2049042	species	Turicibacter sp.	scientific-name	2049042	species	Turicibacter sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Turicibacteraceae; Turicibacter; 	
+Clostridium sensu stricto 1 sp.	species	protective								**两源均查不到**	非独立分类单元(组/狭义属)		
+Lachnospiraceae FCS020 group sp.	species	risk								**两源均查不到**	GTDB/SILVA 占位名; 非独立分类单元(组/狭义属)		
+Bifidobacterium dentium	species	risk	1689	species	Bifidobacterium dentium	scientific-name	1689	species	Bifidobacterium dentium	两源均解析		Bacteria; Bacillati; Actinomycetota; Actinomycetes; Bifidobacteriales; Bifidobacteriaceae; Bifidobacterium; 	
+Holdemanella sp.	species	risk	1971762	species	Holdemanella sp.	scientific-name	1971762	species	Holdemanella sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; Holdemanella; 	
+Ruminococcus sp.	species	risk	41978	species	Ruminococcus sp.	scientific-name	41978	species	Ruminococcus sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Ruminococcus; 	
+Gemella sp.	species	risk	1966354	species	Gemella sp.	scientific-name	1966354	species	Gemella sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Bacilli; Caryophanales; Gemellaceae; Gemella; 	
+Bifidobacterium longum	species	risk	216816	species	Bifidobacterium longum	scientific-name	216816	species	Bifidobacterium longum	两源均解析		Bacteria; Bacillati; Actinomycetota; Actinomycetes; Bifidobacteriales; Bifidobacteriaceae; Bifidobacterium; 	
+Akkermansia muciniphila	species	risk	239935	species	Akkermansia muciniphila	scientific-name	239935	species	Akkermansia muciniphila	两源均解析		Bacteria; Pseudomonadati; Verrucomicrobiota; Verrucomicrobiia; Verrucomicrobiales; Akkermansiaceae; Akkermansia; 	
+Negativibacillus sp.	species	risk	1980694	species	Negativibacillus sp.	scientific-name	1980694	species	Negativibacillus sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Negativibacillus; 	
+Flavonifractor sp.	species	risk	2049025	species	Flavonifractor sp.	scientific-name	2049025	species	Flavonifractor sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Flavonifractor; 	
+Lactobacillus gasseri	species	risk	1596	species	Lactobacillus gasseri	scientific-name	1596	species	Lactobacillus gasseri	两源均解析		Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Lactobacillaceae; Lactobacillus; 	
+Streptococcus anginosus	species	risk	1328	species	Streptococcus anginosus	scientific-name	1328	species	Streptococcus anginosus	两源均解析		Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus; Streptococcus anginosus group; 	
+Eubacterium limosum	species	risk	1736	species	Eubacterium limosum	scientific-name	1736	species	Eubacterium limosum	两源均解析		Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Eubacteriaceae; Eubacterium; 	
+Faecalitalea sp.	species	risk	1971761	species	Faecalitalea sp.	scientific-name	1971761	species	Faecalitalea sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; Faecalitalea; 	
+Senegalimassilia sp.	species	risk	1922200	species	Senegalimassilia sp.	scientific-name	1922200	species	Senegalimassilia sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Actinomycetota; Coriobacteriia; Coriobacteriales; Coriobacteriaceae; Senegalimassilia; 	
+GCA-900066575 sp.	species	risk								**两源均查不到**	GTDB/SILVA 占位名; 非独立分类单元(组/狭义属)		
+Sellimonas sp.	species	risk	2021466	species	Sellimonas sp.	scientific-name	2021466	species	Sellimonas sp.	两源均解析	非独立分类单元(组/狭义属); 谱系含未培养/未分类节点	Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Sellimonas; 	

@@ -298,7 +298,11 @@ def main():
             print(f"    (原文结论: 健康状况分层不改变方向趋势 — 本分析独立复现该结果)")
 
     out = os.path.join(ROOT, "results", "tables", f"gmlp_genus_stats{tag}.tsv")
-    stats_all.drop(columns=["genus"]).to_csv(out, sep="\t", float_format="%.6g")
+    # rename_axis("genus") 不能省: 少了它, 被 drop 掉的那一列会变成**无名索引**,
+    # 表头第一格是空的。表本身没错 (下游一律 index_col=0 读), 但把表拿给同事看时
+    # 没人知道第一列是什么 —— 一个自己解释不了自己的结果表是会被误读的。
+    (stats_all.drop(columns=["genus"]).rename_axis("genus")
+     .to_csv(out, sep="\t", float_format="%.6g"))
     summary = (stats_all.groupby("signature")
                .size().reset_index(name="n_genera")
                .sort_values("n_genera", ascending=False))
